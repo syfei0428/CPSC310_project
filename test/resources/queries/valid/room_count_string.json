@@ -1,0 +1,69 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"rooms_lat": 10
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_type",
+				"countNumbers"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"countNumbers"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_type"
+			],
+			"APPLY": [
+				{
+					"countNumbers": {
+						"COUNT": "rooms_number"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_type": "Small Group",
+			"countNumbers": 151
+		},
+		{
+			"rooms_type": "Open Design General Purpose",
+			"countNumbers": 84
+		},
+		{
+			"rooms_type": "Tiered Large Group",
+			"countNumbers": 67
+		},
+		{
+			"rooms_type": "Case Style",
+			"countNumbers": 24
+		},
+		{
+			"rooms_type": "Active Learning",
+			"countNumbers": 9
+		},
+		{
+			"rooms_type": "TBD",
+			"countNumbers": 4
+		},
+		{
+			"rooms_type": "Studio Lab",
+			"countNumbers": 3
+		},
+		{
+			"rooms_type": "",
+			"countNumbers": 1
+		}
+	]
+}

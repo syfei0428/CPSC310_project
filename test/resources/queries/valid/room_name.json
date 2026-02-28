@@ -1,0 +1,23 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_name": "MATX_1100"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_name"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "MATX",
+			"rooms_name": "MATX_1100"
+		}
+	]
+}

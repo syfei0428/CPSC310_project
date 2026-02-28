@@ -1,0 +1,33 @@
+{
+	"title": "sections_resultTooLarge",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid",
+				"totalFail"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"totalFail"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept",
+				"sections_uuid"
+			],
+			"APPLY": [
+				{
+					"totalFail": {
+						"SUM": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "ResultTooLargeError"
+}

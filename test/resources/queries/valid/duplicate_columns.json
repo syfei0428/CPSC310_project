@@ -1,0 +1,962 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 95
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid",
+				"minAvg",
+				"minAvg"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"sections_uuid"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_uuid"
+			],
+			"APPLY": [
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "96832",
+			"minAvg": 95.63
+		},
+		{
+			"sections_uuid": "96262",
+			"minAvg": 97.33
+		},
+		{
+			"sections_uuid": "96261",
+			"minAvg": 97.33
+		},
+		{
+			"sections_uuid": "96251",
+			"minAvg": 98.58
+		},
+		{
+			"sections_uuid": "96250",
+			"minAvg": 98.58
+		},
+		{
+			"sections_uuid": "96215",
+			"minAvg": 95.43
+		},
+		{
+			"sections_uuid": "96214",
+			"minAvg": 95.43
+		},
+		{
+			"sections_uuid": "93116",
+			"minAvg": 96.73
+		},
+		{
+			"sections_uuid": "93115",
+			"minAvg": 96.73
+		},
+		{
+			"sections_uuid": "92879",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "90207",
+			"minAvg": 96.25
+		},
+		{
+			"sections_uuid": "90206",
+			"minAvg": 96.25
+		},
+		{
+			"sections_uuid": "90203",
+			"minAvg": 95.67
+		},
+		{
+			"sections_uuid": "90202",
+			"minAvg": 95.67
+		},
+		{
+			"sections_uuid": "89498",
+			"minAvg": 95.44
+		},
+		{
+			"sections_uuid": "88152",
+			"minAvg": 98.5
+		},
+		{
+			"sections_uuid": "88151",
+			"minAvg": 98.5
+		},
+		{
+			"sections_uuid": "88118",
+			"minAvg": 95.29
+		},
+		{
+			"sections_uuid": "88117",
+			"minAvg": 95.29
+		},
+		{
+			"sections_uuid": "87780",
+			"minAvg": 97.47
+		},
+		{
+			"sections_uuid": "87779",
+			"minAvg": 97.47
+		},
+		{
+			"sections_uuid": "87253",
+			"minAvg": 95.16
+		},
+		{
+			"sections_uuid": "86966",
+			"minAvg": 97.67
+		},
+		{
+			"sections_uuid": "86963",
+			"minAvg": 97.09
+		},
+		{
+			"sections_uuid": "86962",
+			"minAvg": 97.09
+		},
+		{
+			"sections_uuid": "86901",
+			"minAvg": 95.11
+		},
+		{
+			"sections_uuid": "86842",
+			"minAvg": 95.36
+		},
+		{
+			"sections_uuid": "86841",
+			"minAvg": 95.36
+		},
+		{
+			"sections_uuid": "86024",
+			"minAvg": 96.15
+		},
+		{
+			"sections_uuid": "86023",
+			"minAvg": 96.15
+		},
+		{
+			"sections_uuid": "85915",
+			"minAvg": 95.75
+		},
+		{
+			"sections_uuid": "85914",
+			"minAvg": 95.75
+		},
+		{
+			"sections_uuid": "84888",
+			"minAvg": 96.27
+		},
+		{
+			"sections_uuid": "84887",
+			"minAvg": 96.27
+		},
+		{
+			"sections_uuid": "83047",
+			"minAvg": 95.07
+		},
+		{
+			"sections_uuid": "80144",
+			"minAvg": 95.6
+		},
+		{
+			"sections_uuid": "80143",
+			"minAvg": 95.43
+		},
+		{
+			"sections_uuid": "7933",
+			"minAvg": 95.54
+		},
+		{
+			"sections_uuid": "7932",
+			"minAvg": 95.54
+		},
+		{
+			"sections_uuid": "78718",
+			"minAvg": 95.13
+		},
+		{
+			"sections_uuid": "78717",
+			"minAvg": 95.13
+		},
+		{
+			"sections_uuid": "78577",
+			"minAvg": 95.32
+		},
+		{
+			"sections_uuid": "78576",
+			"minAvg": 95.32
+		},
+		{
+			"sections_uuid": "78270",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "78258",
+			"minAvg": 95.75
+		},
+		{
+			"sections_uuid": "78257",
+			"minAvg": 95.75
+		},
+		{
+			"sections_uuid": "78245",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "78244",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "78042",
+			"minAvg": 96.5
+		},
+		{
+			"sections_uuid": "78041",
+			"minAvg": 96.5
+		},
+		{
+			"sections_uuid": "77291",
+			"minAvg": 96.1
+		},
+		{
+			"sections_uuid": "77290",
+			"minAvg": 96.1
+		},
+		{
+			"sections_uuid": "76477",
+			"minAvg": 95.19
+		},
+		{
+			"sections_uuid": "76476",
+			"minAvg": 95.19
+		},
+		{
+			"sections_uuid": "76473",
+			"minAvg": 95.33
+		},
+		{
+			"sections_uuid": "76311",
+			"minAvg": 97.41
+		},
+		{
+			"sections_uuid": "76310",
+			"minAvg": 97
+		},
+		{
+			"sections_uuid": "76309",
+			"minAvg": 97.78
+		},
+		{
+			"sections_uuid": "76285",
+			"minAvg": 96.23
+		},
+		{
+			"sections_uuid": "76254",
+			"minAvg": 96.21
+		},
+		{
+			"sections_uuid": "75177",
+			"minAvg": 96.4
+		},
+		{
+			"sections_uuid": "75176",
+			"minAvg": 96.4
+		},
+		{
+			"sections_uuid": "73666",
+			"minAvg": 97.53
+		},
+		{
+			"sections_uuid": "73665",
+			"minAvg": 97.53
+		},
+		{
+			"sections_uuid": "73639",
+			"minAvg": 98.21
+		},
+		{
+			"sections_uuid": "73638",
+			"minAvg": 98.21
+		},
+		{
+			"sections_uuid": "73458",
+			"minAvg": 95.15
+		},
+		{
+			"sections_uuid": "73457",
+			"minAvg": 95.15
+		},
+		{
+			"sections_uuid": "73174",
+			"minAvg": 97.09
+		},
+		{
+			"sections_uuid": "73173",
+			"minAvg": 97.09
+		},
+		{
+			"sections_uuid": "73166",
+			"minAvg": 97.48
+		},
+		{
+			"sections_uuid": "73165",
+			"minAvg": 97.48
+		},
+		{
+			"sections_uuid": "7255",
+			"minAvg": 95.67
+		},
+		{
+			"sections_uuid": "7254",
+			"minAvg": 95.38
+		},
+		{
+			"sections_uuid": "71164",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "71156",
+			"minAvg": 95.7
+		},
+		{
+			"sections_uuid": "71155",
+			"minAvg": 95.7
+		},
+		{
+			"sections_uuid": "70959",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "70475",
+			"minAvg": 95.36
+		},
+		{
+			"sections_uuid": "68539",
+			"minAvg": 96.11
+		},
+		{
+			"sections_uuid": "68030",
+			"minAvg": 96.8
+		},
+		{
+			"sections_uuid": "68029",
+			"minAvg": 96.8
+		},
+		{
+			"sections_uuid": "67762",
+			"minAvg": 95.18
+		},
+		{
+			"sections_uuid": "67760",
+			"minAvg": 96.59
+		},
+		{
+			"sections_uuid": "67368",
+			"minAvg": 95.1
+		},
+		{
+			"sections_uuid": "67367",
+			"minAvg": 95.1
+		},
+		{
+			"sections_uuid": "6684",
+			"minAvg": 95.78
+		},
+		{
+			"sections_uuid": "6683",
+			"minAvg": 95.78
+		},
+		{
+			"sections_uuid": "66658",
+			"minAvg": 95.37
+		},
+		{
+			"sections_uuid": "66657",
+			"minAvg": 95.37
+		},
+		{
+			"sections_uuid": "65070",
+			"minAvg": 98.98
+		},
+		{
+			"sections_uuid": "65069",
+			"minAvg": 98.98
+		},
+		{
+			"sections_uuid": "65068",
+			"minAvg": 95.76
+		},
+		{
+			"sections_uuid": "65066",
+			"minAvg": 96.96
+		},
+		{
+			"sections_uuid": "6396",
+			"minAvg": 95.44
+		},
+		{
+			"sections_uuid": "63433",
+			"minAvg": 95.2
+		},
+		{
+			"sections_uuid": "63432",
+			"minAvg": 95.2
+		},
+		{
+			"sections_uuid": "6320",
+			"minAvg": 98.8
+		},
+		{
+			"sections_uuid": "61633",
+			"minAvg": 96.9
+		},
+		{
+			"sections_uuid": "61632",
+			"minAvg": 96.9
+		},
+		{
+			"sections_uuid": "61453",
+			"minAvg": 95.31
+		},
+		{
+			"sections_uuid": "61452",
+			"minAvg": 95.31
+		},
+		{
+			"sections_uuid": "61426",
+			"minAvg": 95.3
+		},
+		{
+			"sections_uuid": "61425",
+			"minAvg": 95.41
+		},
+		{
+			"sections_uuid": "61391",
+			"minAvg": 95.13
+		},
+		{
+			"sections_uuid": "61390",
+			"minAvg": 95.13
+		},
+		{
+			"sections_uuid": "59540",
+			"minAvg": 96.06
+		},
+		{
+			"sections_uuid": "59539",
+			"minAvg": 96.06
+		},
+		{
+			"sections_uuid": "59528",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "59204",
+			"minAvg": 96.46
+		},
+		{
+			"sections_uuid": "59203",
+			"minAvg": 96.46
+		},
+		{
+			"sections_uuid": "57512",
+			"minAvg": 96.47
+		},
+		{
+			"sections_uuid": "57511",
+			"minAvg": 96.47
+		},
+		{
+			"sections_uuid": "5693",
+			"minAvg": 95.36
+		},
+		{
+			"sections_uuid": "5692",
+			"minAvg": 95.36
+		},
+		{
+			"sections_uuid": "56551",
+			"minAvg": 95.47
+		},
+		{
+			"sections_uuid": "56550",
+			"minAvg": 95.47
+		},
+		{
+			"sections_uuid": "55027",
+			"minAvg": 96.36
+		},
+		{
+			"sections_uuid": "55026",
+			"minAvg": 96.36
+		},
+		{
+			"sections_uuid": "54846",
+			"minAvg": 97
+		},
+		{
+			"sections_uuid": "5374",
+			"minAvg": 99.78
+		},
+		{
+			"sections_uuid": "5373",
+			"minAvg": 99.78
+		},
+		{
+			"sections_uuid": "5352",
+			"minAvg": 96.44
+		},
+		{
+			"sections_uuid": "5351",
+			"minAvg": 96.44
+		},
+		{
+			"sections_uuid": "52200",
+			"minAvg": 95.26
+		},
+		{
+			"sections_uuid": "52199",
+			"minAvg": 95.26
+		},
+		{
+			"sections_uuid": "510",
+			"minAvg": 95.43
+		},
+		{
+			"sections_uuid": "50980",
+			"minAvg": 95.78
+		},
+		{
+			"sections_uuid": "50979",
+			"minAvg": 95.78
+		},
+		{
+			"sections_uuid": "509",
+			"minAvg": 95.43
+		},
+		{
+			"sections_uuid": "50495",
+			"minAvg": 97.5
+		},
+		{
+			"sections_uuid": "49683",
+			"minAvg": 95.86
+		},
+		{
+			"sections_uuid": "49682",
+			"minAvg": 95.86
+		},
+		{
+			"sections_uuid": "49678",
+			"minAvg": 98.45
+		},
+		{
+			"sections_uuid": "49677",
+			"minAvg": 98.45
+		},
+		{
+			"sections_uuid": "49635",
+			"minAvg": 95.15
+		},
+		{
+			"sections_uuid": "49634",
+			"minAvg": 95.15
+		},
+		{
+			"sections_uuid": "47782",
+			"minAvg": 95.09
+		},
+		{
+			"sections_uuid": "47781",
+			"minAvg": 95.09
+		},
+		{
+			"sections_uuid": "47727",
+			"minAvg": 95.11
+		},
+		{
+			"sections_uuid": "47428",
+			"minAvg": 96.64
+		},
+		{
+			"sections_uuid": "47427",
+			"minAvg": 96.64
+		},
+		{
+			"sections_uuid": "46412",
+			"minAvg": 98
+		},
+		{
+			"sections_uuid": "46409",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "46405",
+			"minAvg": 98
+		},
+		{
+			"sections_uuid": "45906",
+			"minAvg": 96.47
+		},
+		{
+			"sections_uuid": "45905",
+			"minAvg": 96.47
+		},
+		{
+			"sections_uuid": "45712",
+			"minAvg": 95.31
+		},
+		{
+			"sections_uuid": "45711",
+			"minAvg": 95.31
+		},
+		{
+			"sections_uuid": "44817",
+			"minAvg": 98.76
+		},
+		{
+			"sections_uuid": "44816",
+			"minAvg": 98.76
+		},
+		{
+			"sections_uuid": "44427",
+			"minAvg": 96.33
+		},
+		{
+			"sections_uuid": "44426",
+			"minAvg": 96.33
+		},
+		{
+			"sections_uuid": "44402",
+			"minAvg": 95.47
+		},
+		{
+			"sections_uuid": "44373",
+			"minAvg": 96.9
+		},
+		{
+			"sections_uuid": "44372",
+			"minAvg": 96.9
+		},
+		{
+			"sections_uuid": "43325",
+			"minAvg": 96.09
+		},
+		{
+			"sections_uuid": "43300",
+			"minAvg": 95.93
+		},
+		{
+			"sections_uuid": "43299",
+			"minAvg": 95.93
+		},
+		{
+			"sections_uuid": "4012",
+			"minAvg": 96.83
+		},
+		{
+			"sections_uuid": "4011",
+			"minAvg": 96.83
+		},
+		{
+			"sections_uuid": "38153",
+			"minAvg": 96.21
+		},
+		{
+			"sections_uuid": "38152",
+			"minAvg": 96.21
+		},
+		{
+			"sections_uuid": "38146",
+			"minAvg": 95.67
+		},
+		{
+			"sections_uuid": "38145",
+			"minAvg": 95.67
+		},
+		{
+			"sections_uuid": "38144",
+			"minAvg": 95.5
+		},
+		{
+			"sections_uuid": "38143",
+			"minAvg": 95.5
+		},
+		{
+			"sections_uuid": "35989",
+			"minAvg": 95.83
+		},
+		{
+			"sections_uuid": "35988",
+			"minAvg": 95.83
+		},
+		{
+			"sections_uuid": "35951",
+			"minAvg": 95.27
+		},
+		{
+			"sections_uuid": "35950",
+			"minAvg": 95.27
+		},
+		{
+			"sections_uuid": "35871",
+			"minAvg": 97.29
+		},
+		{
+			"sections_uuid": "35870",
+			"minAvg": 97.29
+		},
+		{
+			"sections_uuid": "34240",
+			"minAvg": 96.33
+		},
+		{
+			"sections_uuid": "33781",
+			"minAvg": 98.36
+		},
+		{
+			"sections_uuid": "33780",
+			"minAvg": 98.7
+		},
+		{
+			"sections_uuid": "33779",
+			"minAvg": 98.08
+		},
+		{
+			"sections_uuid": "33774",
+			"minAvg": 95.22
+		},
+		{
+			"sections_uuid": "33773",
+			"minAvg": 95.22
+		},
+		{
+			"sections_uuid": "33761",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "33760",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "33375",
+			"minAvg": 96.16
+		},
+		{
+			"sections_uuid": "33374",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "33373",
+			"minAvg": 96.33
+		},
+		{
+			"sections_uuid": "3272",
+			"minAvg": 95.33
+		},
+		{
+			"sections_uuid": "3246",
+			"minAvg": 95.17
+		},
+		{
+			"sections_uuid": "3245",
+			"minAvg": 95.17
+		},
+		{
+			"sections_uuid": "3228",
+			"minAvg": 97.69
+		},
+		{
+			"sections_uuid": "32071",
+			"minAvg": 95.29
+		},
+		{
+			"sections_uuid": "32070",
+			"minAvg": 95.29
+		},
+		{
+			"sections_uuid": "32015",
+			"minAvg": 97.25
+		},
+		{
+			"sections_uuid": "32014",
+			"minAvg": 97.25
+		},
+		{
+			"sections_uuid": "3181",
+			"minAvg": 96.24
+		},
+		{
+			"sections_uuid": "3149",
+			"minAvg": 96.03
+		},
+		{
+			"sections_uuid": "3148",
+			"minAvg": 96.03
+		},
+		{
+			"sections_uuid": "29327",
+			"minAvg": 95.13
+		},
+		{
+			"sections_uuid": "29285",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "29256",
+			"minAvg": 98.58
+		},
+		{
+			"sections_uuid": "29255",
+			"minAvg": 98.58
+		},
+		{
+			"sections_uuid": "28972",
+			"minAvg": 95.14
+		},
+		{
+			"sections_uuid": "28944",
+			"minAvg": 95.72
+		},
+		{
+			"sections_uuid": "28943",
+			"minAvg": 97.41
+		},
+		{
+			"sections_uuid": "26777",
+			"minAvg": 99.19
+		},
+		{
+			"sections_uuid": "2668",
+			"minAvg": 96.25
+		},
+		{
+			"sections_uuid": "2667",
+			"minAvg": 96.25
+		},
+		{
+			"sections_uuid": "26288",
+			"minAvg": 96.94
+		},
+		{
+			"sections_uuid": "26287",
+			"minAvg": 96.94
+		},
+		{
+			"sections_uuid": "26258",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "26255",
+			"minAvg": 97
+		},
+		{
+			"sections_uuid": "26254",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "25741",
+			"minAvg": 95.25
+		},
+		{
+			"sections_uuid": "25740",
+			"minAvg": 95.25
+		},
+		{
+			"sections_uuid": "22441",
+			"minAvg": 95.95
+		},
+		{
+			"sections_uuid": "21701",
+			"minAvg": 95.58
+		},
+		{
+			"sections_uuid": "21700",
+			"minAvg": 95.58
+		},
+		{
+			"sections_uuid": "20190",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "19859",
+			"minAvg": 95.05
+		},
+		{
+			"sections_uuid": "19858",
+			"minAvg": 96
+		},
+		{
+			"sections_uuid": "18718",
+			"minAvg": 95.94
+		},
+		{
+			"sections_uuid": "17268",
+			"minAvg": 96.5
+		},
+		{
+			"sections_uuid": "17267",
+			"minAvg": 96.5
+		},
+		{
+			"sections_uuid": "16986",
+			"minAvg": 95.96
+		},
+		{
+			"sections_uuid": "16985",
+			"minAvg": 95.96
+		},
+		{
+			"sections_uuid": "15344",
+			"minAvg": 98.71
+		},
+		{
+			"sections_uuid": "15343",
+			"minAvg": 98.71
+		},
+		{
+			"sections_uuid": "13939",
+			"minAvg": 95.56
+		},
+		{
+			"sections_uuid": "13938",
+			"minAvg": 95.56
+		},
+		{
+			"sections_uuid": "13142",
+			"minAvg": 95.16
+		},
+		{
+			"sections_uuid": "13141",
+			"minAvg": 95.9
+		},
+		{
+			"sections_uuid": "10236",
+			"minAvg": 98.75
+		},
+		{
+			"sections_uuid": "10235",
+			"minAvg": 98.75
+		}
+	]
+}

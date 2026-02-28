@@ -1,0 +1,783 @@
+{
+	"title": "sections_count",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"countYear"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"countYear": {
+						"COUNT": "sections_year"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "adhe",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "anat",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "anth",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "apbi",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "appp",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "apsc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "arbc",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "arch",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "arcl",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "arst",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "arth",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "asia",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "asic",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "astr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "astu",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "atsc",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "audi",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "ba",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "baac",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "babs",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "baen",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "bafi",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "bahr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "bait",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "bala",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "bama",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "bams",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "bapa",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "basc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "basm",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "baul",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "bioc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "biof",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "biol",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "bmeg",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "bota",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "busi",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "caps",
+			"countYear": 5
+		},
+		{
+			"sections_dept": "ccst",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "ceen",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "cell",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "cens",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "chbe",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "chem",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "chil",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "chin",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "cics",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "civl",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "clch",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "clst",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "cnps",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "cnrs",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "cnto",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "coec",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "cogs",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "cohr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "comm",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "cons",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "cpen",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "cpsc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "crwr",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "dani",
+			"countYear": 5
+		},
+		{
+			"sections_dept": "dent",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "dhyg",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "eced",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "econ",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "edcp",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "edst",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "educ",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "eece",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "elec",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "ends",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "engl",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "enph",
+			"countYear": 6
+		},
+		{
+			"sections_dept": "envr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "eosc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "epse",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "etec",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "fhis",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "fipr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fish",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "fist",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fmst",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fnel",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "fnh",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fnis",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "food",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fopr",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fre",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "fren",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "frst",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "gbpr",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "geob",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "geog",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "germ",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "gpp",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "grek",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "grsj",
+			"countYear": 5
+		},
+		{
+			"sections_dept": "gsat",
+			"countYear": 7
+		},
+		{
+			"sections_dept": "hebr",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "hgse",
+			"countYear": 5
+		},
+		{
+			"sections_dept": "hinu",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "hist",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "hunu",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "iar",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "igen",
+			"countYear": 7
+		},
+		{
+			"sections_dept": "info",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "isci",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "ital",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "itst",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "iwme",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "japn",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "jrnl",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "kin",
+			"countYear": 6
+		},
+		{
+			"sections_dept": "korn",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "lais",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "larc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "laso",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "last",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "latn",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "law",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "lfs",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "libe",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "libr",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "ling",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "lled",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "math",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "mdvl",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "mech",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "medg",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "medi",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "micb",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "midw",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "mine",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "mrne",
+			"countYear": 6
+		},
+		{
+			"sections_dept": "mtrl",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "musc",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "name",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "nest",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "nrsc",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "nurs",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "obst",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "onco",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "path",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "pcth",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "pers",
+			"countYear": 6
+		},
+		{
+			"sections_dept": "phar",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "phil",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "phrm",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "phth",
+			"countYear": 6
+		},
+		{
+			"sections_dept": "phys",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "plan",
+			"countYear": 11
+		},
+		{
+			"sections_dept": "poli",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "pols",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "port",
+			"countYear": 7
+		},
+		{
+			"sections_dept": "psyc",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "punj",
+			"countYear": 10
+		},
+		{
+			"sections_dept": "relg",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "rgla",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "rhsc",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "rmes",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "rmst",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "rsot",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "russ",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "sans",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "scan",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "scie",
+			"countYear": 7
+		},
+		{
+			"sections_dept": "soci",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "soil",
+			"countYear": 8
+		},
+		{
+			"sections_dept": "sowk",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "span",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "spha",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "spph",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "stat",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "sts",
+			"countYear": 5
+		},
+		{
+			"sections_dept": "surg",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "swed",
+			"countYear": 4
+		},
+		{
+			"sections_dept": "test",
+			"countYear": 1
+		},
+		{
+			"sections_dept": "thtr",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "udes",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "ufor",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "urst",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "ursy",
+			"countYear": 2
+		},
+		{
+			"sections_dept": "vant",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "visa",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "wood",
+			"countYear": 9
+		},
+		{
+			"sections_dept": "wrds",
+			"countYear": 3
+		},
+		{
+			"sections_dept": "zool",
+			"countYear": 9
+		}
+	]
+}

@@ -1,0 +1,783 @@
+{
+	"title": "sections_basicCount",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"instructorCount"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"instructorCount": {
+						"COUNT": "sections_instructor"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "adhe",
+			"instructorCount": 15
+		},
+		{
+			"sections_dept": "anat",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "anth",
+			"instructorCount": 41
+		},
+		{
+			"sections_dept": "apbi",
+			"instructorCount": 55
+		},
+		{
+			"sections_dept": "appp",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "apsc",
+			"instructorCount": 85
+		},
+		{
+			"sections_dept": "arbc",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "arch",
+			"instructorCount": 85
+		},
+		{
+			"sections_dept": "arcl",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "arst",
+			"instructorCount": 32
+		},
+		{
+			"sections_dept": "arth",
+			"instructorCount": 47
+		},
+		{
+			"sections_dept": "asia",
+			"instructorCount": 59
+		},
+		{
+			"sections_dept": "asic",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "astr",
+			"instructorCount": 25
+		},
+		{
+			"sections_dept": "astu",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "atsc",
+			"instructorCount": 14
+		},
+		{
+			"sections_dept": "audi",
+			"instructorCount": 52
+		},
+		{
+			"sections_dept": "ba",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "baac",
+			"instructorCount": 15
+		},
+		{
+			"sections_dept": "babs",
+			"instructorCount": 12
+		},
+		{
+			"sections_dept": "baen",
+			"instructorCount": 18
+		},
+		{
+			"sections_dept": "bafi",
+			"instructorCount": 25
+		},
+		{
+			"sections_dept": "bahr",
+			"instructorCount": 14
+		},
+		{
+			"sections_dept": "bait",
+			"instructorCount": 15
+		},
+		{
+			"sections_dept": "bala",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "bama",
+			"instructorCount": 20
+		},
+		{
+			"sections_dept": "bams",
+			"instructorCount": 18
+		},
+		{
+			"sections_dept": "bapa",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "basc",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "basm",
+			"instructorCount": 15
+		},
+		{
+			"sections_dept": "baul",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "bioc",
+			"instructorCount": 50
+		},
+		{
+			"sections_dept": "biof",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "biol",
+			"instructorCount": 289
+		},
+		{
+			"sections_dept": "bmeg",
+			"instructorCount": 17
+		},
+		{
+			"sections_dept": "bota",
+			"instructorCount": 10
+		},
+		{
+			"sections_dept": "busi",
+			"instructorCount": 50
+		},
+		{
+			"sections_dept": "caps",
+			"instructorCount": 23
+		},
+		{
+			"sections_dept": "ccst",
+			"instructorCount": 12
+		},
+		{
+			"sections_dept": "ceen",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "cell",
+			"instructorCount": 12
+		},
+		{
+			"sections_dept": "cens",
+			"instructorCount": 25
+		},
+		{
+			"sections_dept": "chbe",
+			"instructorCount": 64
+		},
+		{
+			"sections_dept": "chem",
+			"instructorCount": 171
+		},
+		{
+			"sections_dept": "chil",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "chin",
+			"instructorCount": 26
+		},
+		{
+			"sections_dept": "cics",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "civl",
+			"instructorCount": 115
+		},
+		{
+			"sections_dept": "clch",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "clst",
+			"instructorCount": 38
+		},
+		{
+			"sections_dept": "cnps",
+			"instructorCount": 100
+		},
+		{
+			"sections_dept": "cnrs",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "cnto",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "coec",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "cogs",
+			"instructorCount": 35
+		},
+		{
+			"sections_dept": "cohr",
+			"instructorCount": 23
+		},
+		{
+			"sections_dept": "comm",
+			"instructorCount": 339
+		},
+		{
+			"sections_dept": "cons",
+			"instructorCount": 23
+		},
+		{
+			"sections_dept": "cpen",
+			"instructorCount": 18
+		},
+		{
+			"sections_dept": "cpsc",
+			"instructorCount": 89
+		},
+		{
+			"sections_dept": "crwr",
+			"instructorCount": 32
+		},
+		{
+			"sections_dept": "dani",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "dent",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "dhyg",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "eced",
+			"instructorCount": 19
+		},
+		{
+			"sections_dept": "econ",
+			"instructorCount": 125
+		},
+		{
+			"sections_dept": "edcp",
+			"instructorCount": 48
+		},
+		{
+			"sections_dept": "edst",
+			"instructorCount": 51
+		},
+		{
+			"sections_dept": "educ",
+			"instructorCount": 61
+		},
+		{
+			"sections_dept": "eece",
+			"instructorCount": 47
+		},
+		{
+			"sections_dept": "elec",
+			"instructorCount": 47
+		},
+		{
+			"sections_dept": "ends",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "engl",
+			"instructorCount": 151
+		},
+		{
+			"sections_dept": "enph",
+			"instructorCount": 12
+		},
+		{
+			"sections_dept": "envr",
+			"instructorCount": 27
+		},
+		{
+			"sections_dept": "eosc",
+			"instructorCount": 219
+		},
+		{
+			"sections_dept": "epse",
+			"instructorCount": 124
+		},
+		{
+			"sections_dept": "etec",
+			"instructorCount": 39
+		},
+		{
+			"sections_dept": "fhis",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "fipr",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "fish",
+			"instructorCount": 9
+		},
+		{
+			"sections_dept": "fist",
+			"instructorCount": 17
+		},
+		{
+			"sections_dept": "fmst",
+			"instructorCount": 16
+		},
+		{
+			"sections_dept": "fnel",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "fnh",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "fnis",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "food",
+			"instructorCount": 21
+		},
+		{
+			"sections_dept": "fopr",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "fre",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "fren",
+			"instructorCount": 133
+		},
+		{
+			"sections_dept": "frst",
+			"instructorCount": 84
+		},
+		{
+			"sections_dept": "gbpr",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "geob",
+			"instructorCount": 66
+		},
+		{
+			"sections_dept": "geog",
+			"instructorCount": 104
+		},
+		{
+			"sections_dept": "germ",
+			"instructorCount": 57
+		},
+		{
+			"sections_dept": "gpp",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "grek",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "grsj",
+			"instructorCount": 33
+		},
+		{
+			"sections_dept": "gsat",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "hebr",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "hgse",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "hinu",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "hist",
+			"instructorCount": 104
+		},
+		{
+			"sections_dept": "hunu",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "iar",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "igen",
+			"instructorCount": 13
+		},
+		{
+			"sections_dept": "info",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "isci",
+			"instructorCount": 20
+		},
+		{
+			"sections_dept": "ital",
+			"instructorCount": 20
+		},
+		{
+			"sections_dept": "itst",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "iwme",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "japn",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "jrnl",
+			"instructorCount": 7
+		},
+		{
+			"sections_dept": "kin",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "korn",
+			"instructorCount": 8
+		},
+		{
+			"sections_dept": "lais",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "larc",
+			"instructorCount": 47
+		},
+		{
+			"sections_dept": "laso",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "last",
+			"instructorCount": 9
+		},
+		{
+			"sections_dept": "latn",
+			"instructorCount": 9
+		},
+		{
+			"sections_dept": "law",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "lfs",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "libe",
+			"instructorCount": 17
+		},
+		{
+			"sections_dept": "libr",
+			"instructorCount": 45
+		},
+		{
+			"sections_dept": "ling",
+			"instructorCount": 42
+		},
+		{
+			"sections_dept": "lled",
+			"instructorCount": 72
+		},
+		{
+			"sections_dept": "math",
+			"instructorCount": 390
+		},
+		{
+			"sections_dept": "mdvl",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "mech",
+			"instructorCount": 127
+		},
+		{
+			"sections_dept": "medg",
+			"instructorCount": 37
+		},
+		{
+			"sections_dept": "medi",
+			"instructorCount": 10
+		},
+		{
+			"sections_dept": "micb",
+			"instructorCount": 53
+		},
+		{
+			"sections_dept": "midw",
+			"instructorCount": 26
+		},
+		{
+			"sections_dept": "mine",
+			"instructorCount": 39
+		},
+		{
+			"sections_dept": "mrne",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "mtrl",
+			"instructorCount": 78
+		},
+		{
+			"sections_dept": "musc",
+			"instructorCount": 76
+		},
+		{
+			"sections_dept": "name",
+			"instructorCount": 11
+		},
+		{
+			"sections_dept": "nest",
+			"instructorCount": 9
+		},
+		{
+			"sections_dept": "nrsc",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "nurs",
+			"instructorCount": 125
+		},
+		{
+			"sections_dept": "obst",
+			"instructorCount": 10
+		},
+		{
+			"sections_dept": "onco",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "path",
+			"instructorCount": 84
+		},
+		{
+			"sections_dept": "pcth",
+			"instructorCount": 27
+		},
+		{
+			"sections_dept": "pers",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "phar",
+			"instructorCount": 90
+		},
+		{
+			"sections_dept": "phil",
+			"instructorCount": 58
+		},
+		{
+			"sections_dept": "phrm",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "phth",
+			"instructorCount": 14
+		},
+		{
+			"sections_dept": "phys",
+			"instructorCount": 143
+		},
+		{
+			"sections_dept": "plan",
+			"instructorCount": 26
+		},
+		{
+			"sections_dept": "poli",
+			"instructorCount": 64
+		},
+		{
+			"sections_dept": "pols",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "port",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "psyc",
+			"instructorCount": 147
+		},
+		{
+			"sections_dept": "punj",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "relg",
+			"instructorCount": 18
+		},
+		{
+			"sections_dept": "rgla",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "rhsc",
+			"instructorCount": 22
+		},
+		{
+			"sections_dept": "rmes",
+			"instructorCount": 27
+		},
+		{
+			"sections_dept": "rmst",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "rsot",
+			"instructorCount": 9
+		},
+		{
+			"sections_dept": "russ",
+			"instructorCount": 10
+		},
+		{
+			"sections_dept": "sans",
+			"instructorCount": 4
+		},
+		{
+			"sections_dept": "scan",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "scie",
+			"instructorCount": 92
+		},
+		{
+			"sections_dept": "soci",
+			"instructorCount": 45
+		},
+		{
+			"sections_dept": "soil",
+			"instructorCount": 11
+		},
+		{
+			"sections_dept": "sowk",
+			"instructorCount": 77
+		},
+		{
+			"sections_dept": "span",
+			"instructorCount": 70
+		},
+		{
+			"sections_dept": "spha",
+			"instructorCount": 38
+		},
+		{
+			"sections_dept": "spph",
+			"instructorCount": 90
+		},
+		{
+			"sections_dept": "stat",
+			"instructorCount": 37
+		},
+		{
+			"sections_dept": "sts",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "surg",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "swed",
+			"instructorCount": 2
+		},
+		{
+			"sections_dept": "test",
+			"instructorCount": 1
+		},
+		{
+			"sections_dept": "thtr",
+			"instructorCount": 66
+		},
+		{
+			"sections_dept": "udes",
+			"instructorCount": 6
+		},
+		{
+			"sections_dept": "ufor",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "urst",
+			"instructorCount": 5
+		},
+		{
+			"sections_dept": "ursy",
+			"instructorCount": 3
+		},
+		{
+			"sections_dept": "vant",
+			"instructorCount": 14
+		},
+		{
+			"sections_dept": "visa",
+			"instructorCount": 35
+		},
+		{
+			"sections_dept": "wood",
+			"instructorCount": 30
+		},
+		{
+			"sections_dept": "wrds",
+			"instructorCount": 22
+		},
+		{
+			"sections_dept": "zool",
+			"instructorCount": 6
+		}
+	]
+}

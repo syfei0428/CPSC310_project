@@ -1,0 +1,69 @@
+{
+	"title": "room_OR",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"IS": {
+						"rooms_furniture": "*Computer*"
+					}
+				},
+				{
+					"GT": {
+						"rooms_seats": 300
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_number",
+				"rooms_seats"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "CIRS",
+			"rooms_number": "1250",
+			"rooms_seats": 426
+		},
+		{
+			"rooms_shortname": "ESB",
+			"rooms_number": "1013",
+			"rooms_seats": 350
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_number": "100",
+			"rooms_seats": 375
+		},
+		{
+			"rooms_shortname": "LSC",
+			"rooms_number": "1001",
+			"rooms_seats": 350
+		},
+		{
+			"rooms_shortname": "LSC",
+			"rooms_number": "1002",
+			"rooms_seats": 350
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_number": "A",
+			"rooms_seats": 442
+		},
+		{
+			"rooms_shortname": "WESB",
+			"rooms_number": "100",
+			"rooms_seats": 325
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_number": "2",
+			"rooms_seats": 503
+		}
+	]
+}

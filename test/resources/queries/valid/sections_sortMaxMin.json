@@ -1,0 +1,373 @@
+{
+	"title": "sections_sortMaxMin",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_pass": 200
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"maxPass",
+				"avgPass"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"maxPass"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"maxPass": {
+						"MAX": "sections_pass"
+					}
+				},
+				{
+					"avgPass": {
+						"AVG": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "engl",
+			"maxPass": 2994,
+			"avgPass": 699.27
+		},
+		{
+			"sections_dept": "econ",
+			"maxPass": 2438,
+			"avgPass": 421.09
+		},
+		{
+			"sections_dept": "psyc",
+			"maxPass": 2289,
+			"avgPass": 463.46
+		},
+		{
+			"sections_dept": "eosc",
+			"maxPass": 2016,
+			"avgPass": 362.5
+		},
+		{
+			"sections_dept": "wrds",
+			"maxPass": 1856,
+			"avgPass": 1788.5
+		},
+		{
+			"sections_dept": "biol",
+			"maxPass": 1817,
+			"avgPass": 446.37
+		},
+		{
+			"sections_dept": "chem",
+			"maxPass": 1762,
+			"avgPass": 445.84
+		},
+		{
+			"sections_dept": "phys",
+			"maxPass": 1558,
+			"avgPass": 396.72
+		},
+		{
+			"sections_dept": "math",
+			"maxPass": 1390,
+			"avgPass": 549.41
+		},
+		{
+			"sections_dept": "comm",
+			"maxPass": 1367,
+			"avgPass": 426.03
+		},
+		{
+			"sections_dept": "phil",
+			"maxPass": 1245,
+			"avgPass": 360.59
+		},
+		{
+			"sections_dept": "crwr",
+			"maxPass": 1111,
+			"avgPass": 356.22
+		},
+		{
+			"sections_dept": "cpsc",
+			"maxPass": 966,
+			"avgPass": 371.26
+		},
+		{
+			"sections_dept": "poli",
+			"maxPass": 917,
+			"avgPass": 393.26
+		},
+		{
+			"sections_dept": "stat",
+			"maxPass": 827,
+			"avgPass": 399.69
+		},
+		{
+			"sections_dept": "apsc",
+			"maxPass": 810,
+			"avgPass": 447.75
+		},
+		{
+			"sections_dept": "micb",
+			"maxPass": 740,
+			"avgPass": 321.85
+		},
+		{
+			"sections_dept": "clst",
+			"maxPass": 730,
+			"avgPass": 372.42
+		},
+		{
+			"sections_dept": "ling",
+			"maxPass": 641,
+			"avgPass": 321.13
+		},
+		{
+			"sections_dept": "germ",
+			"maxPass": 597,
+			"avgPass": 364.67
+		},
+		{
+			"sections_dept": "caps",
+			"maxPass": 583,
+			"avgPass": 423.23
+		},
+		{
+			"sections_dept": "fmst",
+			"maxPass": 566,
+			"avgPass": 357.71
+		},
+		{
+			"sections_dept": "geob",
+			"maxPass": 565,
+			"avgPass": 377.61
+		},
+		{
+			"sections_dept": "bioc",
+			"maxPass": 542,
+			"avgPass": 369.25
+		},
+		{
+			"sections_dept": "span",
+			"maxPass": 534,
+			"avgPass": 325.12
+		},
+		{
+			"sections_dept": "fnh",
+			"maxPass": 518,
+			"avgPass": 340.07
+		},
+		{
+			"sections_dept": "japn",
+			"maxPass": 500,
+			"avgPass": 308.22
+		},
+		{
+			"sections_dept": "geog",
+			"maxPass": 472,
+			"avgPass": 273.89
+		},
+		{
+			"sections_dept": "scie",
+			"maxPass": 472,
+			"avgPass": 411.8
+		},
+		{
+			"sections_dept": "astr",
+			"maxPass": 462,
+			"avgPass": 302.57
+		},
+		{
+			"sections_dept": "soci",
+			"maxPass": 450,
+			"avgPass": 366.3
+		},
+		{
+			"sections_dept": "visa",
+			"maxPass": 442,
+			"avgPass": 331.33
+		},
+		{
+			"sections_dept": "chin",
+			"maxPass": 436,
+			"avgPass": 268.6
+		},
+		{
+			"sections_dept": "fren",
+			"maxPass": 435,
+			"avgPass": 316.86
+		},
+		{
+			"sections_dept": "asia",
+			"maxPass": 409,
+			"avgPass": 261.18
+		},
+		{
+			"sections_dept": "lfs",
+			"maxPass": 360,
+			"avgPass": 263.61
+		},
+		{
+			"sections_dept": "hist",
+			"maxPass": 353,
+			"avgPass": 254.95
+		},
+		{
+			"sections_dept": "busi",
+			"maxPass": 321,
+			"avgPass": 235.16
+		},
+		{
+			"sections_dept": "elec",
+			"maxPass": 307,
+			"avgPass": 269.33
+		},
+		{
+			"sections_dept": "lled",
+			"maxPass": 304,
+			"avgPass": 252.33
+		},
+		{
+			"sections_dept": "civl",
+			"maxPass": 285,
+			"avgPass": 225
+		},
+		{
+			"sections_dept": "cons",
+			"maxPass": 284,
+			"avgPass": 224.73
+		},
+		{
+			"sections_dept": "cens",
+			"maxPass": 279,
+			"avgPass": 231.67
+		},
+		{
+			"sections_dept": "ital",
+			"maxPass": 272,
+			"avgPass": 243.57
+		},
+		{
+			"sections_dept": "fist",
+			"maxPass": 270,
+			"avgPass": 244.25
+		},
+		{
+			"sections_dept": "cogs",
+			"maxPass": 262,
+			"avgPass": 262
+		},
+		{
+			"sections_dept": "kin",
+			"maxPass": 258,
+			"avgPass": 222.75
+		},
+		{
+			"sections_dept": "cpen",
+			"maxPass": 256,
+			"avgPass": 240
+		},
+		{
+			"sections_dept": "frst",
+			"maxPass": 245,
+			"avgPass": 237.8
+		},
+		{
+			"sections_dept": "mech",
+			"maxPass": 240,
+			"avgPass": 217.64
+		},
+		{
+			"sections_dept": "grsj",
+			"maxPass": 238,
+			"avgPass": 225.67
+		},
+		{
+			"sections_dept": "phar",
+			"maxPass": 234,
+			"avgPass": 216.33
+		},
+		{
+			"sections_dept": "apbi",
+			"maxPass": 233,
+			"avgPass": 224.8
+		},
+		{
+			"sections_dept": "bafi",
+			"maxPass": 233,
+			"avgPass": 217.5
+		},
+		{
+			"sections_dept": "bahr",
+			"maxPass": 222,
+			"avgPass": 221.5
+		},
+		{
+			"sections_dept": "phrm",
+			"maxPass": 218,
+			"avgPass": 214.1
+		},
+		{
+			"sections_dept": "cnps",
+			"maxPass": 214,
+			"avgPass": 208
+		},
+		{
+			"sections_dept": "anth",
+			"maxPass": 212,
+			"avgPass": 207
+		},
+		{
+			"sections_dept": "ba",
+			"maxPass": 209,
+			"avgPass": 209
+		},
+		{
+			"sections_dept": "chbe",
+			"maxPass": 208,
+			"avgPass": 207
+		},
+		{
+			"sections_dept": "pcth",
+			"maxPass": 208,
+			"avgPass": 208
+		},
+		{
+			"sections_dept": "bapa",
+			"maxPass": 205,
+			"avgPass": 203
+		},
+		{
+			"sections_dept": "bama",
+			"maxPass": 203,
+			"avgPass": 203
+		},
+		{
+			"sections_dept": "vant",
+			"maxPass": 203,
+			"avgPass": 203
+		},
+		{
+			"sections_dept": "educ",
+			"maxPass": 202,
+			"avgPass": 202
+		},
+		{
+			"sections_dept": "baac",
+			"maxPass": 201,
+			"avgPass": 201
+		}
+	]
+}

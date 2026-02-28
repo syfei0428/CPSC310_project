@@ -1,0 +1,723 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 95
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"sections_uuid"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_uuid"
+			],
+			"APPLY": []
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "96832"
+		},
+		{
+			"sections_uuid": "96262"
+		},
+		{
+			"sections_uuid": "96261"
+		},
+		{
+			"sections_uuid": "96251"
+		},
+		{
+			"sections_uuid": "96250"
+		},
+		{
+			"sections_uuid": "96215"
+		},
+		{
+			"sections_uuid": "96214"
+		},
+		{
+			"sections_uuid": "93116"
+		},
+		{
+			"sections_uuid": "93115"
+		},
+		{
+			"sections_uuid": "92879"
+		},
+		{
+			"sections_uuid": "90207"
+		},
+		{
+			"sections_uuid": "90206"
+		},
+		{
+			"sections_uuid": "90203"
+		},
+		{
+			"sections_uuid": "90202"
+		},
+		{
+			"sections_uuid": "89498"
+		},
+		{
+			"sections_uuid": "88152"
+		},
+		{
+			"sections_uuid": "88151"
+		},
+		{
+			"sections_uuid": "88118"
+		},
+		{
+			"sections_uuid": "88117"
+		},
+		{
+			"sections_uuid": "87780"
+		},
+		{
+			"sections_uuid": "87779"
+		},
+		{
+			"sections_uuid": "87253"
+		},
+		{
+			"sections_uuid": "86966"
+		},
+		{
+			"sections_uuid": "86963"
+		},
+		{
+			"sections_uuid": "86962"
+		},
+		{
+			"sections_uuid": "86901"
+		},
+		{
+			"sections_uuid": "86842"
+		},
+		{
+			"sections_uuid": "86841"
+		},
+		{
+			"sections_uuid": "86024"
+		},
+		{
+			"sections_uuid": "86023"
+		},
+		{
+			"sections_uuid": "85915"
+		},
+		{
+			"sections_uuid": "85914"
+		},
+		{
+			"sections_uuid": "84888"
+		},
+		{
+			"sections_uuid": "84887"
+		},
+		{
+			"sections_uuid": "83047"
+		},
+		{
+			"sections_uuid": "80144"
+		},
+		{
+			"sections_uuid": "80143"
+		},
+		{
+			"sections_uuid": "7933"
+		},
+		{
+			"sections_uuid": "7932"
+		},
+		{
+			"sections_uuid": "78718"
+		},
+		{
+			"sections_uuid": "78717"
+		},
+		{
+			"sections_uuid": "78577"
+		},
+		{
+			"sections_uuid": "78576"
+		},
+		{
+			"sections_uuid": "78270"
+		},
+		{
+			"sections_uuid": "78258"
+		},
+		{
+			"sections_uuid": "78257"
+		},
+		{
+			"sections_uuid": "78245"
+		},
+		{
+			"sections_uuid": "78244"
+		},
+		{
+			"sections_uuid": "78042"
+		},
+		{
+			"sections_uuid": "78041"
+		},
+		{
+			"sections_uuid": "77291"
+		},
+		{
+			"sections_uuid": "77290"
+		},
+		{
+			"sections_uuid": "76477"
+		},
+		{
+			"sections_uuid": "76476"
+		},
+		{
+			"sections_uuid": "76473"
+		},
+		{
+			"sections_uuid": "76311"
+		},
+		{
+			"sections_uuid": "76310"
+		},
+		{
+			"sections_uuid": "76309"
+		},
+		{
+			"sections_uuid": "76285"
+		},
+		{
+			"sections_uuid": "76254"
+		},
+		{
+			"sections_uuid": "75177"
+		},
+		{
+			"sections_uuid": "75176"
+		},
+		{
+			"sections_uuid": "73666"
+		},
+		{
+			"sections_uuid": "73665"
+		},
+		{
+			"sections_uuid": "73639"
+		},
+		{
+			"sections_uuid": "73638"
+		},
+		{
+			"sections_uuid": "73458"
+		},
+		{
+			"sections_uuid": "73457"
+		},
+		{
+			"sections_uuid": "73174"
+		},
+		{
+			"sections_uuid": "73173"
+		},
+		{
+			"sections_uuid": "73166"
+		},
+		{
+			"sections_uuid": "73165"
+		},
+		{
+			"sections_uuid": "7255"
+		},
+		{
+			"sections_uuid": "7254"
+		},
+		{
+			"sections_uuid": "71164"
+		},
+		{
+			"sections_uuid": "71156"
+		},
+		{
+			"sections_uuid": "71155"
+		},
+		{
+			"sections_uuid": "70959"
+		},
+		{
+			"sections_uuid": "70475"
+		},
+		{
+			"sections_uuid": "68539"
+		},
+		{
+			"sections_uuid": "68030"
+		},
+		{
+			"sections_uuid": "68029"
+		},
+		{
+			"sections_uuid": "67762"
+		},
+		{
+			"sections_uuid": "67760"
+		},
+		{
+			"sections_uuid": "67368"
+		},
+		{
+			"sections_uuid": "67367"
+		},
+		{
+			"sections_uuid": "6684"
+		},
+		{
+			"sections_uuid": "6683"
+		},
+		{
+			"sections_uuid": "66658"
+		},
+		{
+			"sections_uuid": "66657"
+		},
+		{
+			"sections_uuid": "65070"
+		},
+		{
+			"sections_uuid": "65069"
+		},
+		{
+			"sections_uuid": "65068"
+		},
+		{
+			"sections_uuid": "65066"
+		},
+		{
+			"sections_uuid": "6396"
+		},
+		{
+			"sections_uuid": "63433"
+		},
+		{
+			"sections_uuid": "63432"
+		},
+		{
+			"sections_uuid": "6320"
+		},
+		{
+			"sections_uuid": "61633"
+		},
+		{
+			"sections_uuid": "61632"
+		},
+		{
+			"sections_uuid": "61453"
+		},
+		{
+			"sections_uuid": "61452"
+		},
+		{
+			"sections_uuid": "61426"
+		},
+		{
+			"sections_uuid": "61425"
+		},
+		{
+			"sections_uuid": "61391"
+		},
+		{
+			"sections_uuid": "61390"
+		},
+		{
+			"sections_uuid": "59540"
+		},
+		{
+			"sections_uuid": "59539"
+		},
+		{
+			"sections_uuid": "59528"
+		},
+		{
+			"sections_uuid": "59204"
+		},
+		{
+			"sections_uuid": "59203"
+		},
+		{
+			"sections_uuid": "57512"
+		},
+		{
+			"sections_uuid": "57511"
+		},
+		{
+			"sections_uuid": "5693"
+		},
+		{
+			"sections_uuid": "5692"
+		},
+		{
+			"sections_uuid": "56551"
+		},
+		{
+			"sections_uuid": "56550"
+		},
+		{
+			"sections_uuid": "55027"
+		},
+		{
+			"sections_uuid": "55026"
+		},
+		{
+			"sections_uuid": "54846"
+		},
+		{
+			"sections_uuid": "5374"
+		},
+		{
+			"sections_uuid": "5373"
+		},
+		{
+			"sections_uuid": "5352"
+		},
+		{
+			"sections_uuid": "5351"
+		},
+		{
+			"sections_uuid": "52200"
+		},
+		{
+			"sections_uuid": "52199"
+		},
+		{
+			"sections_uuid": "510"
+		},
+		{
+			"sections_uuid": "50980"
+		},
+		{
+			"sections_uuid": "50979"
+		},
+		{
+			"sections_uuid": "509"
+		},
+		{
+			"sections_uuid": "50495"
+		},
+		{
+			"sections_uuid": "49683"
+		},
+		{
+			"sections_uuid": "49682"
+		},
+		{
+			"sections_uuid": "49678"
+		},
+		{
+			"sections_uuid": "49677"
+		},
+		{
+			"sections_uuid": "49635"
+		},
+		{
+			"sections_uuid": "49634"
+		},
+		{
+			"sections_uuid": "47782"
+		},
+		{
+			"sections_uuid": "47781"
+		},
+		{
+			"sections_uuid": "47727"
+		},
+		{
+			"sections_uuid": "47428"
+		},
+		{
+			"sections_uuid": "47427"
+		},
+		{
+			"sections_uuid": "46412"
+		},
+		{
+			"sections_uuid": "46409"
+		},
+		{
+			"sections_uuid": "46405"
+		},
+		{
+			"sections_uuid": "45906"
+		},
+		{
+			"sections_uuid": "45905"
+		},
+		{
+			"sections_uuid": "45712"
+		},
+		{
+			"sections_uuid": "45711"
+		},
+		{
+			"sections_uuid": "44817"
+		},
+		{
+			"sections_uuid": "44816"
+		},
+		{
+			"sections_uuid": "44427"
+		},
+		{
+			"sections_uuid": "44426"
+		},
+		{
+			"sections_uuid": "44402"
+		},
+		{
+			"sections_uuid": "44373"
+		},
+		{
+			"sections_uuid": "44372"
+		},
+		{
+			"sections_uuid": "43325"
+		},
+		{
+			"sections_uuid": "43300"
+		},
+		{
+			"sections_uuid": "43299"
+		},
+		{
+			"sections_uuid": "4012"
+		},
+		{
+			"sections_uuid": "4011"
+		},
+		{
+			"sections_uuid": "38153"
+		},
+		{
+			"sections_uuid": "38152"
+		},
+		{
+			"sections_uuid": "38146"
+		},
+		{
+			"sections_uuid": "38145"
+		},
+		{
+			"sections_uuid": "38144"
+		},
+		{
+			"sections_uuid": "38143"
+		},
+		{
+			"sections_uuid": "35989"
+		},
+		{
+			"sections_uuid": "35988"
+		},
+		{
+			"sections_uuid": "35951"
+		},
+		{
+			"sections_uuid": "35950"
+		},
+		{
+			"sections_uuid": "35871"
+		},
+		{
+			"sections_uuid": "35870"
+		},
+		{
+			"sections_uuid": "34240"
+		},
+		{
+			"sections_uuid": "33781"
+		},
+		{
+			"sections_uuid": "33780"
+		},
+		{
+			"sections_uuid": "33779"
+		},
+		{
+			"sections_uuid": "33774"
+		},
+		{
+			"sections_uuid": "33773"
+		},
+		{
+			"sections_uuid": "33761"
+		},
+		{
+			"sections_uuid": "33760"
+		},
+		{
+			"sections_uuid": "33375"
+		},
+		{
+			"sections_uuid": "33374"
+		},
+		{
+			"sections_uuid": "33373"
+		},
+		{
+			"sections_uuid": "3272"
+		},
+		{
+			"sections_uuid": "3246"
+		},
+		{
+			"sections_uuid": "3245"
+		},
+		{
+			"sections_uuid": "3228"
+		},
+		{
+			"sections_uuid": "32071"
+		},
+		{
+			"sections_uuid": "32070"
+		},
+		{
+			"sections_uuid": "32015"
+		},
+		{
+			"sections_uuid": "32014"
+		},
+		{
+			"sections_uuid": "3181"
+		},
+		{
+			"sections_uuid": "3149"
+		},
+		{
+			"sections_uuid": "3148"
+		},
+		{
+			"sections_uuid": "29327"
+		},
+		{
+			"sections_uuid": "29285"
+		},
+		{
+			"sections_uuid": "29256"
+		},
+		{
+			"sections_uuid": "29255"
+		},
+		{
+			"sections_uuid": "28972"
+		},
+		{
+			"sections_uuid": "28944"
+		},
+		{
+			"sections_uuid": "28943"
+		},
+		{
+			"sections_uuid": "26777"
+		},
+		{
+			"sections_uuid": "2668"
+		},
+		{
+			"sections_uuid": "2667"
+		},
+		{
+			"sections_uuid": "26288"
+		},
+		{
+			"sections_uuid": "26287"
+		},
+		{
+			"sections_uuid": "26258"
+		},
+		{
+			"sections_uuid": "26255"
+		},
+		{
+			"sections_uuid": "26254"
+		},
+		{
+			"sections_uuid": "25741"
+		},
+		{
+			"sections_uuid": "25740"
+		},
+		{
+			"sections_uuid": "22441"
+		},
+		{
+			"sections_uuid": "21701"
+		},
+		{
+			"sections_uuid": "21700"
+		},
+		{
+			"sections_uuid": "20190"
+		},
+		{
+			"sections_uuid": "19859"
+		},
+		{
+			"sections_uuid": "19858"
+		},
+		{
+			"sections_uuid": "18718"
+		},
+		{
+			"sections_uuid": "17268"
+		},
+		{
+			"sections_uuid": "17267"
+		},
+		{
+			"sections_uuid": "16986"
+		},
+		{
+			"sections_uuid": "16985"
+		},
+		{
+			"sections_uuid": "15344"
+		},
+		{
+			"sections_uuid": "15343"
+		},
+		{
+			"sections_uuid": "13939"
+		},
+		{
+			"sections_uuid": "13938"
+		},
+		{
+			"sections_uuid": "13142"
+		},
+		{
+			"sections_uuid": "13141"
+		},
+		{
+			"sections_uuid": "10236"
+		},
+		{
+			"sections_uuid": "10235"
+		}
+	]
+}

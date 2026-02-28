@@ -1,0 +1,17 @@
+{
+	"title": "room_tooLarge",
+	"input": {
+		"WHERE": {
+			"LT": {
+				"sections_avg": 90
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "ResultTooLargeError"
+}

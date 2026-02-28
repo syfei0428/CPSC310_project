@@ -1,0 +1,67 @@
+{
+	"title": "sections_year",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_year": 2013
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"deptCount",
+				"minAvg",
+				"totalEnrollment"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"sections_year"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_year"
+			],
+			"APPLY": [
+				{
+					"deptCount": {
+						"COUNT": "sections_dept"
+					}
+				},
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"totalEnrollment": {
+						"SUM": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_year": 2014,
+			"deptCount": 169,
+			"minAvg": 48.9,
+			"totalEnrollment": 260631
+		},
+		{
+			"sections_year": 2015,
+			"deptCount": 187,
+			"minAvg": 39.03,
+			"totalEnrollment": 267364
+		},
+		{
+			"sections_year": 2016,
+			"deptCount": 112,
+			"minAvg": 4,
+			"totalEnrollment": 47933
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"title": "sections_invalidKey",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"section_grade": 90
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "SELECT dept, avg WHERE avg > 99.5",
+  "input": {
+    "WHERE": {
+      "GT": { "sections_avg": 99.5 }
+    },
+    "OPTIONS": {
+      "COLUMNS": ["sections_dept", "sections_avg"],
+      "ORDER": "sections_avg"
+    }
+  },
+  "errorExpected": false,
+  "expected": [
+    { "sections_dept": "math", "sections_avg": 99.78 },
+    { "sections_dept": "math", "sections_avg": 99.78 }
+  ]
+}

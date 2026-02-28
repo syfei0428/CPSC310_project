@@ -1,0 +1,25 @@
+{
+	"title": "sections_missingDir",
+	"input": {
+		"WHERE": {
+			"EQ": {
+				"rooms_seats": 50
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_number",
+				"rooms_seats"
+			],
+			"ORDER": {
+				"keys": [
+					"rooms_shortname",
+					"rooms_number"
+				]
+			}
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

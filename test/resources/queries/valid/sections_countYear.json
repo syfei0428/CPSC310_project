@@ -1,0 +1,35 @@
+{
+	"title": "sections_countYear",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "stat"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"yearsOffered"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"yearsOffered": {
+						"COUNT": "sections_year"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "stat",
+			"yearsOffered": 9
+		}
+	]
+}

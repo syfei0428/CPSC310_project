@@ -1,0 +1,17 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"abc_avg": 97
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"abc_avg"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

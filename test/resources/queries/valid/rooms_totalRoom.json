@@ -1,0 +1,189 @@
+{
+	"title": "rooms_totalRoom",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_furniture": "*Tables*"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_fullname",
+				"totalSeats"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"totalSeats"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_fullname"
+			],
+			"APPLY": [
+				{
+					"totalSeats": {
+						"SUM": "rooms_seats"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_fullname": "Food, Nutrition and Health",
+			"totalSeats": 28
+		},
+		{
+			"rooms_fullname": "Auditorium Annex",
+			"totalSeats": 41
+		},
+		{
+			"rooms_fullname": "Jack Bell Building for the School of Social Work",
+			"totalSeats": 44
+		},
+		{
+			"rooms_fullname": "Earth and Ocean Sciences - Main",
+			"totalSeats": 50
+		},
+		{
+			"rooms_fullname": "Earth Sciences Building",
+			"totalSeats": 80
+		},
+		{
+			"rooms_fullname": "Brock Hall Annex",
+			"totalSeats": 94
+		},
+		{
+			"rooms_fullname": "Anthropology and Sociology",
+			"totalSeats": 96
+		},
+		{
+			"rooms_fullname": "Hennings",
+			"totalSeats": 96
+		},
+		{
+			"rooms_fullname": "Biological Sciences",
+			"totalSeats": 108
+		},
+		{
+			"rooms_fullname": "Frederic Lasserre",
+			"totalSeats": 120
+		},
+		{
+			"rooms_fullname": "The Leon and Thea Koerner University Centre",
+			"totalSeats": 133
+		},
+		{
+			"rooms_fullname": "Frank Forward",
+			"totalSeats": 142
+		},
+		{
+			"rooms_fullname": "Iona Building",
+			"totalSeats": 150
+		},
+		{
+			"rooms_fullname": "Mathematics",
+			"totalSeats": 156
+		},
+		{
+			"rooms_fullname": "Friedman Building",
+			"totalSeats": 160
+		},
+		{
+			"rooms_fullname": "School of Population and Public Health",
+			"totalSeats": 166
+		},
+		{
+			"rooms_fullname": "Ponderosa Commons: Oak House",
+			"totalSeats": 216
+		},
+		{
+			"rooms_fullname": "Allard Hall (LAW)",
+			"totalSeats": 228
+		},
+		{
+			"rooms_fullname": "Orchard Commons",
+			"totalSeats": 263
+		},
+		{
+			"rooms_fullname": "Forest Sciences Centre",
+			"totalSeats": 272
+		},
+		{
+			"rooms_fullname": "Civil and Mechanical Engineering",
+			"totalSeats": 289
+		},
+		{
+			"rooms_fullname": "MacMillan",
+			"totalSeats": 299
+		},
+		{
+			"rooms_fullname": "Chemical and Biological Engineering Building",
+			"totalSeats": 354
+		},
+		{
+			"rooms_fullname": "Geography",
+			"totalSeats": 394
+		},
+		{
+			"rooms_fullname": "Hugh Dempster Pavilion",
+			"totalSeats": 440
+		},
+		{
+			"rooms_fullname": "Robert F. Osborne Centre",
+			"totalSeats": 482
+		},
+		{
+			"rooms_fullname": "MacLeod",
+			"totalSeats": 503
+		},
+		{
+			"rooms_fullname": "Leonard S. Klinck (also known as CSCI)",
+			"totalSeats": 505
+		},
+		{
+			"rooms_fullname": "Hebb",
+			"totalSeats": 537
+		},
+		{
+			"rooms_fullname": "Irving K Barber Learning Centre",
+			"totalSeats": 538
+		},
+		{
+			"rooms_fullname": "Pharmaceutical Sciences Building",
+			"totalSeats": 538
+		},
+		{
+			"rooms_fullname": "Woodward (Instructional Resources Centre-IRC)",
+			"totalSeats": 592
+		},
+		{
+			"rooms_fullname": "Neville Scarfe",
+			"totalSeats": 724
+		},
+		{
+			"rooms_fullname": "Life Sciences Centre",
+			"totalSeats": 825
+		},
+		{
+			"rooms_fullname": "Student Recreation Centre",
+			"totalSeats": 897
+		},
+		{
+			"rooms_fullname": "West Mall Swing Space",
+			"totalSeats": 1421
+		},
+		{
+			"rooms_fullname": "Buchanan",
+			"totalSeats": 1473
+		},
+		{
+			"rooms_fullname": "Henry Angus",
+			"totalSeats": 1546
+		}
+	]
+}

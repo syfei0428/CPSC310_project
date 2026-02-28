@@ -1,0 +1,784 @@
+{
+	"title": "sections_minMulitple",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minPass"
+			],
+			"ORDER": "minPass"
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minPass": {
+						"MIN": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "busi",
+			"minPass": 0
+		},
+		{
+			"sections_dept": "fopr",
+			"minPass": 0
+		},
+		{
+			"sections_dept": "frst",
+			"minPass": 0
+		},
+		{
+			"sections_dept": "lfs",
+			"minPass": 0
+		},
+		{
+			"sections_dept": "wood",
+			"minPass": 0
+		},
+		{
+			"sections_dept": "arch",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "arth",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "bioc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "bmeg",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "ccst",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "chbe",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "chem",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "chil",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "civl",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "cnrs",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "cpsc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "crwr",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "dent",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "eece",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "engl",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "geog",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "grsj",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "hist",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "iar",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "libr",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "math",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "mech",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "medi",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "mine",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "mtrl",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "musc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "nrsc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "nurs",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "obst",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "path",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "pcth",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "phar",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "phil",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "phth",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "psyc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "rhsc",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "rmes",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "rsot",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "stat",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "zool",
+			"minPass": 1
+		},
+		{
+			"sections_dept": "apbi",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "econ",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "edst",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "fish",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "germ",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "law",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "medg",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "span",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "thtr",
+			"minPass": 2
+		},
+		{
+			"sections_dept": "anth",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "astr",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "biof",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "bota",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "ceen",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "cnto",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "comm",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "dani",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "dhyg",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "educ",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "fnh",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "hunu",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "ital",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "korn",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "lled",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "pers",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "phys",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "soil",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "sowk",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "spph",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "surg",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "test",
+			"minPass": 3
+		},
+		{
+			"sections_dept": "anat",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "arst",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "atsc",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "bafi",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "biol",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "cell",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "cens",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "chin",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "cnps",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "cons",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "elec",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "enph",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "envr",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "epse",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "fre",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "fren",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "geob",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "grek",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "itst",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "kin",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "larc",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "ling",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "micb",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "mrne",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "nest",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "plan",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "port",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "rmst",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "russ",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "sans",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "soci",
+			"minPass": 4
+		},
+		{
+			"sections_dept": "apsc",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "asic",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "bama",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "clst",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "edcp",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "etec",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "fnel",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "food",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "gbpr",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "gpp",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "hebr",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "japn",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "pols",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "punj",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "relg",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "rgla",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "sts",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "visa",
+			"minPass": 5
+		},
+		{
+			"sections_dept": "aanb",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "asia",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "astu",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "basm",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "clch",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "cogs",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "hinu",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "lais",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "latn",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "midw",
+			"minPass": 6
+		},
+		{
+			"sections_dept": "adhe",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "arcl",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "baac",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "babs",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "bams",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "caps",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "fist",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "fmst",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "gsat",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "poli",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "scan",
+			"minPass": 7
+		},
+		{
+			"sections_dept": "arbc",
+			"minPass": 8
+		},
+		{
+			"sections_dept": "audi",
+			"minPass": 8
+		},
+		{
+			"sections_dept": "bait",
+			"minPass": 8
+		},
+		{
+			"sections_dept": "fipr",
+			"minPass": 8
+		},
+		{
+			"sections_dept": "last",
+			"minPass": 8
+		},
+		{
+			"sections_dept": "bahr",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "bala",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "cpen",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "eced",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "ends",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "fhis",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "fnis",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "onco",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "scie",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "ursy",
+			"minPass": 9
+		},
+		{
+			"sections_dept": "basc",
+			"minPass": 10
+		},
+		{
+			"sections_dept": "igen",
+			"minPass": 10
+		},
+		{
+			"sections_dept": "cohr",
+			"minPass": 11
+		},
+		{
+			"sections_dept": "jrnl",
+			"minPass": 11
+		},
+		{
+			"sections_dept": "name",
+			"minPass": 11
+		},
+		{
+			"sections_dept": "ba",
+			"minPass": 12
+		},
+		{
+			"sections_dept": "bapa",
+			"minPass": 12
+		},
+		{
+			"sections_dept": "libe",
+			"minPass": 12
+		},
+		{
+			"sections_dept": "swed",
+			"minPass": 12
+		},
+		{
+			"sections_dept": "wrds",
+			"minPass": 12
+		},
+		{
+			"sections_dept": "baen",
+			"minPass": 13
+		},
+		{
+			"sections_dept": "isci",
+			"minPass": 13
+		},
+		{
+			"sections_dept": "udes",
+			"minPass": 13
+		},
+		{
+			"sections_dept": "ufor",
+			"minPass": 13
+		},
+		{
+			"sections_dept": "vant",
+			"minPass": 13
+		},
+		{
+			"sections_dept": "hgse",
+			"minPass": 14
+		},
+		{
+			"sections_dept": "phrm",
+			"minPass": 17
+		},
+		{
+			"sections_dept": "cics",
+			"minPass": 19
+		},
+		{
+			"sections_dept": "urst",
+			"minPass": 19
+		},
+		{
+			"sections_dept": "baul",
+			"minPass": 20
+		},
+		{
+			"sections_dept": "coec",
+			"minPass": 20
+		},
+		{
+			"sections_dept": "iwme",
+			"minPass": 23
+		},
+		{
+			"sections_dept": "spha",
+			"minPass": 23
+		},
+		{
+			"sections_dept": "mdvl",
+			"minPass": 28
+		},
+		{
+			"sections_dept": "info",
+			"minPass": 40
+		},
+		{
+			"sections_dept": "appp",
+			"minPass": 42
+		},
+		{
+			"sections_dept": "laso",
+			"minPass": 65
+		}
+	]
+}

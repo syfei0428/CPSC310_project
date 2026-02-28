@@ -1,0 +1,18 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"FOO": {
+				"sections_avg": 97
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_id",
+				"sections_avg"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

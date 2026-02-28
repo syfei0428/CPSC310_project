@@ -1,0 +1,99 @@
+{
+	"title": "sections_noApplyOrder",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 98
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_uuid"
+			],
+			"APPLY": []
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "5373"
+		},
+		{
+			"sections_uuid": "5374"
+		},
+		{
+			"sections_uuid": "6320"
+		},
+		{
+			"sections_uuid": "10235"
+		},
+		{
+			"sections_uuid": "10236"
+		},
+		{
+			"sections_uuid": "15343"
+		},
+		{
+			"sections_uuid": "15344"
+		},
+		{
+			"sections_uuid": "26777"
+		},
+		{
+			"sections_uuid": "29255"
+		},
+		{
+			"sections_uuid": "29256"
+		},
+		{
+			"sections_uuid": "33779"
+		},
+		{
+			"sections_uuid": "33780"
+		},
+		{
+			"sections_uuid": "33781"
+		},
+		{
+			"sections_uuid": "44816"
+		},
+		{
+			"sections_uuid": "44817"
+		},
+		{
+			"sections_uuid": "49677"
+		},
+		{
+			"sections_uuid": "49678"
+		},
+		{
+			"sections_uuid": "65069"
+		},
+		{
+			"sections_uuid": "65070"
+		},
+		{
+			"sections_uuid": "73638"
+		},
+		{
+			"sections_uuid": "73639"
+		},
+		{
+			"sections_uuid": "88151"
+		},
+		{
+			"sections_uuid": "88152"
+		},
+		{
+			"sections_uuid": "96250"
+		},
+		{
+			"sections_uuid": "96251"
+		}
+	]
+}

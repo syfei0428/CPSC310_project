@@ -1,0 +1,19 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_instructor": ""
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_instructor",
+				"sections_avg"
+			],
+			"ORDER": "sections_instructor"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

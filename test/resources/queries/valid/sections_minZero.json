@@ -1,0 +1,783 @@
+{
+	"title": "sections_minZero",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minFail"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minFail": {
+						"MIN": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "adhe",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "anat",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "anth",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "apbi",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "appp",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "apsc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "arbc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "arch",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "arcl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "arst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "arth",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "asia",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "asic",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "astr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "astu",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "atsc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "audi",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ba",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "baac",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "babs",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "baen",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bafi",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bahr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bait",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bala",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bama",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bams",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bapa",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "basc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "basm",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "baul",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bioc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "biof",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "biol",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bmeg",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "bota",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "busi",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "caps",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ccst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ceen",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cell",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cens",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "chbe",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "chem",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "chil",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "chin",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cics",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "civl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "clch",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "clst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cnps",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cnrs",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cnto",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "coec",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cogs",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cohr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "comm",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cons",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cpen",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "cpsc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "crwr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "dani",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "dent",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "dhyg",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "eced",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "econ",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "edcp",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "edst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "educ",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "eece",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "elec",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ends",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "engl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "enph",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "envr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "eosc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "epse",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "etec",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fhis",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fipr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fish",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fist",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fmst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fnel",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fnh",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fnis",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "food",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fopr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fre",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "fren",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "frst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "gbpr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "geob",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "geog",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "germ",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "gpp",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "grek",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "grsj",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "gsat",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "hebr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "hgse",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "hinu",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "hist",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "hunu",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "iar",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "igen",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "info",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "isci",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ital",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "itst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "iwme",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "japn",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "jrnl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "kin",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "korn",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "lais",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "larc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "laso",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "last",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "latn",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "law",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "lfs",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "libe",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "libr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ling",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "lled",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "math",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "mdvl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "mech",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "medg",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "medi",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "micb",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "midw",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "mine",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "mrne",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "mtrl",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "musc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "name",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "nest",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "nrsc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "nurs",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "obst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "onco",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "path",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "pcth",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "pers",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "phar",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "phil",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "phrm",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "phth",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "phys",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "plan",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "poli",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "pols",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "port",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "psyc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "punj",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "relg",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "rgla",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "rhsc",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "rmes",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "rmst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "rsot",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "russ",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "sans",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "scan",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "scie",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "soci",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "soil",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "sowk",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "span",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "spha",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "spph",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "stat",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "sts",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "surg",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "swed",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "test",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "thtr",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "udes",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ufor",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "urst",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "ursy",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "vant",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "visa",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "wood",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "wrds",
+			"minFail": 0
+		},
+		{
+			"sections_dept": "zool",
+			"minFail": 0
+		}
+	]
+}

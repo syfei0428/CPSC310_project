@@ -1,0 +1,23 @@
+{
+	"title": "rooms_fullName",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_fullname": "Mathematics Annex"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_fullname",
+				"rooms_name"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_fullname": "Mathematics Annex",
+			"rooms_name": "MATX_1100"
+		}
+	]
+}

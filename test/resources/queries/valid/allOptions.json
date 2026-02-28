@@ -1,0 +1,147 @@
+{
+	"title": "allOptions",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_instructor": "smith, tai lin"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid",
+				"sections_dept",
+				"sections_id",
+				"sections_avg",
+				"sections_pass",
+				"sections_fail",
+				"sections_audit",
+				"sections_year",
+				"sections_instructor",
+				"sections_title"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "98398",
+			"sections_dept": "arth",
+			"sections_id": "101",
+			"sections_avg": 75.02,
+			"sections_pass": 93,
+			"sections_fail": 4,
+			"sections_audit": 1,
+			"sections_year": 2015,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "ways of seeing"
+		},
+		{
+			"sections_uuid": "8556",
+			"sections_dept": "arth",
+			"sections_id": "300",
+			"sections_avg": 73.56,
+			"sections_pass": 25,
+			"sections_fail": 2,
+			"sections_audit": 0,
+			"sections_year": 2014,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "art hx methods"
+		},
+		{
+			"sections_uuid": "98412",
+			"sections_dept": "arth",
+			"sections_id": "300",
+			"sections_avg": 77.19,
+			"sections_pass": 35,
+			"sections_fail": 1,
+			"sections_audit": 0,
+			"sections_year": 2015,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "art hx methods"
+		},
+		{
+			"sections_uuid": "32888",
+			"sections_dept": "arth",
+			"sections_id": "340",
+			"sections_avg": 73.68,
+			"sections_pass": 69,
+			"sections_fail": 4,
+			"sections_audit": 0,
+			"sections_year": 2013,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "modernism"
+		},
+		{
+			"sections_uuid": "67184",
+			"sections_dept": "arth",
+			"sections_id": "340",
+			"sections_avg": 72.21,
+			"sections_pass": 69,
+			"sections_fail": 4,
+			"sections_audit": 0,
+			"sections_year": 2012,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "modernism"
+		},
+		{
+			"sections_uuid": "32890",
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 71.97,
+			"sections_pass": 69,
+			"sections_fail": 5,
+			"sections_audit": 1,
+			"sections_year": 2013,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "postmodern art"
+		},
+		{
+			"sections_uuid": "67186",
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 73.26,
+			"sections_pass": 73,
+			"sections_fail": 3,
+			"sections_audit": 0,
+			"sections_year": 2012,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "postmodern art"
+		},
+		{
+			"sections_uuid": "98426",
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 74.78,
+			"sections_pass": 72,
+			"sections_fail": 5,
+			"sections_audit": 0,
+			"sections_year": 2015,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "postmodern art"
+		},
+		{
+			"sections_uuid": "8609",
+			"sections_dept": "arth",
+			"sections_id": "480",
+			"sections_avg": 82.33,
+			"sections_pass": 17,
+			"sections_fail": 1,
+			"sections_audit": 0,
+			"sections_year": 2014,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "vis&dig media th"
+		},
+		{
+			"sections_uuid": "98462",
+			"sections_dept": "arth",
+			"sections_id": "480",
+			"sections_avg": 86.69,
+			"sections_pass": 16,
+			"sections_fail": 0,
+			"sections_audit": 0,
+			"sections_year": 2015,
+			"sections_instructor": "smith, tai lin",
+			"sections_title": "vis&dig media th"
+		}
+	]
+}

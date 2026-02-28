@@ -1,0 +1,17 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"NOT": {}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_audit",
+				"sections_pass"
+			],
+			"ORDER": "sections_year"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

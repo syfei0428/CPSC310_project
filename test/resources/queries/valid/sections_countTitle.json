@@ -1,0 +1,503 @@
+{
+	"title": "sections_countTitle",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "math"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_id",
+				"titleVariations"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept",
+				"sections_id"
+			],
+			"APPLY": [
+				{
+					"titleVariations": {
+						"COUNT": "sections_title"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "102",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "103",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "110",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "120",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "121",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "180",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "184",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "190",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "210",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "215",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "217",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "220",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "223",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "226",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "227",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "255",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "256",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "257",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "264",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "300",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "301",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "302",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "303",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "305",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "307",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "308",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "310",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "312",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "313",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "316",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "317",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "318",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "320",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "321",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "322",
+			"titleVariations": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "323",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "335",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "340",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "342",
+			"titleVariations": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "345",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "360",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "400",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "401",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "405",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "406",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "414",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "418",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "419",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "420",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "421",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "422",
+			"titleVariations": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "423",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "425",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "427",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "437",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "440",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "441",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "442",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "444",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "450",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "501",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "502",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "503",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "507",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "508",
+			"titleVariations": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "510",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "515",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "516",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "521",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "523",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "525",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "527",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "532",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "534",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "537",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "539",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "541",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "544",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "545",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "546",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "550",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "551",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "552",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "559",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "562",
+			"titleVariations": 1
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "589",
+			"titleVariations": 1
+		}
+	]
+}

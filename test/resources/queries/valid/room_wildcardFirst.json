@@ -1,0 +1,51 @@
+{
+	"title": "room_wildcardFirst",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_shortname": "*ATH"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_number"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "100"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "102"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "104"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "105"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "202"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "203"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "204"
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_number": "225"
+		}
+	]
+}

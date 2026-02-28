@@ -1,0 +1,35 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"GT": {
+						"sections_avg": 70
+					}
+				},
+				{
+					"LT": {
+						"sections_fail": 50
+					}
+				},
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_instructor": "*smith*"
+							}
+						},
+						{
+							"IS": {
+								"sections_instructor": "*john*"
+							}
+						}
+					]
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

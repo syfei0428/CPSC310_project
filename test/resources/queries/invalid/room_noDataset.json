@@ -1,0 +1,18 @@
+{
+	"title": "room_noDataset",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"unknown_avg": 90
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"unknown_dept",
+				"unknown_avg"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

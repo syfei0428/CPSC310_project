@@ -1,0 +1,1212 @@
+{
+	"title": "rooms_address",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"GT": {
+						"rooms_lat": 49.264
+					}
+				},
+				{
+					"LT": {
+						"rooms_lon": -123.248
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_address",
+				"rooms_lat",
+				"rooms_lon"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_address": "1822 East Mall",
+			"rooms_lat": 49.2699,
+			"rooms_lon": -123.25318
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_address": "1822 East Mall",
+			"rooms_lat": 49.2699,
+			"rooms_lon": -123.25318
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_address": "1822 East Mall",
+			"rooms_lat": 49.2699,
+			"rooms_lon": -123.25318
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_address": "1822 East Mall",
+			"rooms_lat": 49.2699,
+			"rooms_lon": -123.25318
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_address": "1822 East Mall",
+			"rooms_lat": 49.2699,
+			"rooms_lon": -123.25318
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_address": "6303 North West Marine Drive",
+			"rooms_lat": 49.26958,
+			"rooms_lon": -123.25741
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_address": "6303 North West Marine Drive",
+			"rooms_lat": 49.26958,
+			"rooms_lon": -123.25741
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_address": "6303 North West Marine Drive",
+			"rooms_lat": 49.26958,
+			"rooms_lon": -123.25741
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_address": "6303 North West Marine Drive",
+			"rooms_lat": 49.26958,
+			"rooms_lon": -123.25741
+		},
+		{
+			"rooms_shortname": "AUDX",
+			"rooms_address": "1924 West Mall",
+			"rooms_lat": 49.2666,
+			"rooms_lon": -123.25655
+		},
+		{
+			"rooms_shortname": "AUDX",
+			"rooms_address": "1924 West Mall",
+			"rooms_lat": 49.2666,
+			"rooms_lon": -123.25655
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_address": "6270 University Boulevard",
+			"rooms_lat": 49.26479,
+			"rooms_lon": -123.25249
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_address": "6270 University Boulevard",
+			"rooms_lat": 49.26479,
+			"rooms_lon": -123.25249
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_address": "6270 University Boulevard",
+			"rooms_lat": 49.26479,
+			"rooms_lon": -123.25249
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_address": "6270 University Boulevard",
+			"rooms_lat": 49.26479,
+			"rooms_lon": -123.25249
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_address": "1874 East Mall",
+			"rooms_lat": 49.26862,
+			"rooms_lon": -123.25237
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_address": "1874 East Mall",
+			"rooms_lat": 49.26862,
+			"rooms_lon": -123.25237
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_address": "1866 Main Mall",
+			"rooms_lat": 49.26826,
+			"rooms_lon": -123.25468
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_address": "2036 Main Mall",
+			"rooms_lat": 49.2659,
+			"rooms_lon": -123.25308
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_address": "2205 East Mall",
+			"rooms_lat": 49.26414,
+			"rooms_lon": -123.24959
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_address": "6333 Memorial Road",
+			"rooms_lat": 49.26767,
+			"rooms_lon": -123.25583
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_address": "1984 West Mall",
+			"rooms_lat": 49.26605,
+			"rooms_lon": -123.25623
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_address": "2045 East Mall",
+			"rooms_lat": 49.2661,
+			"rooms_lon": -123.25165
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_address": "2045 East Mall",
+			"rooms_lat": 49.2661,
+			"rooms_lon": -123.25165
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_address": "2045 East Mall",
+			"rooms_lat": 49.2661,
+			"rooms_lon": -123.25165
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_address": "2045 East Mall",
+			"rooms_lat": 49.2661,
+			"rooms_lon": -123.25165
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_address": "6224 Agricultural Road",
+			"rooms_lat": 49.26627,
+			"rooms_lon": -123.25374
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_address": "2053 Main Mall",
+			"rooms_lat": 49.26486,
+			"rooms_lon": -123.25364
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_address": "6000 Iona Drive",
+			"rooms_lat": 49.27106,
+			"rooms_lon": -123.25042
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_address": "6000 Iona Drive",
+			"rooms_lat": 49.27106,
+			"rooms_lon": -123.25042
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_address": "1961 East Mall V6T 1Z1",
+			"rooms_lat": 49.26766,
+			"rooms_lon": -123.2521
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_address": "2080 West Mall",
+			"rooms_lat": 49.2643,
+			"rooms_lon": -123.25505
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_address": "6356 Agricultural Road",
+			"rooms_lat": 49.26545,
+			"rooms_lon": -123.25533
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_address": "6356 Agricultural Road",
+			"rooms_lat": 49.26545,
+			"rooms_lon": -123.25533
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_address": "6356 Agricultural Road",
+			"rooms_lat": 49.26545,
+			"rooms_lon": -123.25533
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_address": "6356 Agricultural Road",
+			"rooms_lat": 49.26545,
+			"rooms_lon": -123.25533
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_address": "1984 Mathematics Road",
+			"rooms_lat": 49.266463,
+			"rooms_lon": -123.255534
+		},
+		{
+			"rooms_shortname": "MATX",
+			"rooms_address": "1986 Mathematics Road",
+			"rooms_lat": 49.266089,
+			"rooms_lon": -123.254816
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_address": "2206 East Mall",
+			"rooms_lat": 49.2642,
+			"rooms_lon": -123.24842
+		},
+		{
+			"rooms_shortname": "SRC",
+			"rooms_address": "6000 Student Union Blvd",
+			"rooms_lat": 49.2683,
+			"rooms_lon": -123.24894
+		},
+		{
+			"rooms_shortname": "SRC",
+			"rooms_address": "6000 Student Union Blvd",
+			"rooms_lat": 49.2683,
+			"rooms_lon": -123.24894
+		},
+		{
+			"rooms_shortname": "SRC",
+			"rooms_address": "6000 Student Union Blvd",
+			"rooms_lat": 49.2683,
+			"rooms_lon": -123.24894
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_address": "6331 Crescent Road V6T 1Z1",
+			"rooms_lat": 49.26867,
+			"rooms_lon": -123.25692
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_address": "6331 Crescent Road V6T 1Z1",
+			"rooms_lat": 49.26867,
+			"rooms_lon": -123.25692
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_address": "6331 Crescent Road V6T 1Z1",
+			"rooms_lat": 49.26867,
+			"rooms_lon": -123.25692
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_address": "6331 Crescent Road V6T 1Z1",
+			"rooms_lat": 49.26867,
+			"rooms_lon": -123.25692
+		},
+		{
+			"rooms_shortname": "WESB",
+			"rooms_address": "6174 University Boulevard",
+			"rooms_lat": 49.26517,
+			"rooms_lon": -123.24937
+		},
+		{
+			"rooms_shortname": "WESB",
+			"rooms_address": "6174 University Boulevard",
+			"rooms_lat": 49.26517,
+			"rooms_lon": -123.24937
+		}
+	]
+}

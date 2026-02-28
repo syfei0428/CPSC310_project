@@ -1,0 +1,41 @@
+{
+	"title": "room_GT",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"rooms_seats": 350
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_number",
+				"rooms_seats"
+			],
+			"ORDER": "rooms_shortname"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "CIRS",
+			"rooms_number": "1250",
+			"rooms_seats": 426
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_number": "100",
+			"rooms_seats": 375
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_number": "A",
+			"rooms_seats": 442
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_number": "2",
+			"rooms_seats": 503
+		}
+	]
+}

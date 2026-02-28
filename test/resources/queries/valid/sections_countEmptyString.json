@@ -1,0 +1,787 @@
+{
+	"title": "sections_countEmptyString",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_instructor": ""
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"emptyCount"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"emptyCount": {
+						"COUNT": "sections_instructor"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "adhe",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "anat",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "anth",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "apbi",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "appp",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "apsc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "arbc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "arch",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "arcl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "arst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "arth",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "asia",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "asic",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "astr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "astu",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "atsc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "audi",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ba",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "baac",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "babs",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "baen",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bafi",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bahr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bait",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bala",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bama",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bams",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bapa",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "basc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "basm",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "baul",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bioc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "biof",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "biol",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bmeg",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "bota",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "busi",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "caps",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ccst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ceen",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cell",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cens",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "chbe",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "chem",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "chil",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "chin",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cics",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "civl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "clch",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "clst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cnps",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cnrs",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cnto",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "coec",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cogs",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cohr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "comm",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cons",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cpen",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "cpsc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "crwr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "dani",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "dent",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "dhyg",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "eced",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "econ",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "edcp",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "edst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "educ",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "eece",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "elec",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ends",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "engl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "enph",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "envr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "epse",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "etec",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fhis",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fipr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fish",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fist",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fmst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fnel",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fnh",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fnis",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "food",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fopr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fre",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "fren",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "frst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "gbpr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "geob",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "geog",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "germ",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "gpp",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "grek",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "grsj",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "gsat",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "hebr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "hgse",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "hinu",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "hist",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "hunu",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "iar",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "igen",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "info",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "isci",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ital",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "itst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "iwme",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "japn",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "jrnl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "kin",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "korn",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "lais",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "larc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "laso",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "last",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "latn",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "law",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "lfs",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "libe",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "libr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ling",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "lled",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "math",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "mdvl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "mech",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "medg",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "medi",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "micb",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "midw",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "mine",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "mrne",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "mtrl",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "musc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "name",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "nest",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "nrsc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "nurs",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "obst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "onco",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "path",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "pcth",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "pers",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "phar",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "phil",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "phrm",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "phth",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "phys",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "plan",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "poli",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "pols",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "port",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "psyc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "punj",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "relg",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "rgla",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "rhsc",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "rmes",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "rmst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "rsot",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "russ",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "sans",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "scan",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "scie",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "soci",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "soil",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "sowk",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "span",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "spha",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "spph",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "stat",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "sts",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "surg",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "swed",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "test",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "thtr",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "udes",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ufor",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "urst",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "ursy",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "vant",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "visa",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "wood",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "wrds",
+			"emptyCount": 1
+		},
+		{
+			"sections_dept": "zool",
+			"emptyCount": 1
+		}
+	]
+}

@@ -1,0 +1,1173 @@
+{
+	"title": "sections_minMaxDiff",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minFail",
+				"maxPass",
+				"avgAudit"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minFail": {
+						"MIN": "sections_fail"
+					}
+				},
+				{
+					"maxPass": {
+						"MAX": "sections_pass"
+					}
+				},
+				{
+					"avgAudit": {
+						"AVG": "sections_audit"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"minFail": 0,
+			"maxPass": 9,
+			"avgAudit": 4.5
+		},
+		{
+			"sections_dept": "adhe",
+			"minFail": 0,
+			"maxPass": 193,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "anat",
+			"minFail": 0,
+			"maxPass": 83,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "anth",
+			"minFail": 0,
+			"maxPass": 212,
+			"avgAudit": 0.25
+		},
+		{
+			"sections_dept": "apbi",
+			"minFail": 0,
+			"maxPass": 233,
+			"avgAudit": 0.06
+		},
+		{
+			"sections_dept": "appp",
+			"minFail": 0,
+			"maxPass": 70,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "apsc",
+			"minFail": 0,
+			"maxPass": 810,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "arbc",
+			"minFail": 0,
+			"maxPass": 40,
+			"avgAudit": 0.38
+		},
+		{
+			"sections_dept": "arch",
+			"minFail": 0,
+			"maxPass": 62,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "arcl",
+			"minFail": 0,
+			"maxPass": 184,
+			"avgAudit": 0.19
+		},
+		{
+			"sections_dept": "arst",
+			"minFail": 0,
+			"maxPass": 35,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "arth",
+			"minFail": 0,
+			"maxPass": 131,
+			"avgAudit": 0.45
+		},
+		{
+			"sections_dept": "asia",
+			"minFail": 0,
+			"maxPass": 409,
+			"avgAudit": 0.29
+		},
+		{
+			"sections_dept": "asic",
+			"minFail": 0,
+			"maxPass": 86,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "astr",
+			"minFail": 0,
+			"maxPass": 462,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "astu",
+			"minFail": 0,
+			"maxPass": 121,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "atsc",
+			"minFail": 0,
+			"maxPass": 101,
+			"avgAudit": 0.23
+		},
+		{
+			"sections_dept": "audi",
+			"minFail": 0,
+			"maxPass": 87,
+			"avgAudit": 0.04
+		},
+		{
+			"sections_dept": "ba",
+			"minFail": 0,
+			"maxPass": 209,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "baac",
+			"minFail": 0,
+			"maxPass": 201,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "babs",
+			"minFail": 0,
+			"maxPass": 140,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "baen",
+			"minFail": 0,
+			"maxPass": 69,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "bafi",
+			"minFail": 0,
+			"maxPass": 233,
+			"avgAudit": 0.08
+		},
+		{
+			"sections_dept": "bahr",
+			"minFail": 0,
+			"maxPass": 222,
+			"avgAudit": 0.06
+		},
+		{
+			"sections_dept": "bait",
+			"minFail": 0,
+			"maxPass": 94,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "bala",
+			"minFail": 0,
+			"maxPass": 57,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "bama",
+			"minFail": 0,
+			"maxPass": 203,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "bams",
+			"minFail": 0,
+			"maxPass": 69,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "bapa",
+			"minFail": 0,
+			"maxPass": 205,
+			"avgAudit": 0.08
+		},
+		{
+			"sections_dept": "basc",
+			"minFail": 0,
+			"maxPass": 153,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "basm",
+			"minFail": 0,
+			"maxPass": 188,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "baul",
+			"minFail": 0,
+			"maxPass": 46,
+			"avgAudit": 0.11
+		},
+		{
+			"sections_dept": "bioc",
+			"minFail": 0,
+			"maxPass": 542,
+			"avgAudit": 0.15
+		},
+		{
+			"sections_dept": "biof",
+			"minFail": 0,
+			"maxPass": 16,
+			"avgAudit": 0.22
+		},
+		{
+			"sections_dept": "biol",
+			"minFail": 0,
+			"maxPass": 1817,
+			"avgAudit": 0.16
+		},
+		{
+			"sections_dept": "bmeg",
+			"minFail": 0,
+			"maxPass": 44,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "bota",
+			"minFail": 0,
+			"maxPass": 23,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "busi",
+			"minFail": 0,
+			"maxPass": 321,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "caps",
+			"minFail": 0,
+			"maxPass": 583,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "ccst",
+			"minFail": 0,
+			"maxPass": 13,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "ceen",
+			"minFail": 0,
+			"maxPass": 30,
+			"avgAudit": 0.06
+		},
+		{
+			"sections_dept": "cell",
+			"minFail": 0,
+			"maxPass": 19,
+			"avgAudit": 0.08
+		},
+		{
+			"sections_dept": "cens",
+			"minFail": 0,
+			"maxPass": 279,
+			"avgAudit": 0.16
+		},
+		{
+			"sections_dept": "chbe",
+			"minFail": 0,
+			"maxPass": 208,
+			"avgAudit": 0.18
+		},
+		{
+			"sections_dept": "chem",
+			"minFail": 0,
+			"maxPass": 1762,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "chil",
+			"minFail": 0,
+			"maxPass": 8,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "chin",
+			"minFail": 0,
+			"maxPass": 436,
+			"avgAudit": 0.29
+		},
+		{
+			"sections_dept": "cics",
+			"minFail": 0,
+			"maxPass": 35,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "civl",
+			"minFail": 0,
+			"maxPass": 285,
+			"avgAudit": 0.22
+		},
+		{
+			"sections_dept": "clch",
+			"minFail": 0,
+			"maxPass": 16,
+			"avgAudit": 0.29
+		},
+		{
+			"sections_dept": "clst",
+			"minFail": 0,
+			"maxPass": 730,
+			"avgAudit": 0.18
+		},
+		{
+			"sections_dept": "cnps",
+			"minFail": 0,
+			"maxPass": 214,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "cnrs",
+			"minFail": 0,
+			"maxPass": 60,
+			"avgAudit": 0.32
+		},
+		{
+			"sections_dept": "cnto",
+			"minFail": 0,
+			"maxPass": 20,
+			"avgAudit": 5.8
+		},
+		{
+			"sections_dept": "coec",
+			"minFail": 0,
+			"maxPass": 156,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "cogs",
+			"minFail": 0,
+			"maxPass": 262,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "cohr",
+			"minFail": 0,
+			"maxPass": 47,
+			"avgAudit": 0.1
+		},
+		{
+			"sections_dept": "comm",
+			"minFail": 0,
+			"maxPass": 1367,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "cons",
+			"minFail": 0,
+			"maxPass": 284,
+			"avgAudit": 0.34
+		},
+		{
+			"sections_dept": "cpen",
+			"minFail": 0,
+			"maxPass": 256,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "cpsc",
+			"minFail": 0,
+			"maxPass": 966,
+			"avgAudit": 0.21
+		},
+		{
+			"sections_dept": "crwr",
+			"minFail": 0,
+			"maxPass": 1111,
+			"avgAudit": 0.23
+		},
+		{
+			"sections_dept": "dani",
+			"minFail": 0,
+			"maxPass": 22,
+			"avgAudit": 0.46
+		},
+		{
+			"sections_dept": "dent",
+			"minFail": 0,
+			"maxPass": 59,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "dhyg",
+			"minFail": 0,
+			"maxPass": 75,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "eced",
+			"minFail": 0,
+			"maxPass": 72,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "econ",
+			"minFail": 0,
+			"maxPass": 2438,
+			"avgAudit": 0.26
+		},
+		{
+			"sections_dept": "edcp",
+			"minFail": 0,
+			"maxPass": 102,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "edst",
+			"minFail": 0,
+			"maxPass": 64,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "educ",
+			"minFail": 0,
+			"maxPass": 202,
+			"avgAudit": 0.25
+		},
+		{
+			"sections_dept": "eece",
+			"minFail": 0,
+			"maxPass": 55,
+			"avgAudit": 0.32
+		},
+		{
+			"sections_dept": "elec",
+			"minFail": 0,
+			"maxPass": 307,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "ends",
+			"minFail": 0,
+			"maxPass": 160,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "engl",
+			"minFail": 0,
+			"maxPass": 2994,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "enph",
+			"minFail": 0,
+			"maxPass": 64,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "envr",
+			"minFail": 0,
+			"maxPass": 92,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "eosc",
+			"minFail": 0,
+			"maxPass": 2016,
+			"avgAudit": 0.11
+		},
+		{
+			"sections_dept": "epse",
+			"minFail": 0,
+			"maxPass": 185,
+			"avgAudit": 0.16
+		},
+		{
+			"sections_dept": "etec",
+			"minFail": 0,
+			"maxPass": 107,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "fhis",
+			"minFail": 0,
+			"maxPass": 15,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "fipr",
+			"minFail": 0,
+			"maxPass": 94,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "fish",
+			"minFail": 0,
+			"maxPass": 10,
+			"avgAudit": 0.5
+		},
+		{
+			"sections_dept": "fist",
+			"minFail": 0,
+			"maxPass": 270,
+			"avgAudit": 0.26
+		},
+		{
+			"sections_dept": "fmst",
+			"minFail": 0,
+			"maxPass": 566,
+			"avgAudit": 0.08
+		},
+		{
+			"sections_dept": "fnel",
+			"minFail": 0,
+			"maxPass": 38,
+			"avgAudit": 0.5
+		},
+		{
+			"sections_dept": "fnh",
+			"minFail": 0,
+			"maxPass": 518,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "fnis",
+			"minFail": 0,
+			"maxPass": 92,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "food",
+			"minFail": 0,
+			"maxPass": 31,
+			"avgAudit": 0.12
+		},
+		{
+			"sections_dept": "fopr",
+			"minFail": 0,
+			"maxPass": 58,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "fre",
+			"minFail": 0,
+			"maxPass": 121,
+			"avgAudit": 0.11
+		},
+		{
+			"sections_dept": "fren",
+			"minFail": 0,
+			"maxPass": 435,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "frst",
+			"minFail": 0,
+			"maxPass": 245,
+			"avgAudit": 0.3
+		},
+		{
+			"sections_dept": "gbpr",
+			"minFail": 0,
+			"maxPass": 8,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "geob",
+			"minFail": 0,
+			"maxPass": 565,
+			"avgAudit": 0.14
+		},
+		{
+			"sections_dept": "geog",
+			"minFail": 0,
+			"maxPass": 472,
+			"avgAudit": 0.14
+		},
+		{
+			"sections_dept": "germ",
+			"minFail": 0,
+			"maxPass": 597,
+			"avgAudit": 0.5
+		},
+		{
+			"sections_dept": "gpp",
+			"minFail": 0,
+			"maxPass": 28,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "grek",
+			"minFail": 0,
+			"maxPass": 27,
+			"avgAudit": 0.32
+		},
+		{
+			"sections_dept": "grsj",
+			"minFail": 0,
+			"maxPass": 238,
+			"avgAudit": 0.11
+		},
+		{
+			"sections_dept": "gsat",
+			"minFail": 0,
+			"maxPass": 18,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "hebr",
+			"minFail": 0,
+			"maxPass": 24,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "hgse",
+			"minFail": 0,
+			"maxPass": 21,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "hinu",
+			"minFail": 0,
+			"maxPass": 25,
+			"avgAudit": 0.63
+		},
+		{
+			"sections_dept": "hist",
+			"minFail": 0,
+			"maxPass": 353,
+			"avgAudit": 0.27
+		},
+		{
+			"sections_dept": "hunu",
+			"minFail": 0,
+			"maxPass": 11,
+			"avgAudit": 0.08
+		},
+		{
+			"sections_dept": "iar",
+			"minFail": 0,
+			"maxPass": 5,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "igen",
+			"minFail": 0,
+			"maxPass": 59,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "info",
+			"minFail": 0,
+			"maxPass": 40,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "isci",
+			"minFail": 0,
+			"maxPass": 54,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "ital",
+			"minFail": 0,
+			"maxPass": 272,
+			"avgAudit": 0.38
+		},
+		{
+			"sections_dept": "itst",
+			"minFail": 0,
+			"maxPass": 36,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "iwme",
+			"minFail": 0,
+			"maxPass": 23,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "japn",
+			"minFail": 0,
+			"maxPass": 500,
+			"avgAudit": 0.39
+		},
+		{
+			"sections_dept": "jrnl",
+			"minFail": 0,
+			"maxPass": 56,
+			"avgAudit": 0.06
+		},
+		{
+			"sections_dept": "kin",
+			"minFail": 0,
+			"maxPass": 258,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "korn",
+			"minFail": 0,
+			"maxPass": 67,
+			"avgAudit": 0.45
+		},
+		{
+			"sections_dept": "lais",
+			"minFail": 0,
+			"maxPass": 7,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "larc",
+			"minFail": 0,
+			"maxPass": 36,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "laso",
+			"minFail": 0,
+			"maxPass": 89,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "last",
+			"minFail": 0,
+			"maxPass": 47,
+			"avgAudit": 0.38
+		},
+		{
+			"sections_dept": "latn",
+			"minFail": 0,
+			"maxPass": 135,
+			"avgAudit": 0.55
+		},
+		{
+			"sections_dept": "law",
+			"minFail": 0,
+			"maxPass": 190,
+			"avgAudit": 0.16
+		},
+		{
+			"sections_dept": "lfs",
+			"minFail": 0,
+			"maxPass": 360,
+			"avgAudit": 0.03
+		},
+		{
+			"sections_dept": "libe",
+			"minFail": 0,
+			"maxPass": 71,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "libr",
+			"minFail": 0,
+			"maxPass": 75,
+			"avgAudit": 0.22
+		},
+		{
+			"sections_dept": "ling",
+			"minFail": 0,
+			"maxPass": 641,
+			"avgAudit": 0.17
+		},
+		{
+			"sections_dept": "lled",
+			"minFail": 0,
+			"maxPass": 304,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "math",
+			"minFail": 0,
+			"maxPass": 1390,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "mdvl",
+			"minFail": 0,
+			"maxPass": 51,
+			"avgAudit": 0.1
+		},
+		{
+			"sections_dept": "mech",
+			"minFail": 0,
+			"maxPass": 240,
+			"avgAudit": 0.12
+		},
+		{
+			"sections_dept": "medg",
+			"minFail": 0,
+			"maxPass": 37,
+			"avgAudit": 0.19
+		},
+		{
+			"sections_dept": "medi",
+			"minFail": 0,
+			"maxPass": 49,
+			"avgAudit": 0.38
+		},
+		{
+			"sections_dept": "micb",
+			"minFail": 0,
+			"maxPass": 740,
+			"avgAudit": 0.29
+		},
+		{
+			"sections_dept": "midw",
+			"minFail": 0,
+			"maxPass": 21,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "mine",
+			"minFail": 0,
+			"maxPass": 109,
+			"avgAudit": 0.31
+		},
+		{
+			"sections_dept": "mrne",
+			"minFail": 0,
+			"maxPass": 7,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "mtrl",
+			"minFail": 0,
+			"maxPass": 95,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "musc",
+			"minFail": 0,
+			"maxPass": 148,
+			"avgAudit": 0.21
+		},
+		{
+			"sections_dept": "name",
+			"minFail": 0,
+			"maxPass": 16,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "nest",
+			"minFail": 0,
+			"maxPass": 111,
+			"avgAudit": 0.27
+		},
+		{
+			"sections_dept": "nrsc",
+			"minFail": 0,
+			"maxPass": 36,
+			"avgAudit": 0.42
+		},
+		{
+			"sections_dept": "nurs",
+			"minFail": 0,
+			"maxPass": 120,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "obst",
+			"minFail": 0,
+			"maxPass": 12,
+			"avgAudit": 0.06
+		},
+		{
+			"sections_dept": "onco",
+			"minFail": 0,
+			"maxPass": 23,
+			"avgAudit": 0.44
+		},
+		{
+			"sections_dept": "path",
+			"minFail": 0,
+			"maxPass": 148,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "pcth",
+			"minFail": 0,
+			"maxPass": 208,
+			"avgAudit": 0.02
+		},
+		{
+			"sections_dept": "pers",
+			"minFail": 0,
+			"maxPass": 24,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "phar",
+			"minFail": 0,
+			"maxPass": 234,
+			"avgAudit": 0.01
+		},
+		{
+			"sections_dept": "phil",
+			"minFail": 0,
+			"maxPass": 1245,
+			"avgAudit": 0.24
+		},
+		{
+			"sections_dept": "phrm",
+			"minFail": 0,
+			"maxPass": 218,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "phth",
+			"minFail": 0,
+			"maxPass": 83,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "phys",
+			"minFail": 0,
+			"maxPass": 1558,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "plan",
+			"minFail": 0,
+			"maxPass": 65,
+			"avgAudit": 0.12
+		},
+		{
+			"sections_dept": "poli",
+			"minFail": 0,
+			"maxPass": 917,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "pols",
+			"minFail": 0,
+			"maxPass": 36,
+			"avgAudit": 0.36
+		},
+		{
+			"sections_dept": "port",
+			"minFail": 0,
+			"maxPass": 36,
+			"avgAudit": 0.6
+		},
+		{
+			"sections_dept": "psyc",
+			"minFail": 0,
+			"maxPass": 2289,
+			"avgAudit": 0.12
+		},
+		{
+			"sections_dept": "punj",
+			"minFail": 0,
+			"maxPass": 51,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "relg",
+			"minFail": 0,
+			"maxPass": 104,
+			"avgAudit": 0.31
+		},
+		{
+			"sections_dept": "rgla",
+			"minFail": 0,
+			"maxPass": 25,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "rhsc",
+			"minFail": 0,
+			"maxPass": 81,
+			"avgAudit": 2.79
+		},
+		{
+			"sections_dept": "rmes",
+			"minFail": 0,
+			"maxPass": 24,
+			"avgAudit": 0.29
+		},
+		{
+			"sections_dept": "rmst",
+			"minFail": 0,
+			"maxPass": 38,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "rsot",
+			"minFail": 0,
+			"maxPass": 54,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "russ",
+			"minFail": 0,
+			"maxPass": 105,
+			"avgAudit": 0.46
+		},
+		{
+			"sections_dept": "sans",
+			"minFail": 0,
+			"maxPass": 11,
+			"avgAudit": 0.4
+		},
+		{
+			"sections_dept": "scan",
+			"minFail": 0,
+			"maxPass": 78,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "scie",
+			"minFail": 0,
+			"maxPass": 472,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "soci",
+			"minFail": 0,
+			"maxPass": 450,
+			"avgAudit": 0.27
+		},
+		{
+			"sections_dept": "soil",
+			"minFail": 0,
+			"maxPass": 16,
+			"avgAudit": 0.2
+		},
+		{
+			"sections_dept": "sowk",
+			"minFail": 0,
+			"maxPass": 116,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "span",
+			"minFail": 0,
+			"maxPass": 534,
+			"avgAudit": 0.35
+		},
+		{
+			"sections_dept": "spha",
+			"minFail": 0,
+			"maxPass": 44,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "spph",
+			"minFail": 0,
+			"maxPass": 113,
+			"avgAudit": 0.35
+		},
+		{
+			"sections_dept": "stat",
+			"minFail": 0,
+			"maxPass": 827,
+			"avgAudit": 0.34
+		},
+		{
+			"sections_dept": "sts",
+			"minFail": 0,
+			"maxPass": 8,
+			"avgAudit": 0.83
+		},
+		{
+			"sections_dept": "surg",
+			"minFail": 0,
+			"maxPass": 28,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "swed",
+			"minFail": 0,
+			"maxPass": 57,
+			"avgAudit": 0.15
+		},
+		{
+			"sections_dept": "test",
+			"minFail": 0,
+			"maxPass": 3,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "thtr",
+			"minFail": 0,
+			"maxPass": 191,
+			"avgAudit": 0.04
+		},
+		{
+			"sections_dept": "udes",
+			"minFail": 0,
+			"maxPass": 16,
+			"avgAudit": 0.13
+		},
+		{
+			"sections_dept": "ufor",
+			"minFail": 0,
+			"maxPass": 54,
+			"avgAudit": 0.33
+		},
+		{
+			"sections_dept": "urst",
+			"minFail": 0,
+			"maxPass": 75,
+			"avgAudit": 0.09
+		},
+		{
+			"sections_dept": "ursy",
+			"minFail": 0,
+			"maxPass": 12,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "vant",
+			"minFail": 0,
+			"maxPass": 203,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "visa",
+			"minFail": 0,
+			"maxPass": 442,
+			"avgAudit": 0.07
+		},
+		{
+			"sections_dept": "wood",
+			"minFail": 0,
+			"maxPass": 91,
+			"avgAudit": 0.05
+		},
+		{
+			"sections_dept": "wrds",
+			"minFail": 0,
+			"maxPass": 1856,
+			"avgAudit": 0
+		},
+		{
+			"sections_dept": "zool",
+			"minFail": 0,
+			"maxPass": 13,
+			"avgAudit": 0
+		}
+	]
+}

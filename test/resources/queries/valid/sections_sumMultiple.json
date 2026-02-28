@@ -1,0 +1,789 @@
+{
+	"title": "sections_sumMultiple",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"totalEnrollment"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"totalEnrollment"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"totalEnrollment": {
+						"SUM": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "comm",
+			"totalEnrollment": 283059
+		},
+		{
+			"sections_dept": "biol",
+			"totalEnrollment": 251276
+		},
+		{
+			"sections_dept": "math",
+			"totalEnrollment": 248864
+		},
+		{
+			"sections_dept": "econ",
+			"totalEnrollment": 219390
+		},
+		{
+			"sections_dept": "psyc",
+			"totalEnrollment": 188615
+		},
+		{
+			"sections_dept": "chem",
+			"totalEnrollment": 153332
+		},
+		{
+			"sections_dept": "engl",
+			"totalEnrollment": 134288
+		},
+		{
+			"sections_dept": "eosc",
+			"totalEnrollment": 133395
+		},
+		{
+			"sections_dept": "busi",
+			"totalEnrollment": 109782
+		},
+		{
+			"sections_dept": "phys",
+			"totalEnrollment": 98312
+		},
+		{
+			"sections_dept": "phar",
+			"totalEnrollment": 87612
+		},
+		{
+			"sections_dept": "cpsc",
+			"totalEnrollment": 86761
+		},
+		{
+			"sections_dept": "civl",
+			"totalEnrollment": 85072
+		},
+		{
+			"sections_dept": "fnh",
+			"totalEnrollment": 63383
+		},
+		{
+			"sections_dept": "mech",
+			"totalEnrollment": 62388
+		},
+		{
+			"sections_dept": "poli",
+			"totalEnrollment": 61159
+		},
+		{
+			"sections_dept": "apsc",
+			"totalEnrollment": 57100
+		},
+		{
+			"sections_dept": "geog",
+			"totalEnrollment": 53089
+		},
+		{
+			"sections_dept": "hist",
+			"totalEnrollment": 49135
+		},
+		{
+			"sections_dept": "kin",
+			"totalEnrollment": 43855
+		},
+		{
+			"sections_dept": "chbe",
+			"totalEnrollment": 42309
+		},
+		{
+			"sections_dept": "micb",
+			"totalEnrollment": 42098
+		},
+		{
+			"sections_dept": "fren",
+			"totalEnrollment": 40317
+		},
+		{
+			"sections_dept": "frst",
+			"totalEnrollment": 38104
+		},
+		{
+			"sections_dept": "asia",
+			"totalEnrollment": 36930
+		},
+		{
+			"sections_dept": "stat",
+			"totalEnrollment": 35761
+		},
+		{
+			"sections_dept": "chin",
+			"totalEnrollment": 34563
+		},
+		{
+			"sections_dept": "law",
+			"totalEnrollment": 33891
+		},
+		{
+			"sections_dept": "germ",
+			"totalEnrollment": 32804
+		},
+		{
+			"sections_dept": "phil",
+			"totalEnrollment": 31804
+		},
+		{
+			"sections_dept": "ling",
+			"totalEnrollment": 31568
+		},
+		{
+			"sections_dept": "nurs",
+			"totalEnrollment": 29588
+		},
+		{
+			"sections_dept": "geob",
+			"totalEnrollment": 27092
+		},
+		{
+			"sections_dept": "span",
+			"totalEnrollment": 27085
+		},
+		{
+			"sections_dept": "fmst",
+			"totalEnrollment": 27059
+		},
+		{
+			"sections_dept": "bioc",
+			"totalEnrollment": 25740
+		},
+		{
+			"sections_dept": "clst",
+			"totalEnrollment": 25709
+		},
+		{
+			"sections_dept": "crwr",
+			"totalEnrollment": 24981
+		},
+		{
+			"sections_dept": "epse",
+			"totalEnrollment": 24928
+		},
+		{
+			"sections_dept": "japn",
+			"totalEnrollment": 24404
+		},
+		{
+			"sections_dept": "musc",
+			"totalEnrollment": 24097
+		},
+		{
+			"sections_dept": "visa",
+			"totalEnrollment": 23881
+		},
+		{
+			"sections_dept": "cnps",
+			"totalEnrollment": 23058
+		},
+		{
+			"sections_dept": "mtrl",
+			"totalEnrollment": 21558
+		},
+		{
+			"sections_dept": "soci",
+			"totalEnrollment": 19804
+		},
+		{
+			"sections_dept": "mine",
+			"totalEnrollment": 19432
+		},
+		{
+			"sections_dept": "arth",
+			"totalEnrollment": 18999
+		},
+		{
+			"sections_dept": "arch",
+			"totalEnrollment": 16376
+		},
+		{
+			"sections_dept": "lfs",
+			"totalEnrollment": 16084
+		},
+		{
+			"sections_dept": "cons",
+			"totalEnrollment": 14986
+		},
+		{
+			"sections_dept": "astr",
+			"totalEnrollment": 14406
+		},
+		{
+			"sections_dept": "lled",
+			"totalEnrollment": 14266
+		},
+		{
+			"sections_dept": "spph",
+			"totalEnrollment": 12812
+		},
+		{
+			"sections_dept": "sowk",
+			"totalEnrollment": 12711
+		},
+		{
+			"sections_dept": "bafi",
+			"totalEnrollment": 12709
+		},
+		{
+			"sections_dept": "apbi",
+			"totalEnrollment": 12398
+		},
+		{
+			"sections_dept": "anth",
+			"totalEnrollment": 11826
+		},
+		{
+			"sections_dept": "caps",
+			"totalEnrollment": 11652
+		},
+		{
+			"sections_dept": "audi",
+			"totalEnrollment": 11190
+		},
+		{
+			"sections_dept": "etec",
+			"totalEnrollment": 11108
+		},
+		{
+			"sections_dept": "fist",
+			"totalEnrollment": 10470
+		},
+		{
+			"sections_dept": "thtr",
+			"totalEnrollment": 10432
+		},
+		{
+			"sections_dept": "libr",
+			"totalEnrollment": 10279
+		},
+		{
+			"sections_dept": "wood",
+			"totalEnrollment": 9968
+		},
+		{
+			"sections_dept": "spha",
+			"totalEnrollment": 9745
+		},
+		{
+			"sections_dept": "phth",
+			"totalEnrollment": 9526
+		},
+		{
+			"sections_dept": "ba",
+			"totalEnrollment": 9118
+		},
+		{
+			"sections_dept": "path",
+			"totalEnrollment": 9003
+		},
+		{
+			"sections_dept": "ital",
+			"totalEnrollment": 8948
+		},
+		{
+			"sections_dept": "fre",
+			"totalEnrollment": 8819
+		},
+		{
+			"sections_dept": "bama",
+			"totalEnrollment": 8679
+		},
+		{
+			"sections_dept": "bahr",
+			"totalEnrollment": 8405
+		},
+		{
+			"sections_dept": "adhe",
+			"totalEnrollment": 8242
+		},
+		{
+			"sections_dept": "elec",
+			"totalEnrollment": 8136
+		},
+		{
+			"sections_dept": "rsot",
+			"totalEnrollment": 7730
+		},
+		{
+			"sections_dept": "dhyg",
+			"totalEnrollment": 7342
+		},
+		{
+			"sections_dept": "basm",
+			"totalEnrollment": 7282
+		},
+		{
+			"sections_dept": "wrds",
+			"totalEnrollment": 7154
+		},
+		{
+			"sections_dept": "baac",
+			"totalEnrollment": 6975
+		},
+		{
+			"sections_dept": "grsj",
+			"totalEnrollment": 6928
+		},
+		{
+			"sections_dept": "cogs",
+			"totalEnrollment": 6720
+		},
+		{
+			"sections_dept": "edst",
+			"totalEnrollment": 5809
+		},
+		{
+			"sections_dept": "cohr",
+			"totalEnrollment": 5774
+		},
+		{
+			"sections_dept": "scie",
+			"totalEnrollment": 5698
+		},
+		{
+			"sections_dept": "eece",
+			"totalEnrollment": 5688
+		},
+		{
+			"sections_dept": "dent",
+			"totalEnrollment": 5670
+		},
+		{
+			"sections_dept": "larc",
+			"totalEnrollment": 5421
+		},
+		{
+			"sections_dept": "edcp",
+			"totalEnrollment": 5230
+		},
+		{
+			"sections_dept": "ends",
+			"totalEnrollment": 5080
+		},
+		{
+			"sections_dept": "cens",
+			"totalEnrollment": 4894
+		},
+		{
+			"sections_dept": "pcth",
+			"totalEnrollment": 4820
+		},
+		{
+			"sections_dept": "fipr",
+			"totalEnrollment": 4654
+		},
+		{
+			"sections_dept": "educ",
+			"totalEnrollment": 4624
+		},
+		{
+			"sections_dept": "arst",
+			"totalEnrollment": 4523
+		},
+		{
+			"sections_dept": "basc",
+			"totalEnrollment": 4310
+		},
+		{
+			"sections_dept": "rhsc",
+			"totalEnrollment": 3796
+		},
+		{
+			"sections_dept": "cpen",
+			"totalEnrollment": 3698
+		},
+		{
+			"sections_dept": "relg",
+			"totalEnrollment": 3570
+		},
+		{
+			"sections_dept": "bams",
+			"totalEnrollment": 3495
+		},
+		{
+			"sections_dept": "bait",
+			"totalEnrollment": 3492
+		},
+		{
+			"sections_dept": "medg",
+			"totalEnrollment": 3487
+		},
+		{
+			"sections_dept": "eced",
+			"totalEnrollment": 3448
+		},
+		{
+			"sections_dept": "russ",
+			"totalEnrollment": 3280
+		},
+		{
+			"sections_dept": "envr",
+			"totalEnrollment": 3146
+		},
+		{
+			"sections_dept": "nest",
+			"totalEnrollment": 3116
+		},
+		{
+			"sections_dept": "astu",
+			"totalEnrollment": 3092
+		},
+		{
+			"sections_dept": "libe",
+			"totalEnrollment": 3076
+		},
+		{
+			"sections_dept": "baen",
+			"totalEnrollment": 2960
+		},
+		{
+			"sections_dept": "bapa",
+			"totalEnrollment": 2842
+		},
+		{
+			"sections_dept": "plan",
+			"totalEnrollment": 2685
+		},
+		{
+			"sections_dept": "food",
+			"totalEnrollment": 2622
+		},
+		{
+			"sections_dept": "midw",
+			"totalEnrollment": 2427
+		},
+		{
+			"sections_dept": "igen",
+			"totalEnrollment": 2230
+		},
+		{
+			"sections_dept": "babs",
+			"totalEnrollment": 2170
+		},
+		{
+			"sections_dept": "phrm",
+			"totalEnrollment": 2158
+		},
+		{
+			"sections_dept": "enph",
+			"totalEnrollment": 2124
+		},
+		{
+			"sections_dept": "atsc",
+			"totalEnrollment": 2008
+		},
+		{
+			"sections_dept": "isci",
+			"totalEnrollment": 2004
+		},
+		{
+			"sections_dept": "korn",
+			"totalEnrollment": 1940
+		},
+		{
+			"sections_dept": "arcl",
+			"totalEnrollment": 1824
+		},
+		{
+			"sections_dept": "medi",
+			"totalEnrollment": 1717
+		},
+		{
+			"sections_dept": "rmes",
+			"totalEnrollment": 1714
+		},
+		{
+			"sections_dept": "bmeg",
+			"totalEnrollment": 1712
+		},
+		{
+			"sections_dept": "itst",
+			"totalEnrollment": 1680
+		},
+		{
+			"sections_dept": "fopr",
+			"totalEnrollment": 1674
+		},
+		{
+			"sections_dept": "scan",
+			"totalEnrollment": 1618
+		},
+		{
+			"sections_dept": "anat",
+			"totalEnrollment": 1478
+		},
+		{
+			"sections_dept": "punj",
+			"totalEnrollment": 1444
+		},
+		{
+			"sections_dept": "hgse",
+			"totalEnrollment": 1338
+		},
+		{
+			"sections_dept": "urst",
+			"totalEnrollment": 1296
+		},
+		{
+			"sections_dept": "cell",
+			"totalEnrollment": 1258
+		},
+		{
+			"sections_dept": "latn",
+			"totalEnrollment": 1192
+		},
+		{
+			"sections_dept": "asic",
+			"totalEnrollment": 1142
+		},
+		{
+			"sections_dept": "nrsc",
+			"totalEnrollment": 1094
+		},
+		{
+			"sections_dept": "jrnl",
+			"totalEnrollment": 1082
+		},
+		{
+			"sections_dept": "ceen",
+			"totalEnrollment": 1046
+		},
+		{
+			"sections_dept": "laso",
+			"totalEnrollment": 1032
+		},
+		{
+			"sections_dept": "coec",
+			"totalEnrollment": 976
+		},
+		{
+			"sections_dept": "cnrs",
+			"totalEnrollment": 883
+		},
+		{
+			"sections_dept": "last",
+			"totalEnrollment": 858
+		},
+		{
+			"sections_dept": "vant",
+			"totalEnrollment": 784
+		},
+		{
+			"sections_dept": "cics",
+			"totalEnrollment": 780
+		},
+		{
+			"sections_dept": "bala",
+			"totalEnrollment": 768
+		},
+		{
+			"sections_dept": "mdvl",
+			"totalEnrollment": 766
+		},
+		{
+			"sections_dept": "port",
+			"totalEnrollment": 760
+		},
+		{
+			"sections_dept": "swed",
+			"totalEnrollment": 674
+		},
+		{
+			"sections_dept": "baul",
+			"totalEnrollment": 574
+		},
+		{
+			"sections_dept": "name",
+			"totalEnrollment": 566
+		},
+		{
+			"sections_dept": "fnis",
+			"totalEnrollment": 506
+		},
+		{
+			"sections_dept": "appp",
+			"totalEnrollment": 492
+		},
+		{
+			"sections_dept": "soil",
+			"totalEnrollment": 476
+		},
+		{
+			"sections_dept": "pers",
+			"totalEnrollment": 455
+		},
+		{
+			"sections_dept": "pols",
+			"totalEnrollment": 440
+		},
+		{
+			"sections_dept": "gpp",
+			"totalEnrollment": 406
+		},
+		{
+			"sections_dept": "obst",
+			"totalEnrollment": 386
+		},
+		{
+			"sections_dept": "bota",
+			"totalEnrollment": 376
+		},
+		{
+			"sections_dept": "surg",
+			"totalEnrollment": 364
+		},
+		{
+			"sections_dept": "arbc",
+			"totalEnrollment": 350
+		},
+		{
+			"sections_dept": "ccst",
+			"totalEnrollment": 338
+		},
+		{
+			"sections_dept": "gsat",
+			"totalEnrollment": 332
+		},
+		{
+			"sections_dept": "dani",
+			"totalEnrollment": 320
+		},
+		{
+			"sections_dept": "rmst",
+			"totalEnrollment": 312
+		},
+		{
+			"sections_dept": "hinu",
+			"totalEnrollment": 294
+		},
+		{
+			"sections_dept": "grek",
+			"totalEnrollment": 292
+		},
+		{
+			"sections_dept": "fnel",
+			"totalEnrollment": 288
+		},
+		{
+			"sections_dept": "onco",
+			"totalEnrollment": 288
+		},
+		{
+			"sections_dept": "fish",
+			"totalEnrollment": 280
+		},
+		{
+			"sections_dept": "zool",
+			"totalEnrollment": 239
+		},
+		{
+			"sections_dept": "ufor",
+			"totalEnrollment": 238
+		},
+		{
+			"sections_dept": "udes",
+			"totalEnrollment": 236
+		},
+		{
+			"sections_dept": "biof",
+			"totalEnrollment": 219
+		},
+		{
+			"sections_dept": "mrne",
+			"totalEnrollment": 218
+		},
+		{
+			"sections_dept": "hebr",
+			"totalEnrollment": 200
+		},
+		{
+			"sections_dept": "rgla",
+			"totalEnrollment": 198
+		},
+		{
+			"sections_dept": "sans",
+			"totalEnrollment": 164
+		},
+		{
+			"sections_dept": "hunu",
+			"totalEnrollment": 162
+		},
+		{
+			"sections_dept": "clch",
+			"totalEnrollment": 158
+		},
+		{
+			"sections_dept": "info",
+			"totalEnrollment": 80
+		},
+		{
+			"sections_dept": "chil",
+			"totalEnrollment": 72
+		},
+		{
+			"sections_dept": "sts",
+			"totalEnrollment": 72
+		},
+		{
+			"sections_dept": "cnto",
+			"totalEnrollment": 65
+		},
+		{
+			"sections_dept": "fhis",
+			"totalEnrollment": 48
+		},
+		{
+			"sections_dept": "iwme",
+			"totalEnrollment": 46
+		},
+		{
+			"sections_dept": "ursy",
+			"totalEnrollment": 42
+		},
+		{
+			"sections_dept": "aanb",
+			"totalEnrollment": 30
+		},
+		{
+			"sections_dept": "gbpr",
+			"totalEnrollment": 26
+		},
+		{
+			"sections_dept": "lais",
+			"totalEnrollment": 26
+		},
+		{
+			"sections_dept": "iar",
+			"totalEnrollment": 14
+		},
+		{
+			"sections_dept": "test",
+			"totalEnrollment": 3
+		}
+	]
+}

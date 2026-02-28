@@ -1,0 +1,113 @@
+{
+	"title": "orAndFilter",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"EQ": {
+						"sections_year": 2019
+					}
+				},
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 96
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "math"
+							}
+						}
+					]
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_year",
+				"sections_avg",
+				"sections_dept"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_year": 2009,
+			"sections_avg": 96.44,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 96.44,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2015,
+			"sections_avg": 96.25,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 96.25,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2016,
+			"sections_avg": 97.25,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 97.25,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2009,
+			"sections_avg": 99.78,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 99.78,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2010,
+			"sections_avg": 97.48,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 97.48,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2010,
+			"sections_avg": 97.09,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 97.09,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 2011,
+			"sections_avg": 96.83,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 96.83,
+			"sections_dept": "math"
+		},
+		{
+			"sections_year": 1900,
+			"sections_avg": 96.33,
+			"sections_dept": "math"
+		}
+	]
+}

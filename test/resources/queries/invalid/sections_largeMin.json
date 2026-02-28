@@ -1,0 +1,33 @@
+{
+	"title": "sections_largeMin",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_uuid",
+				"minFail"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"minFail"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept",
+				"sections_uuid"
+			],
+			"APPLY": [
+				{
+					"minFail": {
+						"MIN": "sections_fail"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "ResultTooLargeError"
+}

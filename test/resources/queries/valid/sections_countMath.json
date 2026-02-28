@@ -1,0 +1,63 @@
+{
+	"title": "sections_countMath",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "math"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minAvg",
+				"maxAvg",
+				"avgAvg",
+				"numSections",
+				"totalPass"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				},
+				{
+					"avgAvg": {
+						"AVG": "sections_avg"
+					}
+				},
+				{
+					"numSections": {
+						"COUNT": "sections_uuid"
+					}
+				},
+				{
+					"totalPass": {
+						"SUM": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"minAvg": 46.52,
+			"maxAvg": 99.78,
+			"avgAvg": 72.03,
+			"numSections": 2772,
+			"totalPass": 248864
+		}
+	]
+}

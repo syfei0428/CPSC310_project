@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Sections Insights</title>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+	<style>
+		/* (kept your original styles but removed accidental duplicates)
+		   I left the same look-and-feel as your provided CSS, minor cleanups. */
+		* { margin: 0; padding: 0; box-sizing: border-box; }
+		:root {
+			--ubc-blue: #002145;
+			--ubc-blue-light: #003A87;
+			--ubc-blue-lighter: #0055B7;
+			--ubc-gold: #FFD700;
+			--ubc-gold-dark: #F5A623;
+			--ubc-gold-light: #FFE87C;
+			--primary: var(--ubc-blue);
+			--secondary: var(--ubc-blue-light);
+			--accent: var(--ubc-gold);
+			--accent-dark: var(--ubc-gold-dark);
+			--success: #28a745;
+			--danger: #dc3545;
+			--warning: var(--ubc-gold-dark);
+			--light: #f8f9fa;
+			--dark: #333;
+			--border: #dee2e6;
+		}
+		html { scroll-behavior: smooth; }
+		body {
+			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 50%, var(--ubc-blue-lighter) 100%);
+			min-height: 100vh; padding: 20px; color: var(--dark);
+		}
+		.container {
+			max-width: 1600px; margin: 0 auto; background: white; border-radius: 16px;
+			box-shadow: 0 20px 60px rgba(0,33,69,0.3); overflow: hidden; transition: background 0.3s, color 0.3s;
+		}
+		header {
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 100%);
+			color: white;
+			padding: 50px 30px; text-align: center; position: relative; overflow: hidden;
+		}
+		header::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: linear-gradient(135deg, transparent 0%, rgba(255,215,0,0.1) 50%, transparent 100%);
+			pointer-events: none;
+		}
+		header h1 { 
+			font-size: 2.6rem; 
+			margin-bottom: 10px; 
+			font-weight: 700; 
+			letter-spacing: -0.5px;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+			position: relative;
+			z-index: 1;
+		}
+		.subtitle { 
+			font-size: 1.1rem; 
+			font-weight: 300; 
+			opacity: 0.95;
+			position: relative;
+			z-index: 1;
+		}
+		.main-content { padding: 30px; }
+		.section { margin-bottom: 40px; }
+		h2 {
+			color: var(--ubc-blue); 
+			margin-bottom: 16px; 
+			font-size: 1.5rem;
+			border-bottom: 3px solid var(--ubc-gold); 
+			padding-bottom: 10px; 
+			font-weight: 600;
+			position: relative;
+		}
+		h2::after {
+			content: '';
+			position: absolute;
+			bottom: -3px;
+			left: 0;
+			width: 60px;
+			height: 3px;
+			background: var(--ubc-blue);
+		}
+		.upload-section { 
+			background: linear-gradient(135deg, #ffffff 0%, var(--light) 100%); 
+			padding: 25px; 
+			border-radius: 12px; 
+			border: 2px dashed var(--ubc-blue);
+			box-shadow: 0 4px 12px rgba(0,33,69,0.08);
+			transition: all 0.3s ease;
+		}
+		.upload-section:hover {
+			border-color: var(--ubc-gold);
+			box-shadow: 0 6px 16px rgba(0,33,69,0.12);
+		}
+		.form-group { margin-bottom: 14px; }
+		label { display:block; margin-bottom:6px; font-weight:600; color:var(--dark); font-size:0.95rem; }
+		input[type="text"], input[type="file"], select {
+			width:100%; padding:10px 12px; border:2px solid var(--border); border-radius:6px; font-size:1rem; background:white; color:var(--dark);
+		}
+		input:focus, select:focus { 
+			outline: none; 
+			border-color: var(--ubc-blue); 
+			box-shadow: 0 0 0 3px rgba(0,33,69,0.1);
+		}
+		input.error { border-color: var(--danger); } 
+		input.success { border-color: var(--success); }
+		input[type="file"]::file-selector-button {
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 100%); 
+			color: white; 
+			border: none; 
+			padding: 8px 16px; 
+			border-radius: 6px; 
+			cursor: pointer; 
+			font-weight: 600;
+			transition: all 0.3s ease;
+		}
+		input[type="file"]::file-selector-button:hover {
+			background: linear-gradient(135deg, var(--ubc-blue-light) 0%, var(--ubc-blue-lighter) 100%);
+			transform: translateY(-1px);
+			box-shadow: 0 4px 8px rgba(0,33,69,0.2);
+		}
+		button {
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 100%); 
+			color: white; 
+			border: none; 
+			padding: 12px 24px; 
+			font-size: 1rem; 
+			border-radius: 8px; 
+			cursor: pointer; 
+			font-weight: 600;
+			transition: all 0.3s ease;
+			box-shadow: 0 4px 8px rgba(0,33,69,0.2);
+		}
+		button:hover:not(:disabled) {
+			background: linear-gradient(135deg, var(--ubc-blue-light) 0%, var(--ubc-blue-lighter) 100%);
+			transform: translateY(-2px);
+			box-shadow: 0 6px 12px rgba(0,33,69,0.3);
+		}
+		button:active:not(:disabled) {
+			transform: translateY(0);
+		}
+		button:disabled { 
+			background: #ccc; 
+			cursor: not-allowed; 
+			opacity: 0.7;
+			box-shadow: none;
+		}
+		.btn-small { padding: 8px 14px; font-size: 0.85rem; }
+		.btn-danger { 
+			background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+		}
+		.btn-success { 
+			background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+		}
+		.message { padding:12px 16px; border-radius:6px; margin-bottom:18px; display:none; font-weight:500; border-left:4px solid; }
+		.message.show { display:block; }
+		.message.error { background:#fee; border-left-color:var(--danger); color:#a00; }
+		.message.success { background:#efe; border-left-color:var(--success); color:#070; }
+		.stats-grid { 
+			display: grid; 
+			grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+			gap: 18px; 
+			margin-top: 10px; 
+		}
+		.stat-card { 
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 100%); 
+			color: white; 
+			padding: 24px 18px; 
+			border-radius: 12px; 
+			text-align: center;
+			box-shadow: 0 6px 16px rgba(0,33,69,0.2);
+			transition: all 0.3s ease;
+			position: relative;
+			overflow: hidden;
+		}
+		.stat-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			right: 0;
+			width: 80px;
+			height: 80px;
+			background: radial-gradient(circle, rgba(255,215,0,0.2) 0%, transparent 70%);
+			pointer-events: none;
+		}
+		.stat-card:hover {
+			transform: translateY(-4px);
+			box-shadow: 0 8px 20px rgba(0,33,69,0.3);
+		}
+		.stat-value { 
+			font-size: 2rem; 
+			font-weight: bold; 
+			margin-bottom: 8px;
+			color: var(--ubc-gold);
+			text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+		}
+		.stat-label {
+			font-size: 0.9rem;
+			opacity: 0.95;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+		}
+		.dataset-card { 
+			background: linear-gradient(135deg, #ffffff 0%, var(--light) 100%); 
+			padding: 18px; 
+			border-radius: 12px; 
+			border-left: 5px solid var(--ubc-gold); 
+			display: flex; 
+			justify-content: space-between; 
+			gap: 12px; 
+			align-items: center;
+			box-shadow: 0 4px 12px rgba(0,33,69,0.08);
+			transition: all 0.3s ease;
+		}
+		.dataset-card:hover {
+			box-shadow: 0 6px 16px rgba(0,33,69,0.15);
+			transform: translateX(4px);
+		}
+		.dataset-info h3 { color:var(--dark); margin-bottom:6px; font-size:1.05rem; font-weight:600; }
+		.dataset-meta { color:#666; font-size:0.9rem; display:flex; gap:10px; flex-wrap:wrap; }
+		.dataset-badge { 
+			background: linear-gradient(135deg, var(--ubc-blue) 0%, var(--ubc-blue-light) 100%); 
+			color: white; 
+			padding: 6px 12px; 
+			border-radius: 20px; 
+			font-size: 0.8rem; 
+			font-weight: 600;
+			box-shadow: 0 2px 6px rgba(0,33,69,0.2);
+		}
+		.datasets-list { display: grid; gap: 16px; }
+		.charts-container { 
+			display: grid; 
+			grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); 
+			gap: 20px; 
+			margin-top: 12px; 
+		}
+		.chart-card { 
+			background: linear-gradient(135deg, #ffffff 0%, var(--light) 100%); 
+			padding: 20px; 
+			border-radius: 12px; 
+			box-shadow: 0 6px 16px rgba(0,33,69,0.1);
+			border: 1px solid rgba(0,33,69,0.1);
+			transition: all 0.3s ease;
+		}
+		.chart-card:hover {
+			box-shadow: 0 8px 20px rgba(0,33,69,0.15);
+			transform: translateY(-2px);
+		}
+		.chart-card h3 { 
+			color: var(--ubc-blue); 
+			margin-bottom: 12px; 
+			text-align: center; 
+			font-size: 1.1rem; 
+			font-weight: 600;
+			padding-bottom: 8px;
+			border-bottom: 2px solid var(--ubc-gold);
+		}
+		.chart-wrapper { position:relative; height:300px; }
+		.empty-state { text-align:center; padding:40px 12px; color:#999; }
+		.loading { text-align: center; padding: 30px 10px; color: var(--ubc-blue); }
+		.spinner { 
+			border: 4px solid #f3f3f3; 
+			border-top: 4px solid var(--ubc-blue); 
+			border-right: 4px solid var(--ubc-gold);
+			border-radius: 50%; 
+			width: 40px; 
+			height: 40px; 
+			animation: spin 1s linear infinite; 
+			margin: 0 auto 12px; 
+		}
+		@keyframes spin { 0%{transform:rotate(0)} 100%{transform:rotate(360deg)} }
+		@media (max-width:768px) { .main-content { padding:16px } .chart-wrapper { height:260px } }
+	</style>
+</head>
+<body>
+<div class="container">
+	<header>
+		<h1>UBC Sections Insights</h1>
+		<p class="subtitle">Analyze and visualize UBC course data with powerful insights</p>
+	</header>
+
+	<div class="main-content">
+		<div id="message" class="message" role="alert" aria-live="polite"></div>
+
+		<!-- Dashboard overview -->
+		<div class="section">
+			<h2>Dashboard Overview</h2>
+			<div class="stats-grid">
+				<div class="stat-card">
+					<div class="stat-value" id="totalDatasets">0</div>
+					<div class="stat-label">Total Datasets</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-value" id="totalRecords">0</div>
+					<div class="stat-label">Total Records</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-value" id="totalEnrollment">0</div>
+					<div class="stat-label">Total Enrollment</div>
+				</div>
+				<div class="stat-card">
+					<div class="stat-value" id="totalCourses">0</div>
+					<div class="stat-label">Total Courses</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Upload section -->
+		<div class="section">
+			<h2> + Add Dataset</h2>
+			<div class="upload-section" role="region" aria-label="Add dataset">
+				<div class="form-group">
+					<label for="datasetId">Dataset ID</label>
+					<input id="datasetId" type="text" placeholder="e.g., ubc2024" pattern="[^_\s]+" title="No underscores or spaces allowed" aria-describedby="datasetIdHelp" />
+					<div id="datasetIdHelp" class="validation-message" style="display:none;"></div>
+				</div>
+
+				<div class="form-group">
+					<label for="datasetFile">Select ZIP File</label>
+					<input id="datasetFile" type="file" accept=".zip" aria-describedby="fileHelp" />
+					<div id="fileHelp" class="validation-message">Max file size: 50MB</div>
+				</div>
+
+				<button id="addBtn" onclick="addDataset()" aria-label="Add new dataset"><span>➕</span> Add Dataset</button>
+			</div>
+		</div>
+
+		<!-- Datasets list -->
+		<div class="section">
+			<h2>= Current Datasets</h2>
+			<div id="datasetsList" class="datasets-list">
+				<div class="loading">
+					<div class="spinner"></div>
+					<p>Loading datasets...</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- Insights -->
+		<div class="section">
+			<h2>📊 Dataset Insights</h2>
+			<div class="form-group">
+				<label for="insightsSelect">Select Dataset for Insights</label>
+				<select id="insightsSelect" onchange="loadInsights()" aria-label="Select dataset to view insights">
+					<option value="">-- Choose a dataset --</option>
+				</select>
+			</div>
+
+			<div id="chartsContainer" class="charts-container">
+				<div class="empty-state" id="chartsEmpty">
+					<svg viewBox="0 0 24 24" fill="currentColor" width="96" height="96">
+						<path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+					</svg>
+					<h3>No Data to Display</h3>
+					<p>Select a dataset above to view insights</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script>
+	/*
+	  Completed client-side logic:
+	   - loadDatasets() fetches GET /datasets
+	   - addDataset() PUTs ZIP to /dataset/{id}/sections (sends the raw file bytes)
+	   - removeDataset() DELETE /dataset/{id}
+	   - viewInsights() opens insights quickly
+	   - loadInsights() fetches GET /dataset/{id}/sections and builds charts from rows
+	   - Charts: enrollment distribution, sections-per-subject, meeting-days distribution
+	   - All UI updates are done client-side (no refresh).
+	*/
+
+	const API_URL = 'http://localhost:4321'; // change if necessary
+	let charts = {};
+
+	// Utility: show message
+	function showMessage(text, type = 'success', ms = 5000) {
+		const el = document.getElementById('message');
+		el.textContent = text;
+		el.className = `message ${type} show`;
+		setTimeout(()=> {
+			el.classList.remove('show');
+		}, ms);
+	}
+
+	// Setup listeners & initial load
+	window.addEventListener('DOMContentLoaded', () => {
+		setupEventListeners();
+		loadDatasets();
+	});
+
+	// validations and shortcuts
+	function setupEventListeners() {
+		const idInput = document.getElementById('datasetId');
+		idInput.addEventListener('input', (e) => {
+			const v = e.target.value;
+			const help = document.getElementById('datasetIdHelp');
+			if (/[_\s]/.test(v)) {
+				help.textContent = 'No underscores or spaces allowed';
+				help.style.display = 'block';
+				help.style.color = '#c00';
+				idInput.classList.add('error');
+				idInput.classList.remove('success');
+			} else if (v.length > 0) {
+				help.textContent = '✓ ID looks good';
+				help.style.display = 'block';
+				help.style.color = 'green';
+				idInput.classList.remove('error');
+				idInput.classList.add('success');
+			} else {
+				help.style.display = 'none';
+				idInput.classList.remove('error', 'success');
+			}
+		});
+
+		const fileInput = document.getElementById('datasetFile');
+		fileInput.addEventListener('change', (e) => {
+			const file = e.target.files && e.target.files[0];
+			const help = document.getElementById('fileHelp');
+			const maxSize = 50 * 1024 * 1024;
+			if (!file) {
+				help.textContent = 'Max file size: 50MB';
+				help.style.color = '';
+				return;
+			}
+			if (file.size > maxSize) {
+				showMessage(`File size (${(file.size/1024/1024).toFixed(2)}MB) exceeds 50MB limit`, 'error');
+				e.target.value = '';
+				help.textContent = 'Max file size: 50MB';
+				help.style.color = '#c00';
+				return;
+			}
+			help.textContent = `✓ ${file.name} (${(file.size/1024/1024).toFixed(2)}MB)`;
+			help.style.color = 'green';
+		});
+
+		// Ctrl+U picks file
+		document.addEventListener('keydown', (e) => {
+			if (e.ctrlKey && (e.key === 'u' || e.key === 'U')) {
+				e.preventDefault();
+				document.getElementById('datasetFile').click();
+			}
+		});
+	}
+
+	// Add dataset: send ZIP file directly as request body
+	async function addDataset() {
+		const id = document.getElementById('datasetId').value.trim();
+		const fileInput = document.getElementById('datasetFile');
+		const file = fileInput.files && fileInput.files[0];
+		const btn = document.getElementById('addBtn');
+
+		// validations
+		if (!id) { showMessage('Please enter a dataset ID', 'error'); return; }
+		if (/[_\s]/.test(id)) { showMessage('Dataset ID cannot contain underscores or spaces', 'error'); return; }
+		if (!file) { showMessage('Please select a ZIP file', 'error'); return; }
+
+		btn.disabled = true;
+		const originalHtml = btn.innerHTML;
+		btn.innerHTML = '<span>⏳</span> Adding...';
+
+		try {
+			// The server in the spec expects the raw zip bytes. We'll send the file directly as the body.
+			const resp = await fetch(`${API_URL}/dataset/${encodeURIComponent(id)}/sections`, {
+				method: 'PUT',
+				headers: {
+					'Content-Type': 'application/x-zip-compressed' // if your server expects 'application/zip' change it here
+				},
+				body: file
+			});
+
+			// If server returns JSON
+			let body = null;
+			try { body = await resp.json(); } catch (e) { /* ignore json parse error */ }
+
+			if (resp.ok) {
+				showMessage(`✓ Dataset "${id}" added successfully!`, 'success');
+				document.getElementById('datasetId').value = '';
+				document.getElementById('datasetFile').value = '';
+				document.getElementById('datasetIdHelp').style.display = 'none';
+				document.getElementById('fileHelp').textContent = 'Max file size: 50MB';
+				// update UI without refresh
+				await loadDatasets();
+				// preselect new dataset for convenience
+				const sel = document.getElementById('insightsSelect');
+				if (sel) sel.value = id;
+				loadInsights();
+			} else {
+				const err = (body && (body.error || body.message)) || `Failed to add dataset (status ${resp.status})`;
+				showMessage(err, 'error');
+			}
+		} catch (err) {
+			showMessage('Error: ' + err.message, 'error');
+		} finally {
+			btn.disabled = false;
+			btn.innerHTML = originalHtml;
+		}
+	}
+
+	// Load datasets list and update statistics
+	async function loadDatasets() {
+		const container = document.getElementById('datasetsList');
+		const select = document.getElementById('insightsSelect');
+
+		container.innerHTML = `<div class="loading"><div class="spinner"></div><p>Loading datasets...</p></div>`;
+
+		try {
+			const resp = await fetch(`${API_URL}/datasets`);
+			if (!resp.ok) {
+				throw new Error(`Server returned ${resp.status}`);
+			}
+			const data = await resp.json();
+
+			// Expect data.result to be an array (your previous code used data.result)
+			const list = data.result || data.datasets || data; // be flexible
+
+			if (!Array.isArray(list) || list.length === 0) {
+				container.innerHTML = `
+				<div class="empty-state">
+					<h3>No Datasets Yet</h3>
+					<p>Upload your first UBC course dataset to get started</p>
+					<button onclick="document.getElementById('datasetFile').click()" class="btn-success">📤 Choose File to Upload</button>
+				</div>`;
+				select.innerHTML = '<option value="">-- No datasets available --</option>';
+				await updateOverviewStats([]);
+				return;
+			}
+
+			// Render dataset cards
+			container.innerHTML = list.map(ds => {
+				const datasetSize = (ds.numRows || 0) > 10000 ? 'Large' : (ds.numRows || 0) > 1000 ? 'Medium' : 'Small';
+				const uploadDate = ds.timestamp ? new Date(ds.timestamp).toLocaleString() : '';
+				return `
+				<div class="dataset-card" data-id="${escapeHtml(ds.id)}">
+					<div style="display:flex;gap:12px;align-items:center;">
+						<div class="dataset-badge">${datasetSize}</div>
+						<div class="dataset-info">
+							<h3>${escapeHtml(ds.id)}</h3>
+							<div class="dataset-meta">
+								<span class="meta-item">📊 Type: ${escapeHtml(ds.kind || 'sections')}</span>
+								<span class="meta-item">📈 Rows: ${(ds.numRows || 0).toLocaleString()}</span>
+								${uploadDate ? `<span class="meta-item">⏰ Added: ${escapeHtml(uploadDate)}</span>` : ''}
+							</div>
+						</div>
+					</div>
+					<div style="display:flex;gap:8px;align-items:center;">
+						<button class="btn-small btn-success" onclick="viewInsights('${encodeURIComponent(ds.id)}')">View</button>
+						<button class="btn-small btn-danger" onclick="removeDataset('${encodeURIComponent(ds.id)}')">Remove</button>
+					</div>
+				</div>
+			`;
+			}).join('');
+
+			// update select
+			select.innerHTML = '<option value="">-- Choose a dataset --</option>' + list.map(ds => `<option value="${escapeHtml(ds.id)}">${escapeHtml(ds.id)}</option>`).join('');
+			await updateOverviewStats(list);
+		} catch (err) {
+			container.innerHTML = `<div class="empty-state"><p>❌ Error loading datasets</p><p style="font-size:0.9rem;margin-top:8px;">${escapeHtml(err.message)}</p></div>`;
+			showMessage('Error loading datasets: ' + err.message, 'error');
+		}
+	}
+
+	// Remove dataset (DELETE)
+	async function removeDataset(encodedId) {
+		const id = decodeURIComponent(encodedId);
+		if (!confirm(`Remove dataset "${id}"? This cannot be undone in the UI.`)) return;
+		try {
+			const resp = await fetch(`${API_URL}/dataset/${encodeURIComponent(id)}`, { method: 'DELETE' });
+			let body = null;
+			try { body = await resp.json(); } catch (e) {}
+			if (!resp.ok) {
+				const msg = (body && (body.error || body.message)) || `Server returned ${resp.status}`;
+				showMessage(msg, 'error');
+				return;
+			}
+			showMessage(`✓ Dataset "${id}" removed.`, 'success');
+			// Update UI without refresh
+			await loadDatasets();
+			// If removed dataset was selected in insights, clear charts
+			const sel = document.getElementById('insightsSelect');
+			if (sel && sel.value === id) {
+				sel.value = '';
+				clearCharts();
+			}
+		} catch (err) {
+			showMessage('Error removing dataset: ' + err.message, 'error');
+		}
+	}
+
+	// View insights quick action (select dataset and load)
+	function viewInsights(encodedId) {
+		const id = decodeURIComponent(encodedId);
+		const sel = document.getElementById('insightsSelect');
+		if (sel) {
+			sel.value = id;
+			loadInsights();
+		}
+		window.scrollTo({ top: document.querySelector('.charts-container').offsetTop - 20, behavior: 'smooth' });
+	}
+
+	// Load insights for selected dataset and render charts
+	async function loadInsights() {
+		const sel = document.getElementById('insightsSelect');
+		const id = sel ? sel.value : '';
+		const container = document.getElementById('chartsContainer');
+		const empty = document.getElementById('chartsEmpty');
+
+		clearCharts();
+
+		if (!id) {
+			// show empty state only when nothing selected
+			if (empty) empty.style.display = 'block';
+			return;
+		} else {
+			if (empty) empty.style.display = 'none';
+		}
+
+		container.innerHTML = `
+			<div class="loading">
+				<div class="spinner"></div>
+				<p>Loading insights...</p>
+			</div>
+		`;
+
+		try {
+			const resp = await fetch(`${API_URL}/insights/${encodeURIComponent(id)}`);
+			if (!resp.ok) throw new Error(`Server returned ${resp.status}`);
+			const json = await resp.json();
+
+			const insights = json.result || json;
+			const size = insights.size || 'large'; // fallback to large if not specified
+			const numRows = insights.numRows || 0;
+
+			// Determine which insights to use based on dataset size
+			let avgData, passFailData, enrollmentData;
+			let groupByLabel = '';
+
+			if (size === 'large') {
+				avgData = insights.averageByDepartment || [];
+				passFailData = insights.passFailRates || [];
+				enrollmentData = insights.enrollmentDistribution || [];
+				groupByLabel = 'Department';
+			} else if (size === 'medium') {
+				avgData = insights.averageByCourse || [];
+				passFailData = insights.passFailRatesByCourse || [];
+				enrollmentData = insights.enrollmentByCourse || [];
+				groupByLabel = 'Course';
+			} else {
+				avgData = insights.averageByYear || [];
+				passFailData = insights.passFailRatesByYear || [];
+				enrollmentData = insights.enrollmentByYear || [];
+				groupByLabel = 'Year';
+			}
+
+			// Update container with appropriate chart titles
+			container.innerHTML = `
+				<div class="chart-card">
+					<h3>📊 Average Grade by ${groupByLabel}</h3>
+					<div class="chart-wrapper"><canvas id="chartAvg"></canvas></div>
+				</div>
+				<div class="chart-card">
+					<h3>✅ Pass/Fail Rate by ${groupByLabel}</h3>
+					<div style="margin-bottom: 10px; text-align: center;">
+						<button onclick="sortPassFailChart('pass')" class="btn-small" style="margin-right: 8px;">Sort by Pass Percentage (High to Low)</button>
+						<button onclick="sortPassFailChart('fail')" class="btn-small">Sort by Fail Percentage (High to Low)</button>
+					</div>
+					<div class="chart-wrapper"><canvas id="chartPassFail"></canvas></div>
+				</div>
+				<div class="chart-card">
+					<h3>👥 Enrollment by ${groupByLabel}</h3>
+					<div style="margin-bottom: 10px; text-align: center;">
+						<button onclick="sortEnrollmentChart('high')" class="btn-small" style="margin-right: 8px;">Sort by Enrollment (High to Low)</button>
+						<button onclick="sortEnrollmentChart('low')" class="btn-small">Sort by Enrollment (Low to High)</button>
+					</div>
+					<div class="chart-wrapper"><canvas id="chartEnrollment"></canvas></div>
+				</div>
+			`;
+
+			// Store data globally for sorting
+			window.currentPassFailData = passFailData;
+			window.currentEnrollmentData = enrollmentData;
+			window.currentSize = size;
+			window.currentDatasetId = id;
+
+			// Render charts based on dataset size
+			renderAverageChart('chartAvg', avgData, size, id);
+			renderPassFailChart('chartPassFail', passFailData, size, id, 'none');
+			renderEnrollmentInsightChart('chartEnrollment', enrollmentData, size, id, 'none');
+
+		} catch (err) {
+			showMessage('Error loading insights: ' + err.message, 'error');
+			container.innerHTML = `<div class="empty-state"><p>❌ Error loading insights: ${escapeHtml(err.message)}</p></div>`;
+			if (empty) empty.style.display = 'block';
+		}
+	}
+
+	/* -------------------------
+	   Data normalization helpers
+	   ------------------------- */
+	function normalizeRows(rows) {
+		// Try to find relevant keys with different variants
+		// Enrollment fields: Enrollment, Enrolled, Enrolment, Seats, Capacity
+		// Subject/Dept field: Subject, Dept, Department, CourseCode
+		// Meeting days: Days, MeetingDays, Day, Meeting
+
+		const enrollmentKeys = ['enrollment','enrolled','enrolment','seats','capacity','max_enrolment','cap'];
+		const subjectKeys = ['subject','dept','department','course','courseprefix','subjectcode'];
+		const daysKeys = ['days','meetingdays','day','meeting'];
+
+		const enrollments = [];
+		const subjectCounts = {};
+		const daysCounts = { 'Mon':0,'Tue':0,'Wed':0,'Thu':0,'Fri':0,'Sat':0,'Sun':0, 'Unknown':0 };
+
+		for (const r of rows) {
+			// normalize keys to lowercase mapping for easy lookup
+			const map = {};
+			for (const k of Object.keys(r)) map[k.toLowerCase()] = r[k];
+
+			// Enrollment numeric value
+			let enrol = null;
+			for (const k of enrollmentKeys) {
+				if (map.hasOwnProperty(k)) {
+					const v = map[k];
+					if (v === undefined || v === null) { enrol = null; break; }
+					const n = Number(String(v).replace(/[^0-9.-]/g, ''));
+					if (!Number.isNaN(n)) { enrol = n; break; }
+				}
+			}
+			if (enrol != null) enrollments.push(enrol);
+
+			// subject
+			let subj = null;
+			for (const k of subjectKeys) {
+				if (map.hasOwnProperty(k) && map[k]) { subj = String(map[k]).trim(); break; }
+			}
+			if (!subj) {
+				// attempt to infer from Course/Section id (like CPSC 110)
+				for (const k of Object.keys(map)) {
+					const val = String(map[k] || '');
+					const match = val.match(/^([A-Z]{2,4})\s*\d{1,4}/);
+					if (match) { subj = match[1]; break; }
+				}
+			}
+			if (subj) {
+				subj = subj.toUpperCase();
+				subjectCounts[subj] = (subjectCounts[subj] || 0) + 1;
+			}
+
+			// meeting days: look for days fields or patterns in a notes field
+			let dayStr = null;
+			for (const k of daysKeys) {
+				if (map.hasOwnProperty(k) && map[k]) { dayStr = String(map[k]); break; }
+			}
+			if (!dayStr) {
+				// check common columns that can include schedule text like "MWF 09:00-09:50"
+				for (const k of ['notes','comment','time','schedule']) {
+					if (map[k]) { dayStr = String(map[k]); break; }
+				}
+			}
+			if (dayStr) {
+				// normalize: find substrings like M, Tu, W, Th, F, Sa, Su or Monday etc
+				const d = String(dayStr).toLowerCase();
+				const found = [];
+				if (/\bmonday\b|mon\b|m\b/.test(d)) found.push('Mon');
+				if (/\btuesday\b|tues\b|tu\b/.test(d)) found.push('Tue');
+				if (/\bwednesday\b|wed\b|w\b/.test(d)) found.push('Wed');
+				if (/\bthursday\b|thurs\b|th\b|thu\b/.test(d)) found.push('Thu');
+				if (/\bfriday\b|fri\b|f\b/.test(d)) found.push('Fri');
+				if (/\bsaturday\b|sat\b/.test(d)) found.push('Sat');
+				if (/\bsunday\b|sun\b/.test(d)) found.push('Sun');
+
+				if (found.length > 0) {
+					for (const fd of found) daysCounts[fd] = (daysCounts[fd] || 0) + 1;
+				} else {
+					daysCounts.Unknown++;
+				}
+			} else {
+				daysCounts.Unknown++;
+			}
+		}
+
+		// trim subjectCounts to top N when rendering
+		return { enrollments, subjectCounts, daysCounts };
+	}
+
+	/* -------------------------
+	   Chart rendering functions for insights
+	   ------------------------- */
+
+	// Helper to extract label from data row based on size and dataset id
+	function getLabelFromRow(row, size, datasetId) {
+		if (size === 'large') {
+			return row[`${datasetId}_dept`] || 'Unknown';
+		} else if (size === 'medium') {
+			const dept = row[`${datasetId}_dept`] || '';
+			const courseId = row[`${datasetId}_id`] || '';
+			return dept && courseId ? `${dept} ${courseId}` : (dept || courseId || 'Unknown');
+		} else {
+			return String(row[`${datasetId}_year`] || 'Unknown');
+		}
+	}
+
+	// Helper to filter out year 1900 and sort by year (most recent first) for small datasets
+	function filterAndSortYearData(data, size, datasetId) {
+		if (size !== 'small') {
+			return data; // No filtering/sorting needed for large/medium datasets
+		}
+
+		// Filter out year 1900 (overall data)
+		let filtered = data.filter(row => {
+			const year = Number(row[`${datasetId}_year`] || 0);
+			return year !== 1900;
+		});
+
+		// Sort by year descending (most recent first)
+		filtered.sort((a, b) => {
+			const yearA = Number(a[`${datasetId}_year`] || 0);
+			const yearB = Number(b[`${datasetId}_year`] || 0);
+			return yearB - yearA; // Descending order
+		});
+
+		return filtered;
+	}
+
+	// Render average grade chart
+	function renderAverageChart(canvasId, data, size, datasetId) {
+		const ctx = document.getElementById(canvasId);
+		if (!ctx) return;
+
+		if (!Array.isArray(data) || data.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No average grade data available.</p>');
+			return;
+		}
+
+		// Filter out year 1900 and sort by year (most recent first) for small datasets
+		let processedData = filterAndSortYearData(data, size, datasetId);
+
+		if (processedData.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No average grade data available.</p>');
+			return;
+		}
+
+		// Sort by average grade (high to low) for large (department) and medium (course) datasets
+		if (size === 'large' || size === 'medium') {
+			processedData.sort((a, b) => {
+				const avgA = typeof a.avgGrade === 'number' ? a.avgGrade : 0;
+				const avgB = typeof b.avgGrade === 'number' ? b.avgGrade : 0;
+				return avgB - avgA; // Sort high to low
+			});
+		}
+
+		const labels = processedData.map(row => getLabelFromRow(row, size, datasetId));
+		const avgGrades = processedData.map(row => {
+			const val = row.avgGrade;
+			return typeof val === 'number' ? Number(val.toFixed(2)) : 0;
+		});
+
+		// Calculate overall average for small datasets (to show as dotted line)
+		let overallAverage = null;
+		if (size === 'small' && avgGrades.length > 0) {
+			const sum = avgGrades.reduce((a, b) => a + b, 0);
+			overallAverage = sum / avgGrades.length;
+		}
+
+		// Destroy existing chart if it exists
+		const chartKey = `avg_${canvasId}`;
+		if (charts[chartKey]) charts[chartKey].destroy();
+
+		// Use line chart for small datasets (by year), bar chart for others
+		const chartType = size === 'small' ? 'line' : 'bar';
+
+		// Prepare datasets
+		const datasets = [{
+			label: 'Average Grade',
+			data: avgGrades,
+			backgroundColor: size === 'small' ? 'rgba(102, 126, 234, 0.2)' : 'rgba(102, 126, 234, 0.6)',
+			borderColor: 'rgba(102, 126, 234, 1)',
+			borderWidth: size === 'small' ? 2 : 1,
+			fill: size === 'small' ? true : false,
+			tension: size === 'small' ? 0.4 : 0
+		}];
+
+		// Add dotted line for overall average (only for small datasets)
+		if (size === 'small' && overallAverage !== null) {
+			datasets.push({
+				label: `Overall Average (${overallAverage.toFixed(2)})`,
+				data: new Array(labels.length).fill(overallAverage),
+				borderColor: 'rgba(255, 99, 132, 0.8)',
+				borderWidth: 2,
+				borderDash: [5, 5], // Dotted line
+				fill: false,
+				pointRadius: 0, // No points on the line
+				tension: 0
+			});
+		}
+
+		charts[chartKey] = new Chart(ctx, {
+			type: chartType,
+			data: {
+				labels: labels,
+				datasets: datasets
+			},
+			options: {
+				responsive: true,
+				maintainAspectRatio: false,
+				plugins: {
+					legend: {
+						display: size === 'small', // Show legend only for small datasets (to show the average line)
+						position: 'top'
+					},
+					tooltip: {
+						callbacks: {
+							label: function(context) {
+								if (context.datasetIndex === 0) {
+									return `Average Grade: ${context.parsed.y.toFixed(2)}`;
+								} else {
+									return `Overall Average: ${context.parsed.y.toFixed(2)}`;
+								}
+							}
+						}
+					}
+				},
+				scales: {
+					y: {
+						beginAtZero: false,
+						title: { display: true, text: 'Average Grade' },
+						ticks: {
+							callback: function(value) {
+								return value.toFixed(1);
+							}
+						}
+					},
+					x: {
+						title: { display: true, text: size === 'large' ? 'Department' : size === 'medium' ? 'Course' : 'Year' },
+						ticks: {
+							maxRotation: size === 'medium' ? 45 : 0,
+							minRotation: 0
+						}
+					}
+				}
+			}
+		});
+	}
+
+	// Render pass/fail rate chart with sorting capability
+	function renderPassFailChart(canvasId, data, size, datasetId, sortBy = 'none') {
+		const ctx = document.getElementById(canvasId);
+		if (!ctx) return;
+
+		if (!Array.isArray(data) || data.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No pass/fail data available.</p>');
+			return;
+		}
+
+		// First filter out year 1900 and sort by year (most recent first) for small datasets
+		let processedData = filterAndSortYearData(data, size, datasetId);
+
+		if (processedData.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No pass/fail data available.</p>');
+			return;
+		}
+
+		// Calculate percentages for each row and add to processed data
+		processedData = processedData.map(row => {
+			const pass = Number(row.totalPass || 0);
+			const fail = Number(row.totalFail || 0);
+			const total = pass + fail;
+			const passPercent = total > 0 ? (pass / total) * 100 : 0;
+			const failPercent = total > 0 ? (fail / total) * 100 : 0;
+			return {
+				...row,
+				passPercent: passPercent,
+				failPercent: failPercent,
+				total: total
+			};
+		});
+
+		// Then apply additional sorting based on sortBy parameter (only if not small dataset, or if user explicitly sorts)
+		if (sortBy === 'pass') {
+			// Sort by pass percentage (high to low)
+			processedData.sort((a, b) => {
+				return b.passPercent - a.passPercent;
+			});
+		} else if (sortBy === 'fail') {
+			// Sort by fail percentage (high to low)
+			processedData.sort((a, b) => {
+				return b.failPercent - a.failPercent;
+			});
+		}
+		// If sortBy is 'none' and size is 'small', data is already sorted by year (most recent first)
+
+		const labels = processedData.map(row => getLabelFromRow(row, size, datasetId));
+		const passData = processedData.map(row => row.passPercent);
+		const failData = processedData.map(row => row.failPercent);
+
+		// Destroy existing chart if it exists
+		const chartKey = `passfail_${canvasId}`;
+		if (charts[chartKey]) charts[chartKey].destroy();
+
+		// Store processedData for tooltip access (create a copy to avoid closure issues)
+		const chartDataForTooltip = processedData.map(row => ({
+			totalPass: row.totalPass || 0,
+			totalFail: row.totalFail || 0,
+			total: row.total || 0
+		}));
+
+		charts[chartKey] = new Chart(ctx, {
+			type: 'bar',
+			data: {
+				labels: labels,
+				datasets: [
+					{
+						label: 'Pass %',
+						data: passData,
+						backgroundColor: 'rgba(79, 172, 254, 0.6)',
+						borderColor: 'rgba(79, 172, 254, 1)',
+						borderWidth: 1
+					},
+					{
+						label: 'Fail %',
+						data: failData,
+						backgroundColor: 'rgba(245, 87, 108, 0.6)',
+						borderColor: 'rgba(245, 87, 108, 1)',
+						borderWidth: 1
+					}
+				]
+			},
+			options: {
+				responsive: true,
+				maintainAspectRatio: false,
+				plugins: {
+					legend: { display: true, position: 'top' },
+					tooltip: {
+						callbacks: {
+							label: function(context) {
+								const row = chartDataForTooltip[context.dataIndex];
+								const percent = context.parsed.y.toFixed(2);
+								const absolute = context.datasetIndex === 0 ? row.totalPass : row.totalFail;
+								return `${context.dataset.label}: ${percent}% (${absolute.toLocaleString()} students)`;
+							}
+						}
+					}
+				},
+				scales: {
+					y: {
+						beginAtZero: true,
+						max: 100,
+						title: { display: true, text: 'Percentage (%)' },
+						stacked: false,
+						ticks: {
+							callback: function(value) {
+								return value.toFixed(0) + '%';
+							}
+						}
+					},
+					x: {
+						title: { display: true, text: size === 'large' ? 'Department' : size === 'medium' ? 'Course' : 'Year' },
+						ticks: {
+							maxRotation: size === 'medium' ? 45 : 0,
+							minRotation: 0
+						}
+					}
+				}
+			}
+		});
+	}
+
+	// Global function to sort pass/fail chart
+	function sortPassFailChart(sortBy) {
+		if (!window.currentPassFailData || !window.currentSize || !window.currentDatasetId) {
+			return;
+		}
+		renderPassFailChart('chartPassFail', window.currentPassFailData, window.currentSize, window.currentDatasetId, sortBy);
+	}
+
+	// Global function to sort enrollment chart
+	function sortEnrollmentChart(sortBy) {
+		if (!window.currentEnrollmentData || !window.currentSize || !window.currentDatasetId) {
+			return;
+		}
+		renderEnrollmentInsightChart('chartEnrollment', window.currentEnrollmentData, window.currentSize, window.currentDatasetId, sortBy);
+	}
+
+	// Render enrollment chart with sorting capability
+	function renderEnrollmentInsightChart(canvasId, data, size, datasetId, sortBy = 'none') {
+		const ctx = document.getElementById(canvasId);
+		if (!ctx) return;
+
+		if (!Array.isArray(data) || data.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No enrollment data available.</p>');
+			return;
+		}
+
+		// First filter out year 1900 and sort by year (most recent first) for small datasets
+		let processedData = filterAndSortYearData(data, size, datasetId);
+
+		if (processedData.length === 0) {
+			ctx.insertAdjacentHTML('afterend','<p style="text-align:center;color:#666;margin-top:8px;">No enrollment data available.</p>');
+			return;
+		}
+
+		// Then apply enrollment sorting if requested
+		if (sortBy === 'high') {
+			// Sort by enrollment (high to low)
+			processedData.sort((a, b) => {
+				const enrollA = Number(a.totalEnrollment || 0);
+				const enrollB = Number(b.totalEnrollment || 0);
+				return enrollB - enrollA;
+			});
+		} else if (sortBy === 'low') {
+			// Sort by enrollment (low to high)
+			processedData.sort((a, b) => {
+				const enrollA = Number(a.totalEnrollment || 0);
+				const enrollB = Number(b.totalEnrollment || 0);
+				return enrollA - enrollB;
+			});
+		}
+		// If sortBy is 'none' and size is 'small', data is already sorted by year (most recent first)
+
+		const labels = processedData.map(row => getLabelFromRow(row, size, datasetId));
+		const enrollmentData = processedData.map(row => Number(row.totalEnrollment || 0));
+
+		// Destroy existing chart if it exists
+		const chartKey = `enrollment_${canvasId}`;
+		if (charts[chartKey]) charts[chartKey].destroy();
+
+		charts[chartKey] = new Chart(ctx, {
+			type: 'bar',
+			data: {
+				labels: labels,
+				datasets: [{
+					label: 'Total Enrollment',
+					data: enrollmentData,
+					backgroundColor: 'rgba(118, 75, 162, 0.6)',
+					borderColor: 'rgba(118, 75, 162, 1)',
+					borderWidth: 1
+				}]
+			},
+			options: {
+				responsive: true,
+				maintainAspectRatio: false,
+				plugins: {
+					legend: { display: false },
+					tooltip: {
+						callbacks: {
+							label: function(context) {
+								return `Enrollment: ${context.parsed.y.toLocaleString()}`;
+							}
+						}
+					}
+				},
+				scales: {
+					y: {
+						beginAtZero: true,
+						title: { display: true, text: 'Total Enrollment' },
+						ticks: {
+							callback: function(value) {
+								return value.toLocaleString();
+							}
+						}
+					},
+					x: {
+						title: { display: true, text: size === 'large' ? 'Department' : size === 'medium' ? 'Course' : 'Year' },
+						ticks: {
+							maxRotation: size === 'medium' ? 45 : 0,
+							minRotation: 0
+						}
+					}
+				}
+			}
+		});
+	}
+
+	// clear charts and chart objects
+	function clearCharts() {
+		Object.values(charts).forEach(c => { try { c.destroy && c.destroy(); } catch(e){} });
+		charts = {};
+		const container = document.getElementById('chartsContainer');
+		container.querySelectorAll('.chart-card').forEach(el => el.remove());
+		// DON'T automatically show empty-state here
+	}
+
+	/* -------------------------
+	   Overview stats calculation
+	   ------------------------- */
+	async function updateOverviewStats(list) {
+		// list: array of dataset meta objects
+		const totalDatasets = list.length;
+		let totalRecords = 0;
+		for (const ds of list) {
+			totalRecords += (ds.numRows || 0);
+		}
+		
+		document.getElementById('totalDatasets').textContent = totalDatasets.toLocaleString();
+		document.getElementById('totalRecords').textContent = totalRecords.toLocaleString();
+		
+		// Calculate total enrollment and total courses by fetching insights for all datasets
+		if (list.length === 0) {
+			document.getElementById('totalEnrollment').textContent = '0';
+			document.getElementById('totalCourses').textContent = '0';
+			return;
+		}
+		
+		// Show loading state
+		document.getElementById('totalEnrollment').textContent = '...';
+		document.getElementById('totalCourses').textContent = '...';
+		
+		try {
+			// Fetch insights for all datasets in parallel
+			const insightsPromises = list.map(ds => 
+				fetch(`${API_URL}/insights/${encodeURIComponent(ds.id)}`)
+					.then(resp => resp.ok ? resp.json() : null)
+					.catch(() => null)
+			);
+			
+			const insightsResults = await Promise.all(insightsPromises);
+			
+			// Calculate total enrollment and unique courses
+			let totalEnrollment = 0;
+			const courseSet = new Set();
+			
+			for (let i = 0; i < insightsResults.length; i++) {
+				const insights = insightsResults[i];
+				if (!insights) continue;
+				
+				const data = insights.result || insights;
+				const size = data.size || 'large';
+				
+				// Get enrollment data based on size
+				let enrollmentData = [];
+				if (size === 'large') {
+					enrollmentData = data.enrollmentDistribution || [];
+				} else if (size === 'medium') {
+					enrollmentData = data.enrollmentByCourse || [];
+				} else {
+					enrollmentData = data.enrollmentByYear || [];
+				}
+				
+				// Sum up enrollments
+				for (const row of enrollmentData) {
+					const enrollment = Number(row.totalEnrollment || 0);
+					if (enrollment > 0) {
+						totalEnrollment += enrollment;
+					}
+				}
+				
+				// Extract unique courses/departments from data
+				const datasetId = list[i].id;
+				for (const row of enrollmentData) {
+					if (size === 'large') {
+						// Department level - use department as identifier
+						const dept = row[`${datasetId}_dept`] || '';
+						if (dept) {
+							courseSet.add(`${datasetId}:${dept}`); // Prefix with dataset to avoid collisions
+						}
+					} else if (size === 'medium') {
+						// Course level - extract dept and id to form course code
+						const dept = row[`${datasetId}_dept`] || '';
+						const courseId = row[`${datasetId}_id`] || '';
+						if (dept && courseId) {
+							courseSet.add(`${dept}-${courseId}`);
+						} else {
+							// Fallback: try to extract from label
+							const label = getLabelFromRow(row, size, datasetId);
+							const match = label.match(/\b([A-Z]{2,4})\s*(\d{1,4})\b/);
+							if (match) {
+								courseSet.add(`${match[1]}-${match[2]}`);
+							}
+						}
+					}
+					// For small datasets (by year), we can't extract individual courses from aggregated data
+				}
+			}
+			
+			// Display total enrollment (sum of all enrollments)
+			document.getElementById('totalEnrollment').textContent = totalEnrollment.toLocaleString();
+			document.getElementById('totalCourses').textContent = courseSet.size.toLocaleString();
+		} catch (err) {
+			// If calculation fails, show dashes
+			document.getElementById('totalEnrollment').textContent = '-';
+			document.getElementById('totalCourses').textContent = '-';
+		}
+	}
+
+	// when we actually fetched rows for a dataset, update overview numbers more precisely
+	function updateOverviewStatsForRows(id, rows) {
+		// rows: array of section rows
+		const totalDatasetsEl = document.getElementById('totalDatasets');
+		const totalRecordsEl = document.getElementById('totalRecords');
+		const totalEnrollmentEl = document.getElementById('totalEnrollment');
+		const totalCoursesEl = document.getElementById('totalCourses');
+
+		// leave datasets count as-is
+		totalRecordsEl.textContent = (rows.length || 0).toLocaleString();
+
+		// compute total enrollment if possible
+		const normalized = normalizeRows(rows);
+		const arr = normalized.enrollments.filter(v=>typeof v==='number' && !isNaN(v));
+		const total = arr.length ? arr.reduce((a,b)=>a+b,0) : 0;
+		totalEnrollmentEl.textContent = total.toLocaleString();
+
+		// total distinct courses by subject+course number heuristics
+		const courseSet = new Set();
+		for (const r of rows) {
+			// try to infer course code
+			const keys = Object.keys(r);
+			let found = null;
+			for (const k of keys) {
+				const v = String(r[k] || '');
+				const m = v.match(/\b([A-Z]{2,4})\s*\d{1,4}\b/);
+				if (m) { found = `${m[1]}-${v.match(/\d{1,4}/)[0]}`; break; }
+			}
+			if (found) courseSet.add(found);
+		}
+		totalCoursesEl.textContent = (courseSet.size || '-');
+	}
+
+	/* -------------------------
+	   small util helpers
+	   ------------------------- */
+	function escapeHtml(s) {
+		if (s === null || s === undefined) return '';
+		return String(s).replace(/[&<>"']/g, function(m) {
+			return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m];
+		});
+	}
+</script>
+</body>
+</html>

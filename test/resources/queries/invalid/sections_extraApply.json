@@ -1,0 +1,75 @@
+{
+	"title": "sections_extraApply",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"GT": {
+						"sections_avg": 70
+					}
+				},
+				{
+					"LT": {
+						"sections_fail": 50
+					}
+				},
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_instructor": "*smith*"
+							}
+						},
+						{
+							"IS": {
+								"sections_instructor": "*john*"
+							}
+						}
+					]
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_instructor",
+				"maxAvg",
+				"minPass",
+				"countCourses"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"maxAvg",
+					"minPass"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept",
+				"sections_instructor"
+			],
+			"APPLY": [
+				{
+					"maxAvg": {
+						"MAX": "sections_avg",
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"minPass": {
+						"MIN": "sections_pass"
+					}
+				},
+				{
+					"countCourses": {
+						"COUNT": "sections_uuid"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

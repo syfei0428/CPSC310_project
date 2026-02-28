@@ -1,0 +1,49 @@
+{
+	"title": "sections_logicValid",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "math"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minVal",
+				"avgVal",
+				"maxVal"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minVal": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"avgVal": {
+						"AVG": "sections_avg"
+					}
+				},
+				{
+					"maxVal": {
+						"MAX": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"minVal": 46.52,
+			"avgVal": 72.03,
+			"maxVal": 99.78
+		}
+	]
+}

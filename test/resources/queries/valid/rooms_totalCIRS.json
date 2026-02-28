@@ -1,0 +1,41 @@
+{
+	"title": "rooms_totalCIRS",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_shortname": "CIRS"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_fullname",
+				"totalSeats"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"totalSeats"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_fullname"
+			],
+			"APPLY": [
+				{
+					"totalSeats": {
+						"SUM": "rooms_seats"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_fullname": "Centre for Interactive  Research on Sustainability",
+			"totalSeats": 426
+		}
+	]
+}

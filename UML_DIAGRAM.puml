@@ -1,0 +1,311 @@
+@startuml
+!theme plain
+skinparam classAttributeIconSize 0
+
+' ============================================
+' REST API Layer
+' ============================================
+class Server {
+  -port: number
+  -express: Application
+  -server: any
+  -facade: InsightFacade
+  +start(): Promise<void>
+  +stop(): Promise<void>
+  -registerMiddleware(): void
+  -registerRoutes(): void
+  -putDataset(req, res): Promise<void>
+  -deleteDataset(req, res): Promise<void>
+  -postQuery(req, res): Promise<void>
+  -getDatasets(req, res): Promise<void>
+  -getInsights(req, res): Promise<void>
+  -getDatasetSections(req, res): Promise<void>
+  -resetForTesting(req, res): Promise<void>
+}
+
+' ============================================
+' Business Logic Layer - Facade
+' ============================================
+interface IInsightFacade {
+  +addDataset(id, content, kind): Promise<string[]>
+  +removeDataset(id): Promise<string>
+  +performQuery(query): Promise<InsightResult[]>
+  +listDatasets(): Promise<InsightDataset[]>
+}
+
+class InsightFacade {
+  -datasets: DatasetModel[]
+  -dataDir: string
+  -initPromise: Promise<void>
+  +addDataset(id, content, kind): Promise<string[]>
+  +removeDataset(id): Promise<string>
+  +performQuery(query): Promise<InsightResult[]>
+  +listDatasets(): Promise<InsightDataset[]>
+  +getDatasetSections(id): Promise<any[]>
+  -initializeDataDirectory(): Promise<void>
+  -loadDatasetsFromDisk(): Promise<void>
+  -reconstructDataset(data): DatasetModel
+  -extractDatasetId(model): string
+  -getDataset(datasetId): Promise<DatasetModel>
+}
+
+' ============================================
+' Data Types and Enums
+' ============================================
+enum InsightDatasetKind {
+  Sections
+  Rooms
+}
+
+class InsightDataset {
+  +id: string
+  +kind: InsightDatasetKind
+  +numRows: number
+}
+
+type InsightResult {
+  Record<string, string | number>
+}
+
+class InsightError {
+  +message: string
+}
+
+class NotFoundError {
+  +message: string
+}
+
+class ResultTooLargeError {
+  +message: string
+}
+
+' ============================================
+' Processors
+' ============================================
+class DatasetProcessor {
+  +{static} idValid(id): boolean
+  +{static} duplicate(id): Promise<boolean>
+  +{static} parseZipContent(content): Promise<JSZip>
+  +{static} extractSections(zip): Promise<Section[]>
+  +{static} processDataset(id, content, kind): Promise<DatasetModel>
+  -{static} processFile(file, sections): Promise<void>
+  -{static} isValidSection(section): boolean
+}
+
+class RoomProcessor {
+  -geoService: GeolocationService
+  +processRoomDataset(id, content, kind): Promise<DatasetModel>
+  -parseZipContent(content): Promise<JSZip>
+  -extractRooms(zip): Promise<Room[]>
+  -processBuilding(zip, building, rooms): Promise<void>
+}
+
+class QueryProcessor {
+  -dataset: DatasetModel
+  -model: QueryModel
+  +run(): InsightResult[]
+  -filterRows(data): Array<Section | Room>
+  -mapToResults(rows): InsightResult[]
+  -mapRowToResult(row): InsightResult
+  -extractFieldValue(row, column): string | number
+  -extractSectionField(section, field): string | number
+  -extractRoomField(room, field): string | number
+  -applyTransformations(rows): InsightResult[]
+  -groupRows(rows): Array<Array<Section | Room>>
+  -getGroupKey(row): string
+  -applyGroup(group): InsightResult
+  -executeApplyRule(rule, group): number
+  -calculateAverage(values): number
+  -calculateSum(values): number
+  -sortResults(results): void
+  -sortByKey(results, key, direction): void
+  -sortByMultipleKeys(results, keys, direction): void
+  -compareValues(a, b, direction): number
+}
+
+' ============================================
+' Domain Models
+' ============================================
+class DatasetModel {
+  +id: string
+  +kind: InsightDatasetKind
+  +numRows: number
+  +sections?: Section[]
+  +rooms?: Room[]
+  +getData(): Section[] | Room[]
+}
+
+class Section {
+  +id: string
+  +course: string
+  +title: string
+  +professor: string
+  +subject: string
+  +year: number
+  +avg: number
+  +pass: number
+  +fail: number
+  +audit: number
+  +uuid: string
+}
+
+class Room {
+  +fullname: string
+  +shortname: string
+  +number: string
+  +name: string
+  +address: string
+  +lat: number
+  +lon: number
+  +seats: number
+  +type: string
+  +furniture: string
+  +href: string
+  +isValid(): boolean
+}
+
+' ============================================
+' Query Model and Nodes
+' ============================================
+class QueryModel {
+  +root: QueryNode | null
+  +columns: string[]
+  +order: any
+  +groupKeys: string[]
+  +applyRules: ApplyRule[]
+  +hasTransformations: boolean
+  +datasetId: string
+  +build(query): void
+  -parseOptions(options): void
+  -parseTransformations(transformations): void
+  -parseApplyRules(applyArray): void
+  -validateColumnsWithTransformations(): void
+  -validateOrder(): void
+  -validateDatasetConsistency(query): void
+  -buildWhere(where): QueryNode | null
+}
+
+interface QueryNode {
+  +evaluate(row): boolean
+}
+
+class AndNode {
+  -children: QueryNode[]
+  +evaluate(row): boolean
+}
+
+class OrNode {
+  -children: QueryNode[]
+  +evaluate(row): boolean
+}
+
+class NotNode {
+  -child: QueryNode
+  +evaluate(row): boolean
+}
+
+class NumericComparatorNode {
+  -key: string
+  -value: number
+  -op: function
+  +evaluate(row): boolean
+  -getNumericField(row, field): number
+  -isSection(row): boolean
+}
+
+class StringComparatorNode {
+  -key: string
+  -target: string
+  +evaluate(row): boolean
+  -getStringField(row, field): string
+}
+
+class ApplyRule {
+  +applyKey: string
+  +applyToken: string
+  +key: string
+}
+
+' ============================================
+' Supporting Services
+' ============================================
+class HTMLParser {
+  +{static} parseBuildingsIndex(html): BuildingInfo[]
+  +{static} parseRooms(html): RoomInfo[]
+  -{static} getTextContent(node): string
+  -{static} findNodesByClass(node, className): any[]
+  -{static} findNodesByTag(node, tagName): any[]
+  -{static} findNodeByClass(node, className): any | null
+  -{static} getHref(node): string | null
+}
+
+class GeolocationService {
+  -teamNumber: string
+  +getGeolocation(address): Promise<{lat, lon}>
+}
+
+' ============================================
+' Relationships
+' ============================================
+Server --> InsightFacade : uses
+InsightFacade ..|> IInsightFacade : implements
+InsightFacade --> DatasetProcessor : uses
+InsightFacade --> RoomProcessor : uses
+InsightFacade --> QueryProcessor : uses
+InsightFacade --> QueryModel : uses
+InsightFacade --> DatasetModel : manages
+InsightFacade --> InsightDatasetKind : uses
+
+DatasetProcessor --> DatasetModel : creates
+DatasetProcessor --> Section : creates
+DatasetProcessor --> JSZip : uses
+
+RoomProcessor --> DatasetModel : creates
+RoomProcessor --> Room : creates
+RoomProcessor --> HTMLParser : uses
+RoomProcessor --> GeolocationService : uses
+RoomProcessor --> JSZip : uses
+
+QueryProcessor --> DatasetModel : uses
+QueryProcessor --> QueryModel : uses
+QueryProcessor --> Section : processes
+QueryProcessor --> Room : processes
+QueryProcessor --> InsightResult : returns
+
+QueryModel --> QueryNode : contains
+QueryModel --> ApplyRule : contains
+AndNode ..|> QueryNode : implements
+OrNode ..|> QueryNode : implements
+NotNode ..|> QueryNode : implements
+NumericComparatorNode ..|> QueryNode : implements
+StringComparatorNode ..|> QueryNode : implements
+
+DatasetModel ..|> InsightDataset : implements
+DatasetModel --> Section : contains
+DatasetModel --> Room : contains
+DatasetModel --> InsightDatasetKind : uses
+
+InsightFacade --> InsightError : throws
+InsightFacade --> NotFoundError : throws
+QueryProcessor --> ResultTooLargeError : throws
+
+note right of InsightFacade
+  Facade Pattern:
+  Provides simplified interface
+  to complex subsystems
+end note
+
+note right of QueryModel
+  Builder Pattern:
+  Constructs complex query
+  structure from JSON
+end note
+
+note right of QueryNode
+  Strategy Pattern:
+  Different evaluation
+  strategies for conditions
+end note
+
+@enduml
+

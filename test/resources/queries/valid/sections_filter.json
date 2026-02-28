@@ -1,0 +1,1129 @@
+{
+	"title": "sections_filter",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 80
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minHigh",
+				"countHigh",
+				"sumHigh"
+			]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minHigh": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"countHigh": {
+						"COUNT": "sections_uuid"
+					}
+				},
+				{
+					"sumHigh": {
+						"SUM": "sections_pass"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"minHigh": 87.83,
+			"countHigh": 4,
+			"sumHigh": 30
+		},
+		{
+			"sections_dept": "adhe",
+			"minHigh": 80.25,
+			"countHigh": 166,
+			"sumHigh": 6007
+		},
+		{
+			"sections_dept": "anat",
+			"minHigh": 80.28,
+			"countHigh": 30,
+			"sumHigh": 1478
+		},
+		{
+			"sections_dept": "anth",
+			"minHigh": 80.07,
+			"countHigh": 82,
+			"sumHigh": 1214
+		},
+		{
+			"sections_dept": "apbi",
+			"minHigh": 80.07,
+			"countHigh": 186,
+			"sumHigh": 4415
+		},
+		{
+			"sections_dept": "appp",
+			"minHigh": 81.64,
+			"countHigh": 4,
+			"sumHigh": 270
+		},
+		{
+			"sections_dept": "apsc",
+			"minHigh": 80.26,
+			"countHigh": 185,
+			"sumHigh": 12387
+		},
+		{
+			"sections_dept": "arbc",
+			"minHigh": 80.86,
+			"countHigh": 6,
+			"sumHigh": 132
+		},
+		{
+			"sections_dept": "arch",
+			"minHigh": 80.02,
+			"countHigh": 471,
+			"sumHigh": 11081
+		},
+		{
+			"sections_dept": "arcl",
+			"minHigh": 80.82,
+			"countHigh": 2,
+			"sumHigh": 34
+		},
+		{
+			"sections_dept": "arst",
+			"minHigh": 80.69,
+			"countHigh": 231,
+			"sumHigh": 4083
+		},
+		{
+			"sections_dept": "arth",
+			"minHigh": 80.13,
+			"countHigh": 122,
+			"sumHigh": 2687
+		},
+		{
+			"sections_dept": "asia",
+			"minHigh": 80.06,
+			"countHigh": 76,
+			"sumHigh": 2846
+		},
+		{
+			"sections_dept": "asic",
+			"minHigh": 80.79,
+			"countHigh": 2,
+			"sumHigh": 156
+		},
+		{
+			"sections_dept": "astr",
+			"minHigh": 80.1,
+			"countHigh": 46,
+			"sumHigh": 866
+		},
+		{
+			"sections_dept": "astu",
+			"minHigh": 80.13,
+			"countHigh": 12,
+			"sumHigh": 94
+		},
+		{
+			"sections_dept": "atsc",
+			"minHigh": 80.27,
+			"countHigh": 49,
+			"sumHigh": 1710
+		},
+		{
+			"sections_dept": "audi",
+			"minHigh": 80.11,
+			"countHigh": 505,
+			"sumHigh": 9544
+		},
+		{
+			"sections_dept": "ba",
+			"minHigh": 80.21,
+			"countHigh": 126,
+			"sumHigh": 8002
+		},
+		{
+			"sections_dept": "baac",
+			"minHigh": 80.04,
+			"countHigh": 82,
+			"sumHigh": 3670
+		},
+		{
+			"sections_dept": "babs",
+			"minHigh": 80.71,
+			"countHigh": 39,
+			"sumHigh": 1406
+		},
+		{
+			"sections_dept": "baen",
+			"minHigh": 80.05,
+			"countHigh": 78,
+			"sumHigh": 2641
+		},
+		{
+			"sections_dept": "bafi",
+			"minHigh": 80.02,
+			"countHigh": 271,
+			"sumHigh": 10476
+		},
+		{
+			"sections_dept": "bahr",
+			"minHigh": 80.03,
+			"countHigh": 138,
+			"sumHigh": 6777
+		},
+		{
+			"sections_dept": "bait",
+			"minHigh": 80.23,
+			"countHigh": 85,
+			"sumHigh": 3259
+		},
+		{
+			"sections_dept": "bala",
+			"minHigh": 83.2,
+			"countHigh": 2,
+			"sumHigh": 92
+		},
+		{
+			"sections_dept": "bama",
+			"minHigh": 80.03,
+			"countHigh": 155,
+			"sumHigh": 6741
+		},
+		{
+			"sections_dept": "bams",
+			"minHigh": 80.06,
+			"countHigh": 175,
+			"sumHigh": 2885
+		},
+		{
+			"sections_dept": "bapa",
+			"minHigh": 80.39,
+			"countHigh": 45,
+			"sumHigh": 2720
+		},
+		{
+			"sections_dept": "basc",
+			"minHigh": 80.01,
+			"countHigh": 70,
+			"sumHigh": 3112
+		},
+		{
+			"sections_dept": "basm",
+			"minHigh": 80.2,
+			"countHigh": 146,
+			"sumHigh": 6470
+		},
+		{
+			"sections_dept": "baul",
+			"minHigh": 82.29,
+			"countHigh": 16,
+			"sumHigh": 512
+		},
+		{
+			"sections_dept": "bioc",
+			"minHigh": 80.13,
+			"countHigh": 125,
+			"sumHigh": 2820
+		},
+		{
+			"sections_dept": "biof",
+			"minHigh": 87.33,
+			"countHigh": 23,
+			"sumHigh": 219
+		},
+		{
+			"sections_dept": "biol",
+			"minHigh": 80.06,
+			"countHigh": 498,
+			"sumHigh": 21826
+		},
+		{
+			"sections_dept": "bmeg",
+			"minHigh": 80.7,
+			"countHigh": 81,
+			"sumHigh": 1166
+		},
+		{
+			"sections_dept": "bota",
+			"minHigh": 83.43,
+			"countHigh": 30,
+			"sumHigh": 376
+		},
+		{
+			"sections_dept": "busi",
+			"minHigh": 80.02,
+			"countHigh": 94,
+			"sumHigh": 5755
+		},
+		{
+			"sections_dept": "caps",
+			"minHigh": 80.71,
+			"countHigh": 54,
+			"sumHigh": 1316
+		},
+		{
+			"sections_dept": "ccst",
+			"minHigh": 81.4,
+			"countHigh": 47,
+			"sumHigh": 328
+		},
+		{
+			"sections_dept": "ceen",
+			"minHigh": 80.67,
+			"countHigh": 42,
+			"sumHigh": 770
+		},
+		{
+			"sections_dept": "cell",
+			"minHigh": 84.29,
+			"countHigh": 144,
+			"sumHigh": 1258
+		},
+		{
+			"sections_dept": "cens",
+			"minHigh": 80.08,
+			"countHigh": 35,
+			"sumHigh": 1956
+		},
+		{
+			"sections_dept": "chbe",
+			"minHigh": 80.03,
+			"countHigh": 383,
+			"sumHigh": 11510
+		},
+		{
+			"sections_dept": "chem",
+			"minHigh": 80.05,
+			"countHigh": 265,
+			"sumHigh": 3628
+		},
+		{
+			"sections_dept": "chil",
+			"minHigh": 83,
+			"countHigh": 27,
+			"sumHigh": 72
+		},
+		{
+			"sections_dept": "chin",
+			"minHigh": 80.08,
+			"countHigh": 68,
+			"sumHigh": 1024
+		},
+		{
+			"sections_dept": "cics",
+			"minHigh": 80.91,
+			"countHigh": 18,
+			"sumHigh": 488
+		},
+		{
+			"sections_dept": "civl",
+			"minHigh": 80.03,
+			"countHigh": 651,
+			"sumHigh": 27632
+		},
+		{
+			"sections_dept": "clst",
+			"minHigh": 80.02,
+			"countHigh": 40,
+			"sumHigh": 1670
+		},
+		{
+			"sections_dept": "cnps",
+			"minHigh": 80.23,
+			"countHigh": 648,
+			"sumHigh": 18600
+		},
+		{
+			"sections_dept": "cnrs",
+			"minHigh": 82,
+			"countHigh": 13,
+			"sumHigh": 85
+		},
+		{
+			"sections_dept": "cnto",
+			"minHigh": 84.59,
+			"countHigh": 5,
+			"sumHigh": 65
+		},
+		{
+			"sections_dept": "coec",
+			"minHigh": 80.64,
+			"countHigh": 4,
+			"sumHigh": 203
+		},
+		{
+			"sections_dept": "cogs",
+			"minHigh": 80.09,
+			"countHigh": 38,
+			"sumHigh": 915
+		},
+		{
+			"sections_dept": "cohr",
+			"minHigh": 80.1,
+			"countHigh": 48,
+			"sumHigh": 1606
+		},
+		{
+			"sections_dept": "comm",
+			"minHigh": 80.02,
+			"countHigh": 513,
+			"sumHigh": 20343
+		},
+		{
+			"sections_dept": "cons",
+			"minHigh": 80.11,
+			"countHigh": 62,
+			"sumHigh": 3466
+		},
+		{
+			"sections_dept": "cpen",
+			"minHigh": 80.1,
+			"countHigh": 15,
+			"sumHigh": 1181
+		},
+		{
+			"sections_dept": "cpsc",
+			"minHigh": 80.09,
+			"countHigh": 347,
+			"sumHigh": 13173
+		},
+		{
+			"sections_dept": "crwr",
+			"minHigh": 80.05,
+			"countHigh": 104,
+			"sumHigh": 6062
+		},
+		{
+			"sections_dept": "dani",
+			"minHigh": 80.46,
+			"countHigh": 22,
+			"sumHigh": 292
+		},
+		{
+			"sections_dept": "dent",
+			"minHigh": 80.25,
+			"countHigh": 322,
+			"sumHigh": 4747
+		},
+		{
+			"sections_dept": "dhyg",
+			"minHigh": 80.11,
+			"countHigh": 206,
+			"sumHigh": 4188
+		},
+		{
+			"sections_dept": "eced",
+			"minHigh": 80.16,
+			"countHigh": 130,
+			"sumHigh": 3107
+		},
+		{
+			"sections_dept": "econ",
+			"minHigh": 80.03,
+			"countHigh": 634,
+			"sumHigh": 14855
+		},
+		{
+			"sections_dept": "edcp",
+			"minHigh": 81,
+			"countHigh": 267,
+			"sumHigh": 5205
+		},
+		{
+			"sections_dept": "edst",
+			"minHigh": 81.24,
+			"countHigh": 361,
+			"sumHigh": 5648
+		},
+		{
+			"sections_dept": "educ",
+			"minHigh": 80.21,
+			"countHigh": 141,
+			"sumHigh": 3747
+		},
+		{
+			"sections_dept": "eece",
+			"minHigh": 80.18,
+			"countHigh": 445,
+			"sumHigh": 5028
+		},
+		{
+			"sections_dept": "elec",
+			"minHigh": 80.2,
+			"countHigh": 34,
+			"sumHigh": 1729
+		},
+		{
+			"sections_dept": "ends",
+			"minHigh": 80.12,
+			"countHigh": 84,
+			"sumHigh": 3420
+		},
+		{
+			"sections_dept": "engl",
+			"minHigh": 80.07,
+			"countHigh": 205,
+			"sumHigh": 6124
+		},
+		{
+			"sections_dept": "enph",
+			"minHigh": 80.26,
+			"countHigh": 29,
+			"sumHigh": 1387
+		},
+		{
+			"sections_dept": "envr",
+			"minHigh": 80.38,
+			"countHigh": 54,
+			"sumHigh": 1802
+		},
+		{
+			"sections_dept": "eosc",
+			"minHigh": 80.05,
+			"countHigh": 553,
+			"sumHigh": 14643
+		},
+		{
+			"sections_dept": "epse",
+			"minHigh": 80.06,
+			"countHigh": 1084,
+			"sumHigh": 24357
+		},
+		{
+			"sections_dept": "etec",
+			"minHigh": 81,
+			"countHigh": 412,
+			"sumHigh": 11098
+		},
+		{
+			"sections_dept": "fipr",
+			"minHigh": 80.26,
+			"countHigh": 122,
+			"sumHigh": 2788
+		},
+		{
+			"sections_dept": "fish",
+			"minHigh": 84.8,
+			"countHigh": 42,
+			"sumHigh": 272
+		},
+		{
+			"sections_dept": "fist",
+			"minHigh": 80.06,
+			"countHigh": 38,
+			"sumHigh": 1344
+		},
+		{
+			"sections_dept": "fmst",
+			"minHigh": 80.57,
+			"countHigh": 6,
+			"sumHigh": 92
+		},
+		{
+			"sections_dept": "fnel",
+			"minHigh": 80.58,
+			"countHigh": 12,
+			"sumHigh": 130
+		},
+		{
+			"sections_dept": "fnh",
+			"minHigh": 80.03,
+			"countHigh": 251,
+			"sumHigh": 11294
+		},
+		{
+			"sections_dept": "fnis",
+			"minHigh": 80.1,
+			"countHigh": 5,
+			"sumHigh": 99
+		},
+		{
+			"sections_dept": "food",
+			"minHigh": 80.14,
+			"countHigh": 108,
+			"sumHigh": 1630
+		},
+		{
+			"sections_dept": "fopr",
+			"minHigh": 80.21,
+			"countHigh": 32,
+			"sumHigh": 350
+		},
+		{
+			"sections_dept": "fre",
+			"minHigh": 80.03,
+			"countHigh": 70,
+			"sumHigh": 2015
+		},
+		{
+			"sections_dept": "fren",
+			"minHigh": 80.13,
+			"countHigh": 31,
+			"sumHigh": 628
+		},
+		{
+			"sections_dept": "frst",
+			"minHigh": 80.04,
+			"countHigh": 388,
+			"sumHigh": 9567
+		},
+		{
+			"sections_dept": "gbpr",
+			"minHigh": 84.8,
+			"countHigh": 4,
+			"sumHigh": 26
+		},
+		{
+			"sections_dept": "geob",
+			"minHigh": 80.46,
+			"countHigh": 26,
+			"sumHigh": 384
+		},
+		{
+			"sections_dept": "geog",
+			"minHigh": 80.68,
+			"countHigh": 133,
+			"sumHigh": 2232
+		},
+		{
+			"sections_dept": "germ",
+			"minHigh": 80.04,
+			"countHigh": 379,
+			"sumHigh": 13215
+		},
+		{
+			"sections_dept": "gpp",
+			"minHigh": 80.16,
+			"countHigh": 24,
+			"sumHigh": 406
+		},
+		{
+			"sections_dept": "grek",
+			"minHigh": 80.71,
+			"countHigh": 12,
+			"sumHigh": 114
+		},
+		{
+			"sections_dept": "grsj",
+			"minHigh": 80.03,
+			"countHigh": 75,
+			"sumHigh": 2489
+		},
+		{
+			"sections_dept": "gsat",
+			"minHigh": 84.9,
+			"countHigh": 28,
+			"sumHigh": 332
+		},
+		{
+			"sections_dept": "hebr",
+			"minHigh": 81.67,
+			"countHigh": 8,
+			"sumHigh": 122
+		},
+		{
+			"sections_dept": "hgse",
+			"minHigh": 80.33,
+			"countHigh": 60,
+			"sumHigh": 1156
+		},
+		{
+			"sections_dept": "hinu",
+			"minHigh": 80.11,
+			"countHigh": 14,
+			"sumHigh": 254
+		},
+		{
+			"sections_dept": "hist",
+			"minHigh": 80.17,
+			"countHigh": 148,
+			"sumHigh": 2379
+		},
+		{
+			"sections_dept": "hunu",
+			"minHigh": 81.6,
+			"countHigh": 26,
+			"sumHigh": 162
+		},
+		{
+			"sections_dept": "iar",
+			"minHigh": 83.33,
+			"countHigh": 4,
+			"sumHigh": 13
+		},
+		{
+			"sections_dept": "igen",
+			"minHigh": 80.92,
+			"countHigh": 32,
+			"sumHigh": 1324
+		},
+		{
+			"sections_dept": "info",
+			"minHigh": 85.4,
+			"countHigh": 2,
+			"sumHigh": 80
+		},
+		{
+			"sections_dept": "isci",
+			"minHigh": 80.5,
+			"countHigh": 50,
+			"sumHigh": 1554
+		},
+		{
+			"sections_dept": "ital",
+			"minHigh": 80.2,
+			"countHigh": 58,
+			"sumHigh": 448
+		},
+		{
+			"sections_dept": "itst",
+			"minHigh": 80.1,
+			"countHigh": 20,
+			"sumHigh": 188
+		},
+		{
+			"sections_dept": "iwme",
+			"minHigh": 84,
+			"countHigh": 2,
+			"sumHigh": 46
+		},
+		{
+			"sections_dept": "japn",
+			"minHigh": 80.03,
+			"countHigh": 37,
+			"sumHigh": 747
+		},
+		{
+			"sections_dept": "jrnl",
+			"minHigh": 80.63,
+			"countHigh": 32,
+			"sumHigh": 1039
+		},
+		{
+			"sections_dept": "kin",
+			"minHigh": 80.07,
+			"countHigh": 288,
+			"sumHigh": 15176
+		},
+		{
+			"sections_dept": "korn",
+			"minHigh": 80.2,
+			"countHigh": 16,
+			"sumHigh": 337
+		},
+		{
+			"sections_dept": "lais",
+			"minHigh": 86.33,
+			"countHigh": 4,
+			"sumHigh": 26
+		},
+		{
+			"sections_dept": "larc",
+			"minHigh": 80.14,
+			"countHigh": 272,
+			"sumHigh": 4577
+		},
+		{
+			"sections_dept": "last",
+			"minHigh": 80.78,
+			"countHigh": 4,
+			"sumHigh": 98
+		},
+		{
+			"sections_dept": "latn",
+			"minHigh": 80.38,
+			"countHigh": 7,
+			"sumHigh": 127
+		},
+		{
+			"sections_dept": "law",
+			"minHigh": 80.19,
+			"countHigh": 122,
+			"sumHigh": 1228
+		},
+		{
+			"sections_dept": "lfs",
+			"minHigh": 80.16,
+			"countHigh": 61,
+			"sumHigh": 7134
+		},
+		{
+			"sections_dept": "libe",
+			"minHigh": 80.27,
+			"countHigh": 104,
+			"sumHigh": 2966
+		},
+		{
+			"sections_dept": "libr",
+			"minHigh": 80.2,
+			"countHigh": 456,
+			"sumHigh": 9948
+		},
+		{
+			"sections_dept": "ling",
+			"minHigh": 80.04,
+			"countHigh": 191,
+			"sumHigh": 4438
+		},
+		{
+			"sections_dept": "lled",
+			"minHigh": 80.19,
+			"countHigh": 268,
+			"sumHigh": 5990
+		},
+		{
+			"sections_dept": "math",
+			"minHigh": 80.08,
+			"countHigh": 513,
+			"sumHigh": 6080
+		},
+		{
+			"sections_dept": "mech",
+			"minHigh": 80.03,
+			"countHigh": 594,
+			"sumHigh": 16273
+		},
+		{
+			"sections_dept": "medg",
+			"minHigh": 80.18,
+			"countHigh": 213,
+			"sumHigh": 3051
+		},
+		{
+			"sections_dept": "medi",
+			"minHigh": 82.67,
+			"countHigh": 122,
+			"sumHigh": 1695
+		},
+		{
+			"sections_dept": "micb",
+			"minHigh": 80.2,
+			"countHigh": 196,
+			"sumHigh": 6390
+		},
+		{
+			"sections_dept": "midw",
+			"minHigh": 80.1,
+			"countHigh": 160,
+			"sumHigh": 2383
+		},
+		{
+			"sections_dept": "mine",
+			"minHigh": 80.01,
+			"countHigh": 255,
+			"sumHigh": 7196
+		},
+		{
+			"sections_dept": "mrne",
+			"minHigh": 80.5,
+			"countHigh": 36,
+			"sumHigh": 196
+		},
+		{
+			"sections_dept": "mtrl",
+			"minHigh": 80.04,
+			"countHigh": 213,
+			"sumHigh": 4237
+		},
+		{
+			"sections_dept": "musc",
+			"minHigh": 80.09,
+			"countHigh": 450,
+			"sumHigh": 7642
+		},
+		{
+			"sections_dept": "name",
+			"minHigh": 81.14,
+			"countHigh": 32,
+			"sumHigh": 430
+		},
+		{
+			"sections_dept": "nest",
+			"minHigh": 80.61,
+			"countHigh": 10,
+			"sumHigh": 200
+		},
+		{
+			"sections_dept": "nrsc",
+			"minHigh": 80.17,
+			"countHigh": 72,
+			"sumHigh": 1087
+		},
+		{
+			"sections_dept": "nurs",
+			"minHigh": 80.05,
+			"countHigh": 776,
+			"sumHigh": 24966
+		},
+		{
+			"sections_dept": "obst",
+			"minHigh": 81,
+			"countHigh": 57,
+			"sumHigh": 360
+		},
+		{
+			"sections_dept": "onco",
+			"minHigh": 83.45,
+			"countHigh": 18,
+			"sumHigh": 288
+		},
+		{
+			"sections_dept": "path",
+			"minHigh": 80.06,
+			"countHigh": 353,
+			"sumHigh": 6729
+		},
+		{
+			"sections_dept": "pcth",
+			"minHigh": 80.57,
+			"countHigh": 159,
+			"sumHigh": 3602
+		},
+		{
+			"sections_dept": "pers",
+			"minHigh": 80.92,
+			"countHigh": 35,
+			"sumHigh": 335
+		},
+		{
+			"sections_dept": "phar",
+			"minHigh": 80.01,
+			"countHigh": 506,
+			"sumHigh": 46735
+		},
+		{
+			"sections_dept": "phil",
+			"minHigh": 80.03,
+			"countHigh": 35,
+			"sumHigh": 675
+		},
+		{
+			"sections_dept": "phrm",
+			"minHigh": 80.7,
+			"countHigh": 8,
+			"sumHigh": 1717
+		},
+		{
+			"sections_dept": "phth",
+			"minHigh": 81.32,
+			"countHigh": 122,
+			"sumHigh": 9526
+		},
+		{
+			"sections_dept": "phys",
+			"minHigh": 80.03,
+			"countHigh": 423,
+			"sumHigh": 11443
+		},
+		{
+			"sections_dept": "plan",
+			"minHigh": 81,
+			"countHigh": 142,
+			"sumHigh": 2443
+		},
+		{
+			"sections_dept": "poli",
+			"minHigh": 80.09,
+			"countHigh": 50,
+			"sumHigh": 1250
+		},
+		{
+			"sections_dept": "pols",
+			"minHigh": 80.19,
+			"countHigh": 14,
+			"sumHigh": 282
+		},
+		{
+			"sections_dept": "port",
+			"minHigh": 80.28,
+			"countHigh": 24,
+			"sumHigh": 306
+		},
+		{
+			"sections_dept": "psyc",
+			"minHigh": 80.5,
+			"countHigh": 202,
+			"sumHigh": 1948
+		},
+		{
+			"sections_dept": "punj",
+			"minHigh": 80.16,
+			"countHigh": 50,
+			"sumHigh": 1072
+		},
+		{
+			"sections_dept": "relg",
+			"minHigh": 80.17,
+			"countHigh": 20,
+			"sumHigh": 380
+		},
+		{
+			"sections_dept": "rgla",
+			"minHigh": 80.33,
+			"countHigh": 6,
+			"sumHigh": 46
+		},
+		{
+			"sections_dept": "rhsc",
+			"minHigh": 80.8,
+			"countHigh": 199,
+			"sumHigh": 3694
+		},
+		{
+			"sections_dept": "rmes",
+			"minHigh": 80.4,
+			"countHigh": 123,
+			"sumHigh": 1440
+		},
+		{
+			"sections_dept": "rsot",
+			"minHigh": 80.63,
+			"countHigh": 161,
+			"sumHigh": 7538
+		},
+		{
+			"sections_dept": "russ",
+			"minHigh": 80.47,
+			"countHigh": 79,
+			"sumHigh": 1916
+		},
+		{
+			"sections_dept": "sans",
+			"minHigh": 80.9,
+			"countHigh": 16,
+			"sumHigh": 120
+		},
+		{
+			"sections_dept": "scan",
+			"minHigh": 80.31,
+			"countHigh": 26,
+			"sumHigh": 950
+		},
+		{
+			"sections_dept": "scie",
+			"minHigh": 80.12,
+			"countHigh": 16,
+			"sumHigh": 412
+		},
+		{
+			"sections_dept": "soci",
+			"minHigh": 80.32,
+			"countHigh": 75,
+			"sumHigh": 844
+		},
+		{
+			"sections_dept": "soil",
+			"minHigh": 80.86,
+			"countHigh": 46,
+			"sumHigh": 312
+		},
+		{
+			"sections_dept": "sowk",
+			"minHigh": 80.06,
+			"countHigh": 467,
+			"sumHigh": 10862
+		},
+		{
+			"sections_dept": "span",
+			"minHigh": 80.12,
+			"countHigh": 46,
+			"sumHigh": 634
+		},
+		{
+			"sections_dept": "spha",
+			"minHigh": 80.02,
+			"countHigh": 278,
+			"sumHigh": 8554
+		},
+		{
+			"sections_dept": "spph",
+			"minHigh": 80.17,
+			"countHigh": 593,
+			"sumHigh": 12235
+		},
+		{
+			"sections_dept": "stat",
+			"minHigh": 80.17,
+			"countHigh": 91,
+			"sumHigh": 1418
+		},
+		{
+			"sections_dept": "sts",
+			"minHigh": 85.57,
+			"countHigh": 12,
+			"sumHigh": 72
+		},
+		{
+			"sections_dept": "surg",
+			"minHigh": 80.6,
+			"countHigh": 26,
+			"sumHigh": 180
+		},
+		{
+			"sections_dept": "swed",
+			"minHigh": 80.34,
+			"countHigh": 23,
+			"sumHigh": 565
+		},
+		{
+			"sections_dept": "thtr",
+			"minHigh": 80.04,
+			"countHigh": 402,
+			"sumHigh": 5947
+		},
+		{
+			"sections_dept": "udes",
+			"minHigh": 80.63,
+			"countHigh": 14,
+			"sumHigh": 208
+		},
+		{
+			"sections_dept": "ufor",
+			"minHigh": 80.74,
+			"countHigh": 4,
+			"sumHigh": 130
+		},
+		{
+			"sections_dept": "urst",
+			"minHigh": 80.18,
+			"countHigh": 12,
+			"sumHigh": 288
+		},
+		{
+			"sections_dept": "ursy",
+			"minHigh": 82.83,
+			"countHigh": 2,
+			"sumHigh": 24
+		},
+		{
+			"sections_dept": "visa",
+			"minHigh": 80.05,
+			"countHigh": 81,
+			"sumHigh": 1279
+		},
+		{
+			"sections_dept": "wood",
+			"minHigh": 80.05,
+			"countHigh": 60,
+			"sumHigh": 1426
+		},
+		{
+			"sections_dept": "zool",
+			"minHigh": 83.67,
+			"countHigh": 36,
+			"sumHigh": 239
+		}
+	]
+}

@@ -1,0 +1,70 @@
+{
+	"title": "sectionInstructor",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_instructor": "smith, tai lin"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_id",
+				"sections_avg"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "arth",
+			"sections_id": "101",
+			"sections_avg": 75.02
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "300",
+			"sections_avg": 73.56
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "300",
+			"sections_avg": 77.19
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "340",
+			"sections_avg": 73.68
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "340",
+			"sections_avg": 72.21
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 71.97
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 73.26
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "341",
+			"sections_avg": 74.78
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "480",
+			"sections_avg": 82.33
+		},
+		{
+			"sections_dept": "arth",
+			"sections_id": "480",
+			"sections_avg": 86.69
+		}
+	]
+}

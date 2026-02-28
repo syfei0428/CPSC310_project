@@ -1,0 +1,53 @@
+{
+	"title": "andOrFilter",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"IS": {
+						"sections_instructor": "kiczales, gregor"
+					}
+				},
+				{
+					"OR": [
+						{
+							"GT": {
+								"sections_avg": 80
+							}
+						},
+						{
+							"LT": {
+								"sections_fail": 3
+							}
+						}
+					]
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_instructor",
+				"sections_avg",
+				"sections_fail"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_instructor": "kiczales, gregor",
+			"sections_avg": 85.11,
+			"sections_fail": 1
+		},
+		{
+			"sections_instructor": "kiczales, gregor",
+			"sections_avg": 84.91,
+			"sections_fail": 1
+		},
+		{
+			"sections_instructor": "kiczales, gregor",
+			"sections_avg": 76.98,
+			"sections_fail": 2
+		}
+	]
+}

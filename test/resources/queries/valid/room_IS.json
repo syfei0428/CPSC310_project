@@ -1,0 +1,23 @@
+{
+	"title": "room_IS",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_shortname": "MATX"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_number"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "MATX",
+			"rooms_number": "1100"
+		}
+	]
+}

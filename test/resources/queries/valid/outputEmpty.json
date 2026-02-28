@@ -1,0 +1,19 @@
+{
+	"title": "OutputEmpty",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 99.9
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_avg"
+			],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": false,
+	"expected": []
+}

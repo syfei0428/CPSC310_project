@@ -1,0 +1,1597 @@
+{
+	"title": "sections_minInstructor",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "math"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_instructor",
+				"minAvg"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"minAvg"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_instructor"
+			],
+			"APPLY": [
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_instructor": "",
+			"minAvg": 46.52
+		},
+		{
+			"sections_instructor": "lo, quin wai joseph",
+			"minAvg": 51.49
+		},
+		{
+			"sections_instructor": "raggi, miguel",
+			"minAvg": 52.92
+		},
+		{
+			"sections_instructor": "talpo, mattia",
+			"minAvg": 53.06
+		},
+		{
+			"sections_instructor": "loewen, philip",
+			"minAvg": 53.5
+		},
+		{
+			"sections_instructor": "ao, weiwei",
+			"minAvg": 53.88
+		},
+		{
+			"sections_instructor": "gupta, rajiv",
+			"minAvg": 54.44
+		},
+		{
+			"sections_instructor": "chhita, sunil",
+			"minAvg": 55.24
+		},
+		{
+			"sections_instructor": "andres, sebastian",
+			"minAvg": 55.26
+		},
+		{
+			"sections_instructor": "hauert, christoph;namazi, hossein",
+			"minAvg": 55.3
+		},
+		{
+			"sections_instructor": "liu, keqin",
+			"minAvg": 55.64
+		},
+		{
+			"sections_instructor": "liu, keqin;peskin, laura",
+			"minAvg": 55.74
+		},
+		{
+			"sections_instructor": "cheek, caleb",
+			"minAvg": 55.74
+		},
+		{
+			"sections_instructor": "frigaard, ian",
+			"minAvg": 56.26
+		},
+		{
+			"sections_instructor": "dushek, omer",
+			"minAvg": 56.31
+		},
+		{
+			"sections_instructor": "heumann, jay",
+			"minAvg": 56.34
+		},
+		{
+			"sections_instructor": "desaulniers, shawn;leung, fok-shuen;sargent, pamela",
+			"minAvg": 56.43
+		},
+		{
+			"sections_instructor": "kirsch, stephane",
+			"minAvg": 56.6
+		},
+		{
+			"sections_instructor": "rechnitzer, andrew",
+			"minAvg": 56.76
+		},
+		{
+			"sections_instructor": "le coz, stefan",
+			"minAvg": 56.77
+		},
+		{
+			"sections_instructor": "usefi, hamid",
+			"minAvg": 56.96
+		},
+		{
+			"sections_instructor": "abbaspour, hesam",
+			"minAvg": 57.32
+		},
+		{
+			"sections_instructor": "duncan, alexander",
+			"minAvg": 57.56
+		},
+		{
+			"sections_instructor": "pirvu, traian",
+			"minAvg": 57.56
+		},
+		{
+			"sections_instructor": "souto clement, juan",
+			"minAvg": 57.78
+		},
+		{
+			"sections_instructor": "nec, yana",
+			"minAvg": 58.04
+		},
+		{
+			"sections_instructor": "cheviakov, alexei",
+			"minAvg": 58.13
+		},
+		{
+			"sections_instructor": "vatsal, vinayak",
+			"minAvg": 58.24
+		},
+		{
+			"sections_instructor": "cai, shuang",
+			"minAvg": 58.27
+		},
+		{
+			"sections_instructor": "leung, fok-shuen",
+			"minAvg": 58.38
+		},
+		{
+			"sections_instructor": "leung, fok-shuen;sargent, pamela;tba",
+			"minAvg": 58.42
+		},
+		{
+			"sections_instructor": "steinberg, david",
+			"minAvg": 58.43
+		},
+		{
+			"sections_instructor": "rosales, leo",
+			"minAvg": 58.6
+		},
+		{
+			"sections_instructor": "goldlist, amy",
+			"minAvg": 58.82
+		},
+		{
+			"sections_instructor": "cernele, shane",
+			"minAvg": 58.9
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"minAvg": 58.96
+		},
+		{
+			"sections_instructor": "cook, brian",
+			"minAvg": 58.97
+		},
+		{
+			"sections_instructor": "zhao, mingfeng",
+			"minAvg": 59
+		},
+		{
+			"sections_instructor": "shih, chih wen",
+			"minAvg": 59.18
+		},
+		{
+			"sections_instructor": "burghelea, teodor",
+			"minAvg": 59.2
+		},
+		{
+			"sections_instructor": "wong, tom",
+			"minAvg": 59.32
+		},
+		{
+			"sections_instructor": "peterson, dale",
+			"minAvg": 59.32
+		},
+		{
+			"sections_instructor": "rose, michael",
+			"minAvg": 59.37
+		},
+		{
+			"sections_instructor": "goodman, jesse",
+			"minAvg": 59.4
+		},
+		{
+			"sections_instructor": "blunk, mark",
+			"minAvg": 59.41
+		},
+		{
+			"sections_instructor": "walls, patrick",
+			"minAvg": 59.59
+		},
+		{
+			"sections_instructor": "duman, ali",
+			"minAvg": 59.6
+		},
+		{
+			"sections_instructor": "rose, simon",
+			"minAvg": 59.64
+		},
+		{
+			"sections_instructor": "li, dong",
+			"minAvg": 59.73
+		},
+		{
+			"sections_instructor": "wei, xiaoxi tereza",
+			"minAvg": 59.74
+		},
+		{
+			"sections_instructor": "bradshaw, zachary",
+			"minAvg": 59.74
+		},
+		{
+			"sections_instructor": "israel, robert b",
+			"minAvg": 59.78
+		},
+		{
+			"sections_instructor": "martin, gregory",
+			"minAvg": 59.8
+		},
+		{
+			"sections_instructor": "leung, fok-shuen;wong, tom",
+			"minAvg": 59.85
+		},
+		{
+			"sections_instructor": "brosnan, patrick",
+			"minAvg": 59.99
+		},
+		{
+			"sections_instructor": "meyer, aurel",
+			"minAvg": 60.04
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"minAvg": 60.04
+		},
+		{
+			"sections_instructor": "sadel, christian",
+			"minAvg": 60.1
+		},
+		{
+			"sections_instructor": "karli, deniz",
+			"minAvg": 60.14
+		},
+		{
+			"sections_instructor": "luoto, kurt",
+			"minAvg": 60.17
+		},
+		{
+			"sections_instructor": "feng, james jingtao",
+			"minAvg": 60.21
+		},
+		{
+			"sections_instructor": "smith, matthew",
+			"minAvg": 60.29
+		},
+		{
+			"sections_instructor": "prat, alain",
+			"minAvg": 60.37
+		},
+		{
+			"sections_instructor": "piccolo, costanza",
+			"minAvg": 60.39
+		},
+		{
+			"sections_instructor": "graham, ben",
+			"minAvg": 60.41
+		},
+		{
+			"sections_instructor": "silberman, lior",
+			"minAvg": 60.43
+		},
+		{
+			"sections_instructor": "culibrk, ana",
+			"minAvg": 60.53
+		},
+		{
+			"sections_instructor": "hamieh, alia",
+			"minAvg": 60.56
+		},
+		{
+			"sections_instructor": "loewen, philip;paton, kelly",
+			"minAvg": 60.62
+		},
+		{
+			"sections_instructor": "lamm, tobias",
+			"minAvg": 60.66
+		},
+		{
+			"sections_instructor": "hua, zheng",
+			"minAvg": 60.67
+		},
+		{
+			"sections_instructor": "griesmer, john",
+			"minAvg": 60.74
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"minAvg": 60.86
+		},
+		{
+			"sections_instructor": "yeager, elyse",
+			"minAvg": 60.9
+		},
+		{
+			"sections_instructor": "burda, yuri",
+			"minAvg": 60.91
+		},
+		{
+			"sections_instructor": "pfeiffer, hendryk",
+			"minAvg": 61.1
+		},
+		{
+			"sections_instructor": "vanderlei, benjamin",
+			"minAvg": 61.14
+		},
+		{
+			"sections_instructor": "lam, nguyen hoang",
+			"minAvg": 61.15
+		},
+		{
+			"sections_instructor": "khosravi, mahta",
+			"minAvg": 61.21
+		},
+		{
+			"sections_instructor": "schwartz, ryan",
+			"minAvg": 61.26
+		},
+		{
+			"sections_instructor": "angel, omer",
+			"minAvg": 61.28
+		},
+		{
+			"sections_instructor": "combariza, german",
+			"minAvg": 61.28
+		},
+		{
+			"sections_instructor": "ruping, henrik",
+			"minAvg": 61.35
+		},
+		{
+			"sections_instructor": "khatirinejad, mahdad",
+			"minAvg": 61.36
+		},
+		{
+			"sections_instructor": "cadman, charles",
+			"minAvg": 61.4
+		},
+		{
+			"sections_instructor": "nguyen, dong quan",
+			"minAvg": 61.48
+		},
+		{
+			"sections_instructor": "gurel-gurevich, ori",
+			"minAvg": 61.51
+		},
+		{
+			"sections_instructor": "yilmaz, ozgur",
+			"minAvg": 61.53
+		},
+		{
+			"sections_instructor": "bennoun, steve",
+			"minAvg": 61.56
+		},
+		{
+			"sections_instructor": "maclean, mark thomson;tba",
+			"minAvg": 61.58
+		},
+		{
+			"sections_instructor": "chen, jingyi",
+			"minAvg": 61.63
+		},
+		{
+			"sections_instructor": "chau, albert",
+			"minAvg": 61.65
+		},
+		{
+			"sections_instructor": "kitagawa, jun",
+			"minAvg": 61.67
+		},
+		{
+			"sections_instructor": "klaus, michele",
+			"minAvg": 61.68
+		},
+		{
+			"sections_instructor": "sheshmani, artan",
+			"minAvg": 61.75
+		},
+		{
+			"sections_instructor": "rath, balazs",
+			"minAvg": 61.79
+		},
+		{
+			"sections_instructor": "au-yeung, enrico",
+			"minAvg": 61.8
+		},
+		{
+			"sections_instructor": "troupe, lee",
+			"minAvg": 61.83
+		},
+		{
+			"sections_instructor": "maclean, mark thomson",
+			"minAvg": 61.84
+		},
+		{
+			"sections_instructor": "woodford, roger",
+			"minAvg": 61.86
+		},
+		{
+			"sections_instructor": "folz, matthew",
+			"minAvg": 61.87
+		},
+		{
+			"sections_instructor": "maciejewski, wes",
+			"minAvg": 61.88
+		},
+		{
+			"sections_instructor": "barry, anna",
+			"minAvg": 62.08
+		},
+		{
+			"sections_instructor": "peirce, anthony",
+			"minAvg": 62.13
+		},
+		{
+			"sections_instructor": "devyver, baptiste",
+			"minAvg": 62.15
+		},
+		{
+			"sections_instructor": "lefebvre, jerome",
+			"minAvg": 62.16
+		},
+		{
+			"sections_instructor": "cheng, man chuen",
+			"minAvg": 62.17
+		},
+		{
+			"sections_instructor": "clarkson, james",
+			"minAvg": 62.3
+		},
+		{
+			"sections_instructor": "ward, michael jeffrey",
+			"minAvg": 62.3
+		},
+		{
+			"sections_instructor": "leblanc, michael",
+			"minAvg": 62.4
+		},
+		{
+			"sections_instructor": "zwiers, ian",
+			"minAvg": 62.4
+		},
+		{
+			"sections_instructor": "allard, jun",
+			"minAvg": 62.41
+		},
+		{
+			"sections_instructor": "kim, djun m",
+			"minAvg": 62.46
+		},
+		{
+			"sections_instructor": "leung, fok-shuen;sargent, pamela;wong, tom",
+			"minAvg": 62.47
+		},
+		{
+			"sections_instructor": "sibilla, nicolo",
+			"minAvg": 62.53
+		},
+		{
+			"sections_instructor": "feldman, joel",
+			"minAvg": 62.57
+		},
+		{
+			"sections_instructor": "pramanik, malabika",
+			"minAvg": 62.65
+		},
+		{
+			"sections_instructor": "mansour, hassan",
+			"minAvg": 62.66
+		},
+		{
+			"sections_instructor": "mantilla-soler, guillermo",
+			"minAvg": 62.73
+		},
+		{
+			"sections_instructor": "das, raibatak",
+			"minAvg": 62.74
+		},
+		{
+			"sections_instructor": "samuels, charles",
+			"minAvg": 62.76
+		},
+		{
+			"sections_instructor": "maciejewski, wes;yilmaz, ozgur",
+			"minAvg": 62.79
+		},
+		{
+			"sections_instructor": "rolfsen, dale",
+			"minAvg": 62.82
+		},
+		{
+			"sections_instructor": "bluman, george w",
+			"minAvg": 62.83
+		},
+		{
+			"sections_instructor": "smith, jefferey",
+			"minAvg": 62.87
+		},
+		{
+			"sections_instructor": "gonzalez, jose",
+			"minAvg": 62.88
+		},
+		{
+			"sections_instructor": "kool, martijn",
+			"minAvg": 62.89
+		},
+		{
+			"sections_instructor": "tzou, justin",
+			"minAvg": 62.99
+		},
+		{
+			"sections_instructor": "tsai, tai-peng",
+			"minAvg": 63.04
+		},
+		{
+			"sections_instructor": "maclean, mark thomson;wiedemann, emil",
+			"minAvg": 63.06
+		},
+		{
+			"sections_instructor": "balmforth, neil",
+			"minAvg": 63.16
+		},
+		{
+			"sections_instructor": "froese, richard gerd",
+			"minAvg": 63.2
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"minAvg": 63.26
+		},
+		{
+			"sections_instructor": "li, yue-xian",
+			"minAvg": 63.31
+		},
+		{
+			"sections_instructor": "nguyen, dang khoa",
+			"minAvg": 63.36
+		},
+		{
+			"sections_instructor": "marcus, brian harry",
+			"minAvg": 63.37
+		},
+		{
+			"sections_instructor": "meyerovitch, tom",
+			"minAvg": 63.4
+		},
+		{
+			"sections_instructor": "lindsay, alan",
+			"minAvg": 63.4
+		},
+		{
+			"sections_instructor": "ramdorai, sujatha",
+			"minAvg": 63.42
+		},
+		{
+			"sections_instructor": "wong, erick",
+			"minAvg": 63.42
+		},
+		{
+			"sections_instructor": "akhtari, shabnam",
+			"minAvg": 63.47
+		},
+		{
+			"sections_instructor": "doerksen, kevin",
+			"minAvg": 63.48
+		},
+		{
+			"sections_instructor": "macasieb, melissa",
+			"minAvg": 63.51
+		},
+		{
+			"sections_instructor": "liu, keqin;rath, balazs",
+			"minAvg": 63.51
+		},
+		{
+			"sections_instructor": "slade, gordon",
+			"minAvg": 63.59
+		},
+		{
+			"sections_instructor": "hauert, christoph",
+			"minAvg": 63.64
+		},
+		{
+			"sections_instructor": "karu, kalle",
+			"minAvg": 63.69
+		},
+		{
+			"sections_instructor": "shen, liangming",
+			"minAvg": 63.69
+		},
+		{
+			"sections_instructor": "dridi, raouf",
+			"minAvg": 63.75
+		},
+		{
+			"sections_instructor": "*hai, sa",
+			"minAvg": 63.76
+		},
+		{
+			"sections_instructor": "pavlov, ronnie",
+			"minAvg": 63.77
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"minAvg": 63.79
+		},
+		{
+			"sections_instructor": "code, warren",
+			"minAvg": 63.96
+		},
+		{
+			"sections_instructor": "anstee, richard;maclean, mark thomson",
+			"minAvg": 63.97
+		},
+		{
+			"sections_instructor": "he, weiyong",
+			"minAvg": 63.99
+		},
+		{
+			"sections_instructor": "white, shaun",
+			"minAvg": 63.99
+		},
+		{
+			"sections_instructor": "stykow, maxim",
+			"minAvg": 64.03
+		},
+		{
+			"sections_instructor": "huxol, tobias",
+			"minAvg": 64.03
+		},
+		{
+			"sections_instructor": "doerksen, kevin;liu, keqin",
+			"minAvg": 64.03
+		},
+		{
+			"sections_instructor": "wade, richard",
+			"minAvg": 64.09
+		},
+		{
+			"sections_instructor": "bennett, michael",
+			"minAvg": 64.1
+		},
+		{
+			"sections_instructor": "christou, cameron",
+			"minAvg": 64.14
+		},
+		{
+			"sections_instructor": "hambrook, kyle",
+			"minAvg": 64.14
+		},
+		{
+			"sections_instructor": "kohler, david",
+			"minAvg": 64.16
+		},
+		{
+			"sections_instructor": "robert, frederic",
+			"minAvg": 64.23
+		},
+		{
+			"sections_instructor": "barlow, martin",
+			"minAvg": 64.24
+		},
+		{
+			"sections_instructor": "desaulniers, shawn",
+			"minAvg": 64.26
+		},
+		{
+			"sections_instructor": "cytrynbaum, eric",
+			"minAvg": 64.35
+		},
+		{
+			"sections_instructor": "anstee, richard",
+			"minAvg": 64.4
+		},
+		{
+			"sections_instructor": "bryan, jim",
+			"minAvg": 64.42
+		},
+		{
+			"sections_instructor": "yurasovskaya, ekaterina",
+			"minAvg": 64.45
+		},
+		{
+			"sections_instructor": "phan, tuoc van",
+			"minAvg": 64.49
+		},
+		{
+			"sections_instructor": "lee, chia ying",
+			"minAvg": 64.51
+		},
+		{
+			"sections_instructor": "karimfazli, ida",
+			"minAvg": 64.51
+		},
+		{
+			"sections_instructor": "donaldson, roger",
+			"minAvg": 64.55
+		},
+		{
+			"sections_instructor": "wei, juncheng",
+			"minAvg": 64.69
+		},
+		{
+			"sections_instructor": "dontsov, egor",
+			"minAvg": 64.75
+		},
+		{
+			"sections_instructor": "paton, kelly",
+			"minAvg": 64.77
+		},
+		{
+			"sections_instructor": "valesin, daniel",
+			"minAvg": 64.78
+		},
+		{
+			"sections_instructor": "brydges, david",
+			"minAvg": 64.8
+		},
+		{
+			"sections_instructor": "levy, alon;liu, keqin",
+			"minAvg": 64.93
+		},
+		{
+			"sections_instructor": "bruni, carmen",
+			"minAvg": 64.97
+		},
+		{
+			"sections_instructor": "friedman, joel",
+			"minAvg": 65.02
+		},
+		{
+			"sections_instructor": "huruguen, mathieu;wetton, brian thomas",
+			"minAvg": 65.02
+		},
+		{
+			"sections_instructor": "sollazzo, rhoda",
+			"minAvg": 65.04
+		},
+		{
+			"sections_instructor": "rahmani, mona",
+			"minAvg": 65.04
+		},
+		{
+			"sections_instructor": "first, uriya",
+			"minAvg": 65.07
+		},
+		{
+			"sections_instructor": "gyenge, adam",
+			"minAvg": 65.16
+		},
+		{
+			"sections_instructor": "garcia ramos aguilar, felipe;liu, keqin",
+			"minAvg": 65.21
+		},
+		{
+			"sections_instructor": "behrend, kai",
+			"minAvg": 65.21
+		},
+		{
+			"sections_instructor": "thompson, william",
+			"minAvg": 65.24
+		},
+		{
+			"sections_instructor": "macdonald, john",
+			"minAvg": 65.25
+		},
+		{
+			"sections_instructor": "torres-giese, enrique",
+			"minAvg": 65.26
+		},
+		{
+			"sections_instructor": "dubash, neville",
+			"minAvg": 65.29
+		},
+		{
+			"sections_instructor": "hauert, christoph;tba",
+			"minAvg": 65.34
+		},
+		{
+			"sections_instructor": "liu, keqin;maclean, mark thomson;tba",
+			"minAvg": 65.38
+		},
+		{
+			"sections_instructor": "ghadermarzi, amir",
+			"minAvg": 65.38
+		},
+		{
+			"sections_instructor": "pettet, alexandra",
+			"minAvg": 65.4
+		},
+		{
+			"sections_instructor": "hewitt, duncan",
+			"minAvg": 65.44
+		},
+		{
+			"sections_instructor": "liu, keqin;tba",
+			"minAvg": 65.52
+		},
+		{
+			"sections_instructor": "halasan, florina",
+			"minAvg": 65.52
+		},
+		{
+			"sections_instructor": "moyles, iain",
+			"minAvg": 65.53
+		},
+		{
+			"sections_instructor": "kolokolnikov, theodore",
+			"minAvg": 65.58
+		},
+		{
+			"sections_instructor": "coombs, daniel",
+			"minAvg": 65.6
+		},
+		{
+			"sections_instructor": "luo, xiayo",
+			"minAvg": 65.63
+		},
+		{
+			"sections_instructor": "helmuth, tyler",
+			"minAvg": 65.68
+		},
+		{
+			"sections_instructor": "chipeniuk, karsten",
+			"minAvg": 65.71
+		},
+		{
+			"sections_instructor": "khadra, anmar",
+			"minAvg": 65.72
+		},
+		{
+			"sections_instructor": "fraser, ailana",
+			"minAvg": 65.73
+		},
+		{
+			"sections_instructor": "bond, matthew",
+			"minAvg": 65.74
+		},
+		{
+			"sections_instructor": "antolin camarena, omar",
+			"minAvg": 65.78
+		},
+		{
+			"sections_instructor": "schotzau, dominik",
+			"minAvg": 65.8
+		},
+		{
+			"sections_instructor": "seymour, brian",
+			"minAvg": 65.82
+		},
+		{
+			"sections_instructor": "huruguen, mathieu",
+			"minAvg": 65.82
+		},
+		{
+			"sections_instructor": "guigue, alexis",
+			"minAvg": 65.84
+		},
+		{
+			"sections_instructor": "kroc, edward",
+			"minAvg": 65.85
+		},
+		{
+			"sections_instructor": "cladek, laura",
+			"minAvg": 65.9
+		},
+		{
+			"sections_instructor": "perkins, edwin",
+			"minAvg": 65.96
+		},
+		{
+			"sections_instructor": "levit, anna",
+			"minAvg": 65.96
+		},
+		{
+			"sections_instructor": "dixit, harish",
+			"minAvg": 65.97
+		},
+		{
+			"sections_instructor": "wise, jonathan",
+			"minAvg": 65.98
+		},
+		{
+			"sections_instructor": "alba, kamran;wetton, brian thomas",
+			"minAvg": 66
+		},
+		{
+			"sections_instructor": "gonzalez, jose;maclean, mark thomson",
+			"minAvg": 66.01
+		},
+		{
+			"sections_instructor": "macdonald, mark",
+			"minAvg": 66.09
+		},
+		{
+			"sections_instructor": "wielage-burchard, kerstin",
+			"minAvg": 66.12
+		},
+		{
+			"sections_instructor": "ottaway, paul",
+			"minAvg": 66.13
+		},
+		{
+			"sections_instructor": "feldman, joel;liu, keqin",
+			"minAvg": 66.18
+		},
+		{
+			"sections_instructor": "keshet, leah",
+			"minAvg": 66.25
+		},
+		{
+			"sections_instructor": "laba, izabella",
+			"minAvg": 66.27
+		},
+		{
+			"sections_instructor": "maurin, guillaume",
+			"minAvg": 66.33
+		},
+		{
+			"sections_instructor": "solymosi, jozsef",
+			"minAvg": 66.36
+		},
+		{
+			"sections_instructor": "gill, hardeep",
+			"minAvg": 66.48
+		},
+		{
+			"sections_instructor": "lindstrom, michael",
+			"minAvg": 66.49
+		},
+		{
+			"sections_instructor": "pinsky, tali",
+			"minAvg": 66.5
+		},
+		{
+			"sections_instructor": "cheng, man chuen;wetton, brian thomas",
+			"minAvg": 66.55
+		},
+		{
+			"sections_instructor": "wan, andy",
+			"minAvg": 66.58
+		},
+		{
+			"sections_instructor": "gomez, jose",
+			"minAvg": 66.61
+		},
+		{
+			"sections_instructor": "brakocevic, miljan",
+			"minAvg": 66.62
+		},
+		{
+			"sections_instructor": "klinzmann, robert",
+			"minAvg": 66.69
+		},
+		{
+			"sections_instructor": "chan, vincent",
+			"minAvg": 66.73
+		},
+		{
+			"sections_instructor": "gordon, julia yulia",
+			"minAvg": 66.77
+		},
+		{
+			"sections_instructor": "lages wardil, lucas",
+			"minAvg": 66.8
+		},
+		{
+			"sections_instructor": "abou salem, walid k",
+			"minAvg": 66.9
+		},
+		{
+			"sections_instructor": "holtzman-gazit, michal",
+			"minAvg": 66.91
+		},
+		{
+			"sections_instructor": "huan, tingting",
+			"minAvg": 66.93
+		},
+		{
+			"sections_instructor": "lukeman, ryan",
+			"minAvg": 66.93
+		},
+		{
+			"sections_instructor": "ye, hexi",
+			"minAvg": 66.95
+		},
+		{
+			"sections_instructor": "garaschuk, kseniya",
+			"minAvg": 66.97
+		},
+		{
+			"sections_instructor": "barroso de freitas, nuno",
+			"minAvg": 67.03
+		},
+		{
+			"sections_instructor": "wang, qiming",
+			"minAvg": 67.06
+		},
+		{
+			"sections_instructor": "nguyen, athena",
+			"minAvg": 67.06
+		},
+		{
+			"sections_instructor": "blois, cindy",
+			"minAvg": 67.08
+		},
+		{
+			"sections_instructor": "nagata, k wayne",
+			"minAvg": 67.09
+		},
+		{
+			"sections_instructor": "krause, benjamin",
+			"minAvg": 67.11
+		},
+		{
+			"sections_instructor": "grguric, i.",
+			"minAvg": 67.14
+		},
+		{
+			"sections_instructor": "henriot, kevin",
+			"minAvg": 67.17
+		},
+		{
+			"sections_instructor": "levy, alon",
+			"minAvg": 67.19
+		},
+		{
+			"sections_instructor": "steinberger, john",
+			"minAvg": 67.24
+		},
+		{
+			"sections_instructor": "carrasco-teja, mariana",
+			"minAvg": 67.24
+		},
+		{
+			"sections_instructor": "ganapathy, radhika;maclean, mark thomson",
+			"minAvg": 67.27
+		},
+		{
+			"sections_instructor": "seon, thomas",
+			"minAvg": 67.27
+		},
+		{
+			"sections_instructor": "cowan, craig",
+			"minAvg": 67.32
+		},
+		{
+			"sections_instructor": "haber, eldad",
+			"minAvg": 67.34
+		},
+		{
+			"sections_instructor": "kim, young-heon",
+			"minAvg": 67.37
+		},
+		{
+			"sections_instructor": "horja, paul",
+			"minAvg": 67.49
+		},
+		{
+			"sections_instructor": "chan, ian",
+			"minAvg": 67.51
+		},
+		{
+			"sections_instructor": "plan, yaniv",
+			"minAvg": 67.56
+		},
+		{
+			"sections_instructor": "cytrynbaum, eric;maclean, mark thomson;tba",
+			"minAvg": 67.61
+		},
+		{
+			"sections_instructor": "li, martin",
+			"minAvg": 67.64
+		},
+		{
+			"sections_instructor": "fleming, balin",
+			"minAvg": 67.7
+		},
+		{
+			"sections_instructor": "gordeliy, lisa",
+			"minAvg": 67.7
+		},
+		{
+			"sections_instructor": "carnovale, marc",
+			"minAvg": 67.71
+		},
+		{
+			"sections_instructor": "hill, nicholas",
+			"minAvg": 67.72
+		},
+		{
+			"sections_instructor": "*mejia miranda, yuri",
+			"minAvg": 67.78
+		},
+		{
+			"sections_instructor": "richmond, edward",
+			"minAvg": 67.85
+		},
+		{
+			"sections_instructor": "bruni, carmen;hauert, christoph",
+			"minAvg": 67.9
+		},
+		{
+			"sections_instructor": "carchedi, david",
+			"minAvg": 67.93
+		},
+		{
+			"sections_instructor": "maclean, mark thomson;paton, kelly",
+			"minAvg": 67.95
+		},
+		{
+			"sections_instructor": "ollivier, rachel",
+			"minAvg": 68.04
+		},
+		{
+			"sections_instructor": "nachmias, asaf",
+			"minAvg": 68.04
+		},
+		{
+			"sections_instructor": "desaulniers, shawn;maclean, mark thomson",
+			"minAvg": 68.07
+		},
+		{
+			"sections_instructor": "flowers, jeremy",
+			"minAvg": 68.07
+		},
+		{
+			"sections_instructor": "holroyd, alexander",
+			"minAvg": 68.08
+		},
+		{
+			"sections_instructor": "moradifam, amir",
+			"minAvg": 68.08
+		},
+		{
+			"sections_instructor": "athreya, siva",
+			"minAvg": 68.09
+		},
+		{
+			"sections_instructor": "ghigliotti, giovanni",
+			"minAvg": 68.21
+		},
+		{
+			"sections_instructor": "jia, johnson",
+			"minAvg": 68.23
+		},
+		{
+			"sections_instructor": "yazdani, soroosh",
+			"minAvg": 68.3
+		},
+		{
+			"sections_instructor": "davila bonczos, gonzalo",
+			"minAvg": 68.31
+		},
+		{
+			"sections_instructor": "murugan, mathav",
+			"minAvg": 68.33
+		},
+		{
+			"sections_instructor": "fazly, mostafa",
+			"minAvg": 68.37
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"minAvg": 68.4
+		},
+		{
+			"sections_instructor": "roe, david",
+			"minAvg": 68.41
+		},
+		{
+			"sections_instructor": "rozada, ignacio",
+			"minAvg": 68.43
+		},
+		{
+			"sections_instructor": "harland, nicholas",
+			"minAvg": 68.53
+		},
+		{
+			"sections_instructor": "huang, hui",
+			"minAvg": 68.57
+		},
+		{
+			"sections_instructor": "reichstein, zinovy",
+			"minAvg": 68.58
+		},
+		{
+			"sections_instructor": "marchetti, domingos",
+			"minAvg": 68.58
+		},
+		{
+			"sections_instructor": "davila bonczos, gonzalo;maclean, mark thomson",
+			"minAvg": 68.62
+		},
+		{
+			"sections_instructor": "hewitt, ian",
+			"minAvg": 68.65
+		},
+		{
+			"sections_instructor": "ren, xiaofeng",
+			"minAvg": 68.65
+		},
+		{
+			"sections_instructor": "adams, stefan",
+			"minAvg": 68.68
+		},
+		{
+			"sections_instructor": "jalan, rahael",
+			"minAvg": 68.71
+		},
+		{
+			"sections_instructor": "pollack, paul",
+			"minAvg": 68.89
+		},
+		{
+			"sections_instructor": "koo, eva",
+			"minAvg": 68.93
+		},
+		{
+			"sections_instructor": "adler, andrew n",
+			"minAvg": 68.96
+		},
+		{
+			"sections_instructor": "van willigenburg, stephanie",
+			"minAvg": 69.02
+		},
+		{
+			"sections_instructor": "pirisi, roberto",
+			"minAvg": 69.12
+		},
+		{
+			"sections_instructor": "konrad, bernhard",
+			"minAvg": 69.13
+		},
+		{
+			"sections_instructor": "conway, jessica",
+			"minAvg": 69.13
+		},
+		{
+			"sections_instructor": "peterson, dale;vatsal, vinayak",
+			"minAvg": 69.18
+		},
+		{
+			"sections_instructor": "timar, adam",
+			"minAvg": 69.18
+		},
+		{
+			"sections_instructor": "taati, siamak",
+			"minAvg": 69.24
+		},
+		{
+			"sections_instructor": "sitar, scott",
+			"minAvg": 69.25
+		},
+		{
+			"sections_instructor": "feldman, joel;maclean, mark thomson",
+			"minAvg": 69.26
+		},
+		{
+			"sections_instructor": "mori, yoichiro",
+			"minAvg": 69.26
+		},
+		{
+			"sections_instructor": "treisman, zack",
+			"minAvg": 69.29
+		},
+		{
+			"sections_instructor": "hulshof, willem;maclean, mark thomson",
+			"minAvg": 69.3
+		},
+		{
+			"sections_instructor": "li, lu",
+			"minAvg": 69.31
+		},
+		{
+			"sections_instructor": "huruguen, mathieu;vatsal, vinayak",
+			"minAvg": 69.36
+		},
+		{
+			"sections_instructor": "zangeneh, hamid",
+			"minAvg": 69.37
+		},
+		{
+			"sections_instructor": "hauert, christoph;kim, young-heon",
+			"minAvg": 69.62
+		},
+		{
+			"sections_instructor": "degiuli, eric",
+			"minAvg": 69.71
+		},
+		{
+			"sections_instructor": "doebeli, michael walter",
+			"minAvg": 69.82
+		},
+		{
+			"sections_instructor": "momeni, abbas",
+			"minAvg": 69.88
+		},
+		{
+			"sections_instructor": "cautis, sabin",
+			"minAvg": 69.89
+		},
+		{
+			"sections_instructor": "wiedemann, emil",
+			"minAvg": 70
+		},
+		{
+			"sections_instructor": "combet, vianney",
+			"minAvg": 70
+		},
+		{
+			"sections_instructor": "daskalakis, emmanouil",
+			"minAvg": 70
+		},
+		{
+			"sections_instructor": "stange, kate",
+			"minAvg": 70
+		},
+		{
+			"sections_instructor": "hulshof, willem",
+			"minAvg": 70.04
+		},
+		{
+			"sections_instructor": "staal, andrew",
+			"minAvg": 70.07
+		},
+		{
+			"sections_instructor": "peskin, laura",
+			"minAvg": 70.08
+		},
+		{
+			"sections_instructor": "stephan, marc",
+			"minAvg": 70.1
+		},
+		{
+			"sections_instructor": "fusy, eric",
+			"minAvg": 70.11
+		},
+		{
+			"sections_instructor": "chen, yu ting",
+			"minAvg": 70.16
+		},
+		{
+			"sections_instructor": "merle, mathieu",
+			"minAvg": 70.18
+		},
+		{
+			"sections_instructor": "holmes, william",
+			"minAvg": 70.29
+		},
+		{
+			"sections_instructor": "wang, rongrong",
+			"minAvg": 70.33
+		},
+		{
+			"sections_instructor": "borowski, peter",
+			"minAvg": 70.38
+		},
+		{
+			"sections_instructor": "merchant, sandra",
+			"minAvg": 70.39
+		},
+		{
+			"sections_instructor": "bauerschmidt, roland",
+			"minAvg": 70.53
+		},
+		{
+			"sections_instructor": "carazzo, guillaume",
+			"minAvg": 70.55
+		},
+		{
+			"sections_instructor": "zahl, joshua",
+			"minAvg": 70.6
+		},
+		{
+			"sections_instructor": "falco, pierluigi",
+			"minAvg": 70.62
+		},
+		{
+			"sections_instructor": "kanazawa, atsushi",
+			"minAvg": 70.83
+		},
+		{
+			"sections_instructor": "homsy, bud",
+			"minAvg": 70.93
+		},
+		{
+			"sections_instructor": "liu, yong",
+			"minAvg": 70.97
+		},
+		{
+			"sections_instructor": "morin, matthew",
+			"minAvg": 71.18
+		},
+		{
+			"sections_instructor": "aguade, jaume",
+			"minAvg": 71.27
+		},
+		{
+			"sections_instructor": "garcia ramos aguilar, felipe",
+			"minAvg": 71.35
+		},
+		{
+			"sections_instructor": "reichstein, zinovy;vatsal, vinayak",
+			"minAvg": 71.38
+		},
+		{
+			"sections_instructor": "tba",
+			"minAvg": 71.39
+		},
+		{
+			"sections_instructor": "oyarzua, ricardo",
+			"minAvg": 71.42
+		},
+		{
+			"sections_instructor": "macdonald, colin",
+			"minAvg": 71.66
+		},
+		{
+			"sections_instructor": "khomenko, maria",
+			"minAvg": 72
+		},
+		{
+			"sections_instructor": "lamb, charles w",
+			"minAvg": 72.04
+		},
+		{
+			"sections_instructor": "courtiel, julien",
+			"minAvg": 72.06
+		},
+		{
+			"sections_instructor": "willoughby, mark",
+			"minAvg": 72.18
+		},
+		{
+			"sections_instructor": "wachs, anthony",
+			"minAvg": 72.28
+		},
+		{
+			"sections_instructor": "el smaily, mohammad",
+			"minAvg": 72.36
+		},
+		{
+			"sections_instructor": "indurskis, gabriel",
+			"minAvg": 72.46
+		},
+		{
+			"sections_instructor": "dorodnitsyn, vladimir",
+			"minAvg": 72.89
+		},
+		{
+			"sections_instructor": "de zeeuw, frank",
+			"minAvg": 73
+		},
+		{
+			"sections_instructor": "dahmen, sander",
+			"minAvg": 73.11
+		},
+		{
+			"sections_instructor": "simpson, david",
+			"minAvg": 73.21
+		},
+		{
+			"sections_instructor": "gustafson, stephen james;tba",
+			"minAvg": 73.36
+		},
+		{
+			"sections_instructor": "balka, richard",
+			"minAvg": 73.42
+		},
+		{
+			"sections_instructor": "bade, nathaniel",
+			"minAvg": 73.46
+		},
+		{
+			"sections_instructor": "koppensteiner, clemens",
+			"minAvg": 73.64
+		},
+		{
+			"sections_instructor": "komjathy, julia",
+			"minAvg": 73.66
+		},
+		{
+			"sections_instructor": "guan, meijiao",
+			"minAvg": 73.86
+		},
+		{
+			"sections_instructor": "mellet, antoine",
+			"minAvg": 74.21
+		},
+		{
+			"sections_instructor": "au-yeung, enrico;laba, izabella",
+			"minAvg": 74.23
+		},
+		{
+			"sections_instructor": "kamgarpour, masoud",
+			"minAvg": 74.25
+		},
+		{
+			"sections_instructor": "hiller, rebecca",
+			"minAvg": 74.83
+		},
+		{
+			"sections_instructor": "roustaei, ali",
+			"minAvg": 74.86
+		},
+		{
+			"sections_instructor": "ganapathy, radhika",
+			"minAvg": 75.09
+		},
+		{
+			"sections_instructor": "moulding, erin",
+			"minAvg": 75.23
+		},
+		{
+			"sections_instructor": "yue, pengtao",
+			"minAvg": 75.31
+		},
+		{
+			"sections_instructor": "zhai, kelan",
+			"minAvg": 75.43
+		},
+		{
+			"sections_instructor": "kozdron, michael",
+			"minAvg": 75.6
+		},
+		{
+			"sections_instructor": "tania, nessy",
+			"minAvg": 75.84
+		},
+		{
+			"sections_instructor": "colliander, james",
+			"minAvg": 77.33
+		},
+		{
+			"sections_instructor": "vakil, ali",
+			"minAvg": 78.59
+		},
+		{
+			"sections_instructor": "masson, robert",
+			"minAvg": 78.89
+		},
+		{
+			"sections_instructor": "collins, daniel",
+			"minAvg": 80.8
+		},
+		{
+			"sections_instructor": "lamoureux, michael",
+			"minAvg": 85.75
+		},
+		{
+			"sections_instructor": "greif, chen",
+			"minAvg": 86.1
+		},
+		{
+			"sections_instructor": "adem, alejandro",
+			"minAvg": 87.5
+		}
+	]
+}

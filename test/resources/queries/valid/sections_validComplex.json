@@ -1,0 +1,1608 @@
+{
+	"title": "sections_validComplex",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"GT": {
+						"sections_avg": 70
+					}
+				},
+				{
+					"LT": {
+						"sections_fail": 50
+					}
+				},
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_instructor": "*smith*"
+							}
+						},
+						{
+							"IS": {
+								"sections_instructor": "*john*"
+							}
+						}
+					]
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_instructor",
+				"maxAvg",
+				"minPass",
+				"countCourses"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"maxAvg",
+					"minPass"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept",
+				"sections_instructor"
+			],
+			"APPLY": [
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				},
+				{
+					"minPass": {
+						"MIN": "sections_pass"
+					}
+				},
+				{
+					"countCourses": {
+						"COUNT": "sections_uuid"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "cnps",
+			"sections_instructor": "carter, john",
+			"maxAvg": 96,
+			"minPass": 13,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_instructor": "wagner, john",
+			"maxAvg": 95.25,
+			"minPass": 4,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "epse",
+			"sections_instructor": "smith, gillian",
+			"maxAvg": 95.13,
+			"minPass": 15,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "cnps",
+			"sections_instructor": "smith, gillian",
+			"maxAvg": 94.56,
+			"minPass": 9,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "edcp",
+			"sections_instructor": "smith, mary",
+			"maxAvg": 93.56,
+			"minPass": 16,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "van deursen, john",
+			"maxAvg": 93.33,
+			"minPass": 6,
+			"countCourses": 9
+		},
+		{
+			"sections_dept": "epse",
+			"sections_instructor": "smith, veronica",
+			"maxAvg": 92.5,
+			"minPass": 6,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "phys",
+			"sections_instructor": "ng, john",
+			"maxAvg": 92.2,
+			"minPass": 5,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "spph",
+			"sections_instructor": "smailes, elizabeth;smith, robert",
+			"maxAvg": 91.81,
+			"minPass": 15,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "smith, kevin",
+			"maxAvg": 91.8,
+			"minPass": 2,
+			"countCourses": 13
+		},
+		{
+			"sections_dept": "thtr",
+			"sections_instructor": "johnston, kirsty",
+			"maxAvg": 90.75,
+			"minPass": 4,
+			"countCourses": 16
+		},
+		{
+			"sections_dept": "sowk",
+			"sections_instructor": "johnston, patricia",
+			"maxAvg": 90.66,
+			"minPass": 53,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "sowk",
+			"sections_instructor": "johnson, shelly",
+			"maxAvg": 90.62,
+			"minPass": 10,
+			"countCourses": 13
+		},
+		{
+			"sections_dept": "educ",
+			"sections_instructor": "carter, john",
+			"maxAvg": 90.53,
+			"minPass": 19,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "edcp",
+			"sections_instructor": "johnson, jennifer",
+			"maxAvg": 90.52,
+			"minPass": 17,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "plan",
+			"sections_instructor": "friedmann, john",
+			"maxAvg": 90,
+			"minPass": 4,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "caps",
+			"sections_instructor": "allan, douglas;baimbridge, kenneth;clee, susanne michelle;haas, kurt;hammond, geoffrey lewis;johnson, james;kieffer, tim;loewen, christopher;luciani, dan;mason, barry;osborne, salma;tanentzapf, guy",
+			"maxAvg": 89.8,
+			"minPass": 15,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "fisher, alexander john;oke, doreen",
+			"maxAvg": 89.63,
+			"minPass": 5,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_instructor": "johnston, charlotte",
+			"maxAvg": 89.6,
+			"minPass": 4,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "elec",
+			"sections_instructor": "arefifar, seyed ali;botman, pieter;fels, s sidney;grecu, cristian sorin;kruchten, philippe;lee, terry;lusina, paul;madden, john;najarian, siamak;tang, shuo",
+			"maxAvg": 89.54,
+			"minPass": 8,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "edcp",
+			"sections_instructor": "smith, mary gale",
+			"maxAvg": 89.45,
+			"minPass": 20,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "harder, kenneth;johnson, pauline",
+			"maxAvg": 89.4,
+			"minPass": 14,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "johnson, pauline",
+			"maxAvg": 89.38,
+			"minPass": 10,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "dent",
+			"sections_instructor": "cambruzzi, john;coil, jeffrey martin;corber, ron;fraser, john gordon",
+			"maxAvg": 89.25,
+			"minPass": 4,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "carter, cedric john",
+			"maxAvg": 88.81,
+			"minPass": 21,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "elwood, kenneth john",
+			"maxAvg": 88.71,
+			"minPass": 8,
+			"countCourses": 14
+		},
+		{
+			"sections_dept": "hunu",
+			"sections_instructor": "green, timothy john",
+			"maxAvg": 88.71,
+			"minPass": 7,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_instructor": "walker, lawrence john",
+			"maxAvg": 88.64,
+			"minPass": 11,
+			"countCourses": 11
+		},
+		{
+			"sections_dept": "cell",
+			"sections_instructor": "johnson, james",
+			"maxAvg": 88.63,
+			"minPass": 4,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "fish",
+			"sections_instructor": "cheung, wai lung;christensen, villy;close, david;pauly, daniel;pitcher, tony;sumaila, ussif rashid;trites, andrew;vincent, amanda;walters, carl john",
+			"maxAvg": 88.5,
+			"minPass": 10,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "etec",
+			"sections_instructor": "egan, john patrick",
+			"maxAvg": 88.46,
+			"minPass": 13,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "epse",
+			"sections_instructor": "smith, laurie",
+			"maxAvg": 88.18,
+			"minPass": 13,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "eece",
+			"sections_instructor": "madden, john",
+			"maxAvg": 87.86,
+			"minPass": 7,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "spph",
+			"sections_instructor": "kazanjian, arminee;miller, john;schmidt, brian",
+			"maxAvg": 87.53,
+			"minPass": 15,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "nurs",
+			"sections_instructor": "oliffe, john",
+			"maxAvg": 87.48,
+			"minPass": 21,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "au, nicholas;bruyere, helene;carter, cedric john;coupland, robert william;mcnagny, kelly marshall;medvedev, nadejda;schubert, peter;scott, mark;skinnider, brian;vercauteren, suzanne",
+			"maxAvg": 87.32,
+			"minPass": 22,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "nomellini, john;smith, karen",
+			"maxAvg": 87.26,
+			"minPass": 27,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "de long, deborah;nelson, john douglas",
+			"maxAvg": 87.14,
+			"minPass": 14,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "fisher, alexander john",
+			"maxAvg": 87,
+			"minPass": 7,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "rmes",
+			"sections_instructor": "harris, leila;johnson, mark",
+			"maxAvg": 86.75,
+			"minPass": 8,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_instructor": "macdonald, john",
+			"maxAvg": 86.73,
+			"minPass": 26,
+			"countCourses": 12
+		},
+		{
+			"sections_dept": "arth",
+			"sections_instructor": "smith, tai lin",
+			"maxAvg": 86.69,
+			"minPass": 16,
+			"countCourses": 10
+		},
+		{
+			"sections_dept": "plan",
+			"sections_instructor": "friedmann, john;sandercock, leonie",
+			"maxAvg": 86.67,
+			"minPass": 5,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "educ",
+			"sections_instructor": "smith, mary gale",
+			"maxAvg": 86.63,
+			"minPass": 19,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john;mavinic, donald;stiemer, siegfried",
+			"maxAvg": 86.54,
+			"minPass": 131,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arth",
+			"sections_instructor": "o'brian, john",
+			"maxAvg": 86.54,
+			"minPass": 13,
+			"countCourses": 8
+		},
+		{
+			"sections_dept": "dent",
+			"sections_instructor": "waterfield, john douglas",
+			"maxAvg": 86.5,
+			"minPass": 1,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "cpen",
+			"sections_instructor": "arefifar, seyed ali;botman, pieter;fels, s sidney;grecu, cristian sorin;kruchten, philippe;lee, terry;lusina, paul;madden, john;najarian, siamak;tang, shuo",
+			"maxAvg": 86.32,
+			"minPass": 37,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "educ",
+			"sections_instructor": "smith, mary",
+			"maxAvg": 86.27,
+			"minPass": 15,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "read, jesse;van deursen, john",
+			"maxAvg": 86.25,
+			"minPass": 12,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john",
+			"maxAvg": 86.25,
+			"minPass": 5,
+			"countCourses": 9
+		},
+		{
+			"sections_dept": "cnps",
+			"sections_instructor": "johnston, dawn",
+			"maxAvg": 86.21,
+			"minPass": 11,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "smith, james leslie",
+			"maxAvg": 86.18,
+			"minPass": 5,
+			"countCourses": 11
+		},
+		{
+			"sections_dept": "spph",
+			"sections_instructor": "smith, robert",
+			"maxAvg": 86.17,
+			"minPass": 18,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "johnson, gregory",
+			"maxAvg": 86.08,
+			"minPass": 11,
+			"countCourses": 21
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "au, nicholas;broady, raewyn;bruyere, helene;carter, cedric john;coupland, robert william;mcnagny, kelly marshall;medvedev, nadejda;schubert, peter;scott, mark;serrano, katherine;vercauteren, suzanne",
+			"maxAvg": 86,
+			"minPass": 15,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "poli",
+			"sections_instructor": "johnston, richard g",
+			"maxAvg": 86,
+			"minPass": 7,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "spph",
+			"sections_instructor": "peacock, stuart;spinelli, john",
+			"maxAvg": 86,
+			"minPass": 5,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "libe",
+			"sections_instructor": "caldwell, john;lee, sandra marjorie",
+			"maxAvg": 85.92,
+			"minPass": 25,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "casey, brett;dooley, kent;frohlich, jiri;halstead, anne catherine;hill, john stuart;holmes, daniel;keller, bernd;mattman, andre;nimmo, michael;pudek, morris;schreiber, william;tomalty, cheryl;urquhart, nadine;vallance, hilary",
+			"maxAvg": 85.87,
+			"minPass": 15,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "envr",
+			"sections_instructor": "johnson, mark",
+			"maxAvg": 85.81,
+			"minPass": 16,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "baldwin, susan;forbes, michael;lim, choon jim;smith, kevin",
+			"maxAvg": 85.75,
+			"minPass": 16,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "ganders, fred r;gosline, john",
+			"maxAvg": 85.75,
+			"minPass": 8,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "isaacson, michael d;johnson, gregory;staub-french, sheryl",
+			"maxAvg": 85.6,
+			"minPass": 125,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "igen",
+			"sections_instructor": "howie, john;isaacson, michael d",
+			"maxAvg": 85.6,
+			"minPass": 10,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "moore, robert daniel;richardson, john",
+			"maxAvg": 85.6,
+			"minPass": 8,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "thtr",
+			"sections_instructor": "cooper, john;heatley, stephen;scholte, tom",
+			"maxAvg": 85.5,
+			"minPass": 2,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "taylor, robert;van deursen, john",
+			"maxAvg": 85.42,
+			"minPass": 12,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "beckie, roger;mayer, ulrich;smith, james leslie",
+			"maxAvg": 85.33,
+			"minPass": 9,
+			"countCourses": 8
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "bull, gary;nelson, john douglas",
+			"maxAvg": 85.3,
+			"minPass": 24,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "richardson, john",
+			"maxAvg": 85.3,
+			"minPass": 5,
+			"countCourses": 10
+		},
+		{
+			"sections_dept": "fish",
+			"sections_instructor": "cheung, wai lung;christensen, villy;close, david;mcallister, murdoch;pauly, daniel;pitcher, tony;sumaila, ussif rashid;trites, andrew;vincent, amanda;walters, carl john",
+			"maxAvg": 85.17,
+			"minPass": 6,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "rmes",
+			"sections_instructor": "robinson, john",
+			"maxAvg": 85.14,
+			"minPass": 19,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "johnson, gregory",
+			"maxAvg": 84.99,
+			"minPass": 59,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "nelson, john douglas",
+			"maxAvg": 84.91,
+			"minPass": 23,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "audi",
+			"sections_instructor": "johnston, judith rae",
+			"maxAvg": 84.91,
+			"minPass": 22,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "thtr",
+			"sections_instructor": "cooper, john",
+			"maxAvg": 84.85,
+			"minPass": 10,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "engl",
+			"sections_instructor": "cooper, john",
+			"maxAvg": 84.75,
+			"minPass": 12,
+			"countCourses": 11
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "worrall, john",
+			"maxAvg": 84.7,
+			"minPass": 41,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "nurs",
+			"sections_instructor": "johnson, joy louise;rodney, patricia",
+			"maxAvg": 84.6,
+			"minPass": 5,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "baldwin, susan;posarac, dusko;smith, kevin",
+			"maxAvg": 84.58,
+			"minPass": 27,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "libe",
+			"sections_instructor": "caldwell, john",
+			"maxAvg": 84.44,
+			"minPass": 16,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "mayer, ulrich;smith, james leslie",
+			"maxAvg": 84.29,
+			"minPass": 7,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "o'kusky, john;walker, david",
+			"maxAvg": 84.25,
+			"minPass": 16,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "beatty, john",
+			"maxAvg": 84.21,
+			"minPass": 92,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;macdonald, christopher;soules, matthew",
+			"maxAvg": 84.2,
+			"minPass": 40,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "johnson, catherine;mohit, surdas",
+			"maxAvg": 84.2,
+			"minPass": 5,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "phys",
+			"sections_instructor": "korbelik, mladen;minchinton, andrew;moiseenko, vitali;reinsberg, stefan;smith, craig",
+			"maxAvg": 84.11,
+			"minPass": 9,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;roecker, inge;satterfield, blair",
+			"maxAvg": 84.08,
+			"minPass": 38,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "littleford, james;nesselroad, brian;van deursen, john",
+			"maxAvg": 84,
+			"minPass": 23,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "dooley, kent;frohlich, jiri;hill, john stuart;holmes, daniel;keller, bernd;mattman, andre;monsalve, maria victoria;nimmo, michael;pudek, morris;schreiber, william;tomalty, cheryl;vallance, hilary",
+			"maxAvg": 83.91,
+			"minPass": 22,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "envr",
+			"sections_instructor": "ivanochko, tara;johnson, mark",
+			"maxAvg": 83.88,
+			"minPass": 40,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "pcth",
+			"sections_instructor": "ansermino, john mark;barr, alasdair;bernatchez, pascal;bhagavatula, sastry;choi, peter tsz lung;etminan, mahyar;griesdale, donald e;hackett, tillie-louise;horne, andrew;laher, ismail;preston, roanne;schwarz, stephan;warriner, charles brian;wright, james",
+			"maxAvg": 83.85,
+			"minPass": 20,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "fannin, r jonathan;howie, john;taiebat, mahdi;wijewickreme, dharmapriya",
+			"maxAvg": 83.75,
+			"minPass": 20,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;gates, joanne;roecker, inge",
+			"maxAvg": 83.71,
+			"minPass": 24,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "smith, karen",
+			"maxAvg": 83.68,
+			"minPass": 263,
+			"countCourses": 9
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "steeves, john",
+			"maxAvg": 83.68,
+			"minPass": 74,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john;wijewickreme, dharmapriya",
+			"maxAvg": 83.42,
+			"minPass": 8,
+			"countCourses": 9
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "johnson, catherine",
+			"maxAvg": 83.33,
+			"minPass": 9,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "libr",
+			"sections_instructor": "smith, trevor",
+			"maxAvg": 83.14,
+			"minPass": 7,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "berube, pierre;isaacson, michael d;johnson, gregory",
+			"maxAvg": 83.04,
+			"minPass": 125,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "clst",
+			"sections_instructor": "johnson, carl",
+			"maxAvg": 82.81,
+			"minPass": 14,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "spph",
+			"sections_instructor": "regier, dean;spinelli, john",
+			"maxAvg": 82.8,
+			"minPass": 5,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "pcth",
+			"sections_instructor": "ansermino, john mark;barr, alasdair;bernatchez, pascal;bhagavatula, sastry;choi, peter tsz lung;etminan, mahyar;fedida, david;griesdale, donald e;hackett, tillie-louise;horne, andrew;kurata, harley;laher, ismail;preston, roanne;schwarz, stephan;walker, michael j a;warriner, charles brian;wright, james",
+			"maxAvg": 82.76,
+			"minPass": 21,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "phil",
+			"sections_instructor": "beatty, john henry",
+			"maxAvg": 82.7,
+			"minPass": 28,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "cnps",
+			"sections_instructor": "smith, barbara ann",
+			"maxAvg": 82.6,
+			"minPass": 15,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "kion, tracy;nomellini, john",
+			"maxAvg": 82.5,
+			"minPass": 84,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "rmes",
+			"sections_instructor": "robinson, john;satterfield, theresa",
+			"maxAvg": 82.44,
+			"minPass": 16,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_instructor": "johnson, phyllis",
+			"maxAvg": 82.44,
+			"minPass": 9,
+			"countCourses": 16
+		},
+		{
+			"sections_dept": "engl",
+			"sections_instructor": "johnson, lee",
+			"maxAvg": 82.41,
+			"minPass": 17,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "atwater, james;howie, john;lence, barbara jean;ventura, carlos estuardo",
+			"maxAvg": 82.38,
+			"minPass": 108,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "mine",
+			"sections_instructor": "meech, john",
+			"maxAvg": 82.26,
+			"minPass": 27,
+			"countCourses": 11
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "cole, raymond john",
+			"maxAvg": 82.25,
+			"minPass": 4,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "au, nicholas;bruyere, helene;carter, cedric john;conway, edward;mcnagny, kelly marshall;medvedev, nadejda;roland, kristine;schubert, peter;scott, mark;skinnider, brian;vercauteren, suzanne",
+			"maxAvg": 82.21,
+			"minPass": 19,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john;johnson, gregory;lo, kwang victor;ventura, carlos estuardo",
+			"maxAvg": 82.18,
+			"minPass": 126,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "fannin, r jonathan;howie, john;shuttle, dawn;wijewickreme, dharmapriya",
+			"maxAvg": 82.13,
+			"minPass": 60,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "phys",
+			"sections_instructor": "aldrich, john;celler, anna;duzenli, cheryl;mackay, alexander;tchvialeva, lioudmila;xiang, qing-san",
+			"maxAvg": 82.1,
+			"minPass": 36,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "innes, john",
+			"maxAvg": 82.09,
+			"minPass": 46,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "hall, eric;isaacson, michael d;johnson, gregory",
+			"maxAvg": 82.06,
+			"minPass": 124,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "basm",
+			"sections_instructor": "ries, john",
+			"maxAvg": 82,
+			"minPass": 12,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "nurs",
+			"sections_instructor": "affleck, frances;esson, lynne;jackson, cathryn;mislang, jonathan;oliffe, john;rea, gail;valkenier, beverley",
+			"maxAvg": 81.88,
+			"minPass": 47,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john;taiebat, mahdi;wijewickreme, dharmapriya",
+			"maxAvg": 81.71,
+			"minPass": 17,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "smith, paul laurence;sutherland, stuart",
+			"maxAvg": 81.67,
+			"minPass": 15,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "envr",
+			"sections_instructor": "johnson, mark;lipsen, michael",
+			"maxAvg": 81.65,
+			"minPass": 34,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "dunham, bruce;jandciu, eric;steeves, john;stewart, jaclyn",
+			"maxAvg": 81.62,
+			"minPass": 13,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "bi, xiaotao;ellis, naoko;grace, john ross;taghipour, fariborz",
+			"maxAvg": 81.6,
+			"minPass": 5,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "wood",
+			"sections_instructor": "saddler, john",
+			"maxAvg": 81.53,
+			"minPass": 30,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "sherman, john;steyn, douw gerbrand",
+			"maxAvg": 81.5,
+			"minPass": 20,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;pechet, bill;satterfield, blair",
+			"maxAvg": 81.49,
+			"minPass": 35,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "nurs",
+			"sections_instructor": "affleck, frances;oliffe, john",
+			"maxAvg": 81.37,
+			"minPass": 38,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "grace, john ross",
+			"maxAvg": 81.31,
+			"minPass": 13,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "engl",
+			"sections_instructor": "johnstone, tiffany",
+			"maxAvg": 81.29,
+			"minPass": 7,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "chem",
+			"sections_instructor": "johnson, kayli;lindenberg, erin",
+			"maxAvg": 81.25,
+			"minPass": 141,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john",
+			"maxAvg": 81.23,
+			"minPass": 48,
+			"countCourses": 10
+		},
+		{
+			"sections_dept": "grsj",
+			"sections_instructor": "catungal, john paul",
+			"maxAvg": 81.07,
+			"minPass": 28,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "golding, martyn;smith, paul laurence",
+			"maxAvg": 81,
+			"minPass": 10,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "spha",
+			"sections_instructor": "ries, john",
+			"maxAvg": 80.96,
+			"minPass": 24,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "wood",
+			"sections_instructor": "nelson, john douglas",
+			"maxAvg": 80.95,
+			"minPass": 21,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "lled",
+			"sections_instructor": "haggerty, john",
+			"maxAvg": 80.89,
+			"minPass": 37,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "stat",
+			"sections_instructor": "petkau, a john",
+			"maxAvg": 80.86,
+			"minPass": 7,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "nurs",
+			"sections_instructor": "affleck, frances;jackson, cathryn;marshall, helga;oliffe, john;valkenier, beverley",
+			"maxAvg": 80.79,
+			"minPass": 53,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "bull, gary;marshall, peter;nelson, john douglas",
+			"maxAvg": 80.79,
+			"minPass": 24,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "dooley, kent;frohlich, jiri;hill, john stuart;holmes, daniel;mattman, andre;monsalve, maria victoria;nimmo, michael;pudek, morris;schreiber, william;tomalty, cheryl;vallance, hilary",
+			"maxAvg": 80.78,
+			"minPass": 23,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;neumann, oliver;wagner, george stuart",
+			"maxAvg": 80.73,
+			"minPass": 37,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "o'kusky, john",
+			"maxAvg": 80.67,
+			"minPass": 19,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "rmes",
+			"sections_instructor": "harris, leila;robinson, john",
+			"maxAvg": 80.61,
+			"minPass": 18,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;soules, matthew",
+			"maxAvg": 80.54,
+			"minPass": 37,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "hist",
+			"sections_instructor": "beatty, john henry",
+			"maxAvg": 80.5,
+			"minPass": 18,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "smith, karen",
+			"maxAvg": 80.48,
+			"minPass": 14,
+			"countCourses": 16
+		},
+		{
+			"sections_dept": "fren",
+			"sections_instructor": "culbert, john",
+			"maxAvg": 80.47,
+			"minPass": 17,
+			"countCourses": 18
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;lewis, martin",
+			"maxAvg": 80.19,
+			"minPass": 21,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "kizhakkedathu, jayachandran;o'kusky, john",
+			"maxAvg": 80.17,
+			"minPass": 21,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "libe",
+			"sections_instructor": "smith, lauren a",
+			"maxAvg": 80,
+			"minPass": 25,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "envr",
+			"sections_instructor": "harris, sara;johnson, mark",
+			"maxAvg": 79.89,
+			"minPass": 35,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "hemsworth, john",
+			"maxAvg": 79.88,
+			"minPass": 5,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "wakelin, brian;wall, john",
+			"maxAvg": 79.78,
+			"minPass": 9,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;soules, matthew;vaughan, annabel",
+			"maxAvg": 79.73,
+			"minPass": 33,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_instructor": "grace, john ross",
+			"maxAvg": 79.69,
+			"minPass": 135,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "ho, jacqueline;lacy, john",
+			"maxAvg": 79.67,
+			"minPass": 9,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "innes, john;tikina, anna;timko, joleen",
+			"maxAvg": 79.65,
+			"minPass": 43,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "gosline, john;shadwick, robert edward",
+			"maxAvg": 79.5,
+			"minPass": 10,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_instructor": "vigna, john",
+			"maxAvg": 79.32,
+			"minPass": 86,
+			"countCourses": 6
+		},
+		{
+			"sections_dept": "hist",
+			"sections_instructor": "roosa, john",
+			"maxAvg": 79.19,
+			"minPass": 30,
+			"countCourses": 10
+		},
+		{
+			"sections_dept": "envr",
+			"sections_instructor": "johnson, mark;lane, erin",
+			"maxAvg": 79.06,
+			"minPass": 53,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_instructor": "bi, xiaotao;ellis, naoko;grace, john ross;lim, choon jim;taghipour, fariborz",
+			"maxAvg": 79,
+			"minPass": 8,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "hinch, scott;richardson, john",
+			"maxAvg": 78.98,
+			"minPass": 89,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "arch",
+			"sections_instructor": "bass, john;neumann, oliver;roecker, inge",
+			"maxAvg": 78.89,
+			"minPass": 27,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "econ",
+			"sections_instructor": "fountain, john",
+			"maxAvg": 78.84,
+			"minPass": 31,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "smit, john kenneth",
+			"maxAvg": 78.74,
+			"minPass": 45,
+			"countCourses": 8
+		},
+		{
+			"sections_dept": "ends",
+			"sections_instructor": "bass, john",
+			"maxAvg": 78.53,
+			"minPass": 19,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "geog",
+			"sections_instructor": "robinson, john",
+			"maxAvg": 78.43,
+			"minPass": 19,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "dhasi, sonny;sedgwick, ted;smith, craig;thomson, stephanie",
+			"maxAvg": 78.25,
+			"minPass": 20,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_instructor": "lester-smith, donna",
+			"maxAvg": 78.05,
+			"minPass": 74,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "dooley, kent;frohlich, jiri;hauff, kristin;hill, john stuart;holmes, daniel;jung, benjamin;mattman, andre;monsalve, maria victoria;palaty, jan;pudek, morris;schreiber, william;tomalty, cheryl;tucker, tracy;vallance, hilary",
+			"maxAvg": 77.85,
+			"minPass": 20,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chem",
+			"sections_instructor": "lekhi, priya;love, jennifer ann;macfarlane, william andrew;patey, grenfell;sherman, john",
+			"maxAvg": 77.74,
+			"minPass": 213,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "johnson, catherine;pawlowicz, richard",
+			"maxAvg": 77.5,
+			"minPass": 50,
+			"countCourses": 5
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "johnson, catherine;scheifele, benjamin",
+			"maxAvg": 77.36,
+			"minPass": 79,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "micb",
+			"sections_instructor": "johnson, pauline;kion, tracy",
+			"maxAvg": 77.32,
+			"minPass": 159,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "comm",
+			"sections_instructor": "ries, john",
+			"maxAvg": 77.02,
+			"minPass": 32,
+			"countCourses": 8
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "amini, ali;howie, john;taiebat, mahdi",
+			"maxAvg": 77.01,
+			"minPass": 167,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "busi",
+			"sections_instructor": "mcintosh, john graham",
+			"maxAvg": 76.77,
+			"minPass": 13,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "hist",
+			"sections_instructor": "johnson, eric",
+			"maxAvg": 76.74,
+			"minPass": 16,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "math",
+			"sections_instructor": "smith, jefferey",
+			"maxAvg": 76.65,
+			"minPass": 102,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "austin, philip;johnson, catherine",
+			"maxAvg": 76.62,
+			"minPass": 35,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "wood",
+			"sections_instructor": "smith, gregory",
+			"maxAvg": 76.62,
+			"minPass": 19,
+			"countCourses": 8
+		},
+		{
+			"sections_dept": "math",
+			"sections_instructor": "smith, matthew",
+			"maxAvg": 76.37,
+			"minPass": 40,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "anth",
+			"sections_instructor": "barker, john",
+			"maxAvg": 76.25,
+			"minPass": 149,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "path",
+			"sections_instructor": "doheny, g. james;dyck, helen;park, carol;smith, brenda",
+			"maxAvg": 76,
+			"minPass": 19,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chem",
+			"sections_instructor": "sherman, john",
+			"maxAvg": 75.96,
+			"minPass": 94,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "johnson, mark;oberg, gunilla",
+			"maxAvg": 75.83,
+			"minPass": 23,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "smith, paul laurence",
+			"maxAvg": 75.68,
+			"minPass": 35,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "fox, joanne alison;han, andrea;sherman, john",
+			"maxAvg": 75.47,
+			"minPass": 17,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "musc",
+			"sections_instructor": "roeder, john barlow",
+			"maxAvg": 75.15,
+			"minPass": 17,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "keeling, patrick john",
+			"maxAvg": 75.03,
+			"minPass": 39,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "clst",
+			"sections_instructor": "bekkering, denis;johnson, carl",
+			"maxAvg": 74.98,
+			"minPass": 44,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "bevier, mary lou;bustin, robert marc;golding, martyn;mortensen, james;smith, paul laurence",
+			"maxAvg": 74.79,
+			"minPass": 63,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "johnson, kayli",
+			"maxAvg": 74.73,
+			"minPass": 15,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chem",
+			"sections_instructor": "grant, edward;lekhi, priya;love, jennifer ann;sherman, john",
+			"maxAvg": 74.63,
+			"minPass": 192,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "nest",
+			"sections_instructor": "johnston, christine",
+			"maxAvg": 74.4,
+			"minPass": 36,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "macdonald, john",
+			"maxAvg": 74.2,
+			"minPass": 25,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "bevier, mary lou;mindell, randal;mortensen, james;smith, paul laurence",
+			"maxAvg": 73.95,
+			"minPass": 64,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "wrds",
+			"sections_instructor": "johnstone, tiffany",
+			"maxAvg": 73.75,
+			"minPass": 25,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "keeling, patrick john;saldarriaga, juan",
+			"maxAvg": 73.64,
+			"minPass": 46,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "geog",
+			"sections_instructor": "thistle, john",
+			"maxAvg": 73.42,
+			"minPass": 37,
+			"countCourses": 4
+		},
+		{
+			"sections_dept": "soci",
+			"sections_instructor": "cringan, john",
+			"maxAvg": 73.38,
+			"minPass": 38,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "hist",
+			"sections_instructor": "christopoulos, john",
+			"maxAvg": 72.95,
+			"minPass": 37,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "bevier, mary lou;harris, sara;phillips, steve;smith, paul laurence",
+			"maxAvg": 72.83,
+			"minPass": 63,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "geog",
+			"sections_instructor": "gregory, derek john",
+			"maxAvg": 72.72,
+			"minPass": 50,
+			"countCourses": 7
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "sully, john",
+			"maxAvg": 72.64,
+			"minPass": 83,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_instructor": "cringan, john",
+			"maxAvg": 72.55,
+			"minPass": 59,
+			"countCourses": 3
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "bevier, mary lou;bustin, robert marc;mortensen, james;simpson, kirsten anne;smith, paul laurence",
+			"maxAvg": 72.46,
+			"minPass": 64,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_instructor": "longridge, louise;smith, paul laurence",
+			"maxAvg": 72.41,
+			"minPass": 54,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "scie",
+			"sections_instructor": "oberg, gunilla;sherman, john",
+			"maxAvg": 72.11,
+			"minPass": 27,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "phys",
+			"sections_instructor": "eldridge, john e",
+			"maxAvg": 71.71,
+			"minPass": 208,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "biol",
+			"sections_instructor": "smith, karen;spiegelman, george b",
+			"maxAvg": 71.7,
+			"minPass": 211,
+			"countCourses": 2
+		},
+		{
+			"sections_dept": "civl",
+			"sections_instructor": "howie, john;nazhat, yahya",
+			"maxAvg": 71.59,
+			"minPass": 87,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_instructor": "pinel, john",
+			"maxAvg": 71.22,
+			"minPass": 45,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "chem",
+			"sections_instructor": "johnson, kayli",
+			"maxAvg": 70.73,
+			"minPass": 213,
+			"countCourses": 1
+		},
+		{
+			"sections_dept": "frst",
+			"sections_instructor": "mclean, john a",
+			"maxAvg": 70.64,
+			"minPass": 28,
+			"countCourses": 1
+		}
+	]
+}
